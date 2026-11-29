@@ -148,6 +148,29 @@ class IndiaStartupPulseTests(unittest.TestCase):
         polls_db = json.loads(polls_path.read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(polls_db.get("polls", [])), 3)
 
+    def test_04_founder_verified_override_clears_caution(self) -> None:
+        cfg, hub, hist, rss = self._sample_inputs()
+        payload = build_predictions_payload(
+            hub_data=hub,
+            history_data=hist,
+            live_rss=rss,
+            sources_cfg=cfg,
+            suppressions={
+                "verified_overrides": {
+                    "StalePay": {
+                        "signal_status": "Steady Selective Hiring",
+                        "layoff_freeze_risk": "Low (Founder Verified)",
+                        "note": "Profitable and hiring selectively via direct referrals.",
+                        "proof_url": "https://stalepay.example/update",
+                    }
+                }
+            },
+        )
+        by_name = {f["company"]: f for f in payload["forecasts"]}
+        self.assertTrue(by_name["StalePay"]["founder_verified"])
+        self.assertEqual(by_name["StalePay"]["signal_status"], "Steady Selective Hiring")
+        self.assertIn("Founder Verified", by_name["StalePay"]["layoff_freeze_risk"])
+
 
 if __name__ == "__main__":
     unittest.main()

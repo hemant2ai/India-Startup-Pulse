@@ -148,6 +148,7 @@ def build_predictions_payload(
     """Combine ATS longitudinal state + funding/regulatory/caution RSS into forecasts."""
     supp = suppressions or {}
     excluded = {str(c).strip().lower() for c in (supp.get("excluded_companies") or []) if str(c).strip()}
+    verified_map = {str(k).strip().lower(): v for k, v in (supp.get("verified_overrides") or {}).items() if isinstance(v, dict)}
     now = _parse_date(str(hub_data.get("generated_at") or ""), datetime.now(timezone.utc))
     job_first_seen: dict[str, str] = history_data.get("job_first_seen") or {}
     jobs: list[dict[str, Any]] = hub_data.get("jobs") or []
@@ -322,6 +323,16 @@ def build_predictions_payload(
         if career_link:
             source_links.append({"label": f"Careers ({ecosystem})", "url": career_link, "headline": f"{open_roles} public openings"})
 
+        override = verified_map.get(c_low)
+        founder_verified = bool(override)
+        if override:
+            status = str(override.get("signal_status") or ("Steady Selective Hiring" if open_roles > 0 else "Bootstrapped / Profitable Verified"))
+            risk = str(override.get("layoff_freeze_risk") or "Low (Founder Verified)")
+            layman_summary = str(override.get("note") or layman_summary)
+            reasons.insert(0, f"Founder / official correction recorded: {override.get('note', 'Verified status')}")
+            if override.get("proof_url"):
+                source_links.insert(0, {"label": "Official Founder Verification", "url": override["proof_url"], "headline": status})
+
         return {
             "company": company,
             "ecosystem": ecosystem,
@@ -332,6 +343,7 @@ def build_predictions_payload(
             "signal_status": status,
             "confidence": confidence,
             "layoff_freeze_risk": risk,
+            "founder_verified": founder_verified,
             "layman_summary": layman_summary,
             "reasons": reasons,
             "open_roles": open_roles,

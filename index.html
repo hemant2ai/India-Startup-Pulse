@@ -199,6 +199,7 @@
       <button class="tab-btn" data-tab="backtest">4. Backtest Track Record</button>
       <button class="tab-btn" data-tab="news">5. Source News &amp; Corrections</button>
       <button class="tab-btn" data-tab="community">6. Public Hiring Polls &amp; Suggest / Remove</button>
+      <button class="tab-btn" data-tab="tools">7. Offer Compare &amp; ESOP Calculator</button>
     </div>
 
     <section id="tab-checker" class="panel active">
@@ -252,6 +253,16 @@
     </section>
 
     <section id="tab-macro" class="panel">
+      <div class="card" style="margin-bottom:14px; background:#f0f9ff; border-color:#bae6fd;">
+        <h3>Macro Workforce Context (Verify Broad Cycle vs. Company Issues)</h3>
+        <p class="kpi-sub" style="margin:0 0 8px;">Compare startup-level signals against official Indian white-collar &amp; payroll indices before judging a single hiring freeze:</p>
+        <div class="actions">
+          <a class="source-chip" href="https://www.epfindia.gov.in/site_en/Pay_roll_Data.php" target="_blank">EPFO Formal Payroll Data &rarr;</a>
+          <a class="source-chip" href="https://www.naukri.com/jobspeak" target="_blank">Naukri JobSpeak Index &rarr;</a>
+          <a class="source-chip" href="https://layoffs.fyi/" target="_blank">Layoffs.fyi Tracker &rarr;</a>
+          <a class="source-chip" href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;ssid=15&amp;smid=10" target="_blank">SEBI DRHP IPO Filings &rarr;</a>
+        </div>
+      </div>
       <div class="card">
         <h2>Indian Sector Expansion vs. Caution Matrix</h2>
         <div style="overflow-x:auto;"><table id="macro-table"></table></div>
@@ -322,6 +333,47 @@
         </div>
       </div>
     </section>
+
+    <section id="tab-tools" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Side-by-Side 2-Offer Comparison</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Weigh two startups across runway safety, fresh vs. aging roles, and interview due diligence.</p>
+          <div class="search-row">
+            <select id="cmp-a"></select>
+            <select id="cmp-b"></select>
+          </div>
+          <div style="overflow-x:auto;"><table id="compare-table"></table></div>
+        </div>
+        <div class="card">
+          <h2>ESOP Reality, Vesting &amp; Tax Estimator</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Startup CTC letters often headline paper equity. Stress-test realistic post-tax liquidity below (illustrative only):</p>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; font-size:0.84rem;">
+            <label>Total ESOP Grant (&#8377; Lakhs)
+              <input id="esop-grant" type="number" value="24" min="0" step="1" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+            </label>
+            <label>Vesting Curve
+              <select id="esop-curve" style="width:100%; margin-top:4px;">
+                <option value="equal">Standard Equal (25/25/25/25%)</option>
+                <option value="back">Back-Loaded (10/20/30/40%)</option>
+              </select>
+            </label>
+            <label>Strike / Exercise Cost (% of Grant)
+              <input id="esop-strike" type="number" value="25" min="0" max="100" step="5" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+            </label>
+            <label>Realistic Liquidity Scenario
+              <select id="esop-mult" style="width:100%; margin-top:4px;">
+                <option value="0">0x — Illiquid / No Buyback Yet</option>
+                <option value="0.6">0.6x — Down-Round Haircut</option>
+                <option value="1.0" selected>1.0x — Secondary / Buyback @ Grant Value</option>
+                <option value="2.5">2.5x — Pre-IPO Appreciation</option>
+              </select>
+            </label>
+          </div>
+          <div id="esop-output" style="background:var(--soft); border-radius:10px; padding:12px; font-size:0.88rem;"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -388,6 +440,7 @@
       renderNews();
       renderPolls();
       setupCommunityForm();
+      setupTools();
     }
 
     function kpi(label, val, sub, color) {
@@ -440,11 +493,15 @@
         : `<a class="btn primary" href="${f.jobs_portal_url}" target="_blank">Check Live Directory &rarr;</a>`;
 
       const pitch = `Hi team at ${f.company} — I noticed your recent ${f.signal_status.toLowerCase()} signal in ${f.sector}. With experience aligned to ${f.predicted_next_roles[0]}, I'd love to explore how I can contribute over the next quarter.`;
+      const alumniUrl = `https://www.google.com/search?q=${encodeURIComponent(`site:linkedin.com/in ("formerly at ${f.company}" OR "worked at ${f.company}" OR "ex-${f.company}")`)}`;
+      const mcaUrl = `https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html`;
+      const sebiUrl = `https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10`;
+      const verifiedBadge = f.founder_verified ? `<span class="pill exp" style="margin-left:6px;">&#10004; Founder Verified</span>` : "";
 
       document.getElementById("offer-detail").innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;">
           <div>
-            <h3 style="margin:0;">${f.company}</h3>
+            <h3 style="margin:0;">${f.company}${verifiedBadge}</h3>
             <div class="kpi-sub">${f.ecosystem} &bull; ${f.stage} &bull; ${f.vc_backers}</div>
           </div>
           <span class="pill ${cls}">${f.signal_status}</span>
@@ -453,6 +510,7 @@
         <div class="actions" style="margin-bottom:14px;">
           ${jobsBtn}
           <a class="btn" href="${f.jobs_portal_url}" target="_blank">Search in India-Startups-Hiring</a>
+          <button class="btn" onclick="openCompareWith(decodeURIComponent('${encodeURIComponent(f.company)}'))">Compare Offer</button>
           <button class="btn" onclick="openCommunityTab('suggest', decodeURIComponent('${encodeURIComponent(f.company)}'))">Suggest Update</button>
           <button class="btn" style="border-color:#fca5a5; color:#991b1b;" onclick="openCommunityTab('remove', decodeURIComponent('${encodeURIComponent(f.company)}'))">Report / Remove</button>
         </div>
@@ -472,6 +530,12 @@
         <div style="margin-bottom:12px;">
           <strong style="font-size:0.86rem;">Tailored Cold-Pitch Opener (If Reaching Founders):</strong>
           <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:9px 11px; font-size:0.84rem; margin-top:4px;">${pitch}</div>
+        </div>
+        <div style="margin-bottom:12px;">
+          <strong style="font-size:0.84rem;">Ex-Employee Backchannel &amp; Official Compliance Verification:</strong><br/>
+          <a class="source-chip" href="${alumniUrl}" target="_blank">Find Recent Ex-Employees (LinkedIn Search) &rarr;</a>
+          <a class="source-chip" href="${mcaUrl}" target="_blank">Verify on MCA v3 Master Data &rarr;</a>
+          <a class="source-chip" href="${sebiUrl}" target="_blank">Check SEBI DRHP Filings &rarr;</a>
         </div>
         <div>
           <strong style="font-size:0.82rem; color:var(--muted);">Public Sources Checked:</strong><br/>
@@ -595,6 +659,71 @@
         }
         window.open(targetUrl, "_blank");
       });
+    }
+
+    function openCompareWith(company) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      document.querySelector('.tab-btn[data-tab="tools"]').classList.add("active");
+      document.getElementById("tab-tools").classList.add("active");
+      const selA = document.getElementById("cmp-a");
+      if (selA) { selA.value = company; renderOfferComparison(); }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function setupTools() {
+      const selA = document.getElementById("cmp-a");
+      const selB = document.getElementById("cmp-b");
+      if (!selA || !selB) return;
+      const opts = PRED.forecasts.map(f => `<option value="${f.company}">${f.company} (${f.signal_status})</option>`).join("");
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+      if (PRED.forecasts.length > 1) selB.selectedIndex = 1;
+      selA.addEventListener("change", renderOfferComparison);
+      selB.addEventListener("change", renderOfferComparison);
+      renderOfferComparison();
+
+      ["esop-grant", "esop-curve", "esop-strike", "esop-mult"].forEach(id => {
+        document.getElementById(id).addEventListener("input", computeEsopReality);
+        document.getElementById(id).addEventListener("change", computeEsopReality);
+      });
+      computeEsopReality();
+    }
+
+    function renderOfferComparison() {
+      const a = PRED.forecasts.find(x => x.company === document.getElementById("cmp-a").value);
+      const b = PRED.forecasts.find(x => x.company === document.getElementById("cmp-b").value);
+      if (!a || !b) return;
+      const rows = [
+        ["Signal Tier", a.signal_status, b.signal_status],
+        ["Stage & Sector", `${a.stage} (${a.sector})`, `${b.stage} (${b.sector})`],
+        ["Layoff / Freeze Watch", a.layoff_freeze_risk, b.layoff_freeze_risk],
+        ["Live Open Roles", `${a.open_roles} (${a.fresh_roles_14d} fresh / ${a.stale_roles_45d} aged >=45d)`, `${b.open_roles} (${b.fresh_roles_14d} fresh / ${b.stale_roles_45d} aged >=45d)`],
+        ["Confidence", a.confidence, b.confidence],
+        ["Predicted Next Roles", a.predicted_next_roles.slice(0,3).join(", "), b.predicted_next_roles.slice(0,3).join(", ")],
+        ["Active Hubs", a.predicted_hubs.join(", "), b.predicted_hubs.join(", ")]
+      ];
+      document.getElementById("compare-table").innerHTML =
+        `<tr><th>Dimension</th><th>${a.company}</th><th>${b.company}</th></tr>` +
+        rows.map(([k, va, vb]) => `<tr><td><strong>${k}</strong></td><td>${va}</td><td>${vb}</td></tr>`).join("");
+    }
+
+    function computeEsopReality() {
+      const grant = Math.max(0, Number(document.getElementById("esop-grant").value || 0));
+      const curve = document.getElementById("esop-curve").value;
+      const strikePct = Math.max(0, Math.min(100, Number(document.getElementById("esop-strike").value || 0))) / 100;
+      const mult = Number(document.getElementById("esop-mult").value || 0);
+      const yr1Share = curve === "back" ? 0.10 : 0.25;
+      const netSpread = Math.max(0, mult - strikePct);
+      // Simplified illustrative Indian perquisite/capital gains tax ~30% haircut on liquid gain
+      const yr1Net = (grant * yr1Share * netSpread * 0.70).toFixed(2);
+      const yr4Net = (grant * netSpread * 0.70).toFixed(2);
+      const out = document.getElementById("esop-output");
+      out.innerHTML = `
+        <div><strong>Year 1 Post-Cliff Realistic Post-Tax Cash:</strong> <span style="color:var(--accent); font-size:1.05rem;">&#8377;${yr1Net} Lakhs</span></div>
+        <div style="margin-top:4px;"><strong>4-Year Full Vesting Realistic Post-Tax Cash:</strong> <span style="color:var(--good); font-size:1.05rem;">&#8377;${yr4Net} Lakhs</span> (vs. &#8377;${grant}L headline CTC grant)</div>
+        <div class="kpi-sub" style="margin-top:8px;">Tip: In early startups without secondary buybacks or an active SEBI DRHP track, treat illiquid ESOP value at &#8377;0 for monthly cash planning and treat exit proceeds as upside only.</div>
+      `;
     }
 
     Promise.all([
