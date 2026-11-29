@@ -110,10 +110,26 @@ class IndiaStartupPulseTests(unittest.TestCase):
 
         self.assertEqual(by_name["Sarvam AI"]["signal_status"], "Expansion Wave")
         self.assertTrue(by_name["Sarvam AI"]["direct_jobs_available"])
-        self.assertEqual(by_name["StalePay"]["signal_status"], "Verify Runway / Caution")
-        self.assertIn("Elevated", by_name["StalePay"]["layoff_freeze_risk"])
+        self.assertEqual(by_name["StalePay"]["signal_status"], "Reported Caution News")
+        self.assertIn("Press Report", by_name["StalePay"]["layoff_freeze_risk"])
         self.assertEqual(by_name["NewWave Robotics"]["signal_status"], "Pre-ATS Cold-Pitch Window")
         self.assertEqual(by_name["VoltGrid"]["signal_status"], "Pre-IPO / Liquidity Track")
+
+        # Broken / unreachable link alone MUST NOT trigger Caution false positives
+        hub["startups"].append({
+            "Company": "BotBlocked Unicorn",
+            "Ecosystem": "Tech",
+            "Stage": "Scaleup",
+            "City Hub": "Bengaluru",
+            "Industry": "Retail Tech",
+            "Career Link": "https://blocked.example/careers",
+            "Open Roles": "0",
+            "hiring_delta": 0,
+            "link_status": "broken",
+        })
+        p2 = build_predictions_payload(hub_data=hub, history_data=hist, live_rss=rss, sources_cfg=cfg)
+        b2 = {f["company"]: f for f in p2["forecasts"]}
+        self.assertEqual(b2["BotBlocked Unicorn"]["signal_status"], "ATS Link Unverified")
 
     def test_02_backtester_and_rss_generation(self) -> None:
         cfg, hub, hist, rss = self._sample_inputs()

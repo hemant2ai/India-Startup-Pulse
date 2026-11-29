@@ -187,7 +187,7 @@
 
   <main>
     <div class="disclaimer-bar" id="global-disclaimer">
-      <strong>Mandatory Disclaimers &amp; Open-Source Limitations:</strong> Automated predictions and caution flags are heuristic estimates derived strictly from public startup news RSS feeds and public career pages. They are <strong>not</strong> financial, legal, or career advice, and a <em>"Verify Runway / Caution"</em> badge is <strong>not</strong> proof of distress or layoffs (startups may be profitable, raising quietly, or hiring via referrals). Always verify independently before switching jobs.
+      <strong>Mandatory Disclaimers &amp; Open-Source Limitations:</strong> Automated predictions and press tags are heuristic estimates derived strictly from public startup news RSS feeds and public career pages. They are <strong>not</strong> financial, legal, or career advice, and a <em>"Reported Caution News"</em> badge strictly points to cited third-party press articles — never proof of insolvency or financial distress. Unreachable career links reflect technical crawler checks only. Always verify independently before switching jobs.
     </div>
 
     <section class="kpi-grid" id="summary-kpis"></section>
@@ -210,8 +210,10 @@
           <option value="Expansion Wave">Expansion Wave</option>
           <option value="Pre-ATS Cold-Pitch Window">Pre-ATS Cold-Pitch Window</option>
           <option value="Pre-IPO / Liquidity Track">Pre-IPO / Liquidity Track</option>
-          <option value="Verify Runway / Caution">Verify Runway / Caution</option>
+          <option value="Reported Caution News">Reported Caution News (Cited)</option>
           <option value="Steady Selective Hiring">Steady Selective Hiring</option>
+          <option value="Steady / Evergreen Reqs">Steady / Evergreen Reqs</option>
+          <option value="ATS Link Unverified">ATS Link Unverified</option>
         </select>
       </div>
       <div class="grid-2">
@@ -398,7 +400,7 @@
       if (s === "Expansion Wave") return ["exp", "Expanding"];
       if (s === "Pre-ATS Cold-Pitch Window") return ["preats", "Cold-Pitch Window"];
       if (s === "Pre-IPO / Liquidity Track") return ["ipo", "Pre-IPO Track"];
-      if (s === "Verify Runway / Caution") return ["caution", "Verify / Caution"];
+      if (s === "Reported Caution News") return ["caution", "Reported Caution News"];
       return ["steady", s];
     };
 
@@ -425,7 +427,7 @@
         kpi("Expansion Waves", s.expansion_wave_count, "Fresh hiring bursts or capital inflows", "var(--good)"),
         kpi("Pre-ATS Cold-Pitch", s.pre_ats_window_count, "Just funded, career board not filled yet", "#0369a1"),
         kpi("Pre-IPO / Liquidity", s.pre_ipo_count, "Governance, Infra & ESOP prep track", "var(--purple)"),
-        kpi("Caution Watchlist", s.caution_watchlist_count, "Public signal only — verify independently", "var(--bad)")
+        kpi("Cited Caution News", s.caution_watchlist_count, "Press reports only — broken links excluded", "var(--bad)")
       ].join("");
 
       document.getElementById("startup-search").addEventListener("input", renderList);
@@ -517,7 +519,7 @@
         <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.86rem;">
           <strong>Signals Observed (${f.confidence} Confidence):</strong>
           <ul class="q-list">${f.reasons.map(r => `<li>${r}</li>`).join("")}</ul>
-          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | risk=${f.layoff_freeze_risk}</div>` : `<div><strong>Layoff / Freeze Watch:</strong> ${f.layoff_freeze_risk}</div>`}
+          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | press_check=${f.layoff_freeze_risk}</div>` : `<div><strong>Public Signal Context:</strong> ${f.layoff_freeze_risk}</div>`}
         </div>
         <div style="margin-bottom:12px;">
           <strong style="font-size:0.88rem;">Predicted Next Roles (2–12 Week Forecast):</strong><br/>
@@ -551,7 +553,7 @@
       const roleQ = document.getElementById("role-track-select").value.toLowerCase();
       const app = document.getElementById("appetite-select").value;
       const matches = PRED.forecasts.filter(f => {
-        if (f.signal_status === "Verify Runway / Caution" || f.signal_status === "Quiet / Unconfirmed ATS") return false;
+        if (f.signal_status === "Reported Caution News" || f.signal_status === "Quiet / Unconfirmed ATS" || f.signal_status === "ATS Link Unverified") return false;
         if (roleQ && !f.predicted_next_roles.join(" ").toLowerCase().includes(roleQ)) return false;
         if (app === "EARLY" && !(f.signal_status === "Pre-ATS Cold-Pitch Window" || f.stage.toLowerCase().includes("seed") || f.stage.toLowerCase().includes("early"))) return false;
         if (app === "SCALE" && f.signal_status !== "Expansion Wave") return false;
@@ -697,7 +699,7 @@
       const rows = [
         ["Signal Tier", a.signal_status, b.signal_status],
         ["Stage & Sector", `${a.stage} (${a.sector})`, `${b.stage} (${b.sector})`],
-        ["Layoff / Freeze Watch", a.layoff_freeze_risk, b.layoff_freeze_risk],
+        ["Public Signal Context", a.layoff_freeze_risk, b.layoff_freeze_risk],
         ["Live Open Roles", `${a.open_roles} (${a.fresh_roles_14d} fresh / ${a.stale_roles_45d} aged >=45d)`, `${b.open_roles} (${b.fresh_roles_14d} fresh / ${b.stale_roles_45d} aged >=45d)`],
         ["Confidence", a.confidence, b.confidence],
         ["Predicted Next Roles", a.predicted_next_roles.slice(0,3).join(", "), b.predicted_next_roles.slice(0,3).join(", ")],

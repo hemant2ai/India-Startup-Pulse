@@ -18,7 +18,7 @@ def write_alerts_rss(
     now_rfc = format_datetime(datetime.now(timezone.utc))
     forecasts = [
         f for f in predictions_payload.get("forecasts", [])
-        if f["signal_status"] in ("Expansion Wave", "Pre-ATS Cold-Pitch Window", "Pre-IPO / Liquidity Track", "Verify Runway / Caution")
+        if f["signal_status"] in ("Expansion Wave", "Pre-ATS Cold-Pitch Window", "Pre-IPO / Liquidity Track", "Reported Caution News")
     ][:max_items]
 
     items_xml: list[str] = []

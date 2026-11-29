@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:05:45Z",
+  "generated_at": "2026-11-29T20:15:03Z",
   "upstream_hub_generated_at": "2026-11-29T15:20:43Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
@@ -9,13 +9,15 @@
     "expansion_wave_count": 9,
     "pre_ats_window_count": 6,
     "pre_ipo_count": 1,
-    "caution_watchlist_count": 9,
+    "caution_watchlist_count": 0,
+    "unverified_link_count": 8,
     "status_counts": {
       "Expansion Wave": 9,
       "Pre-IPO / Liquidity Track": 1,
       "Pre-ATS Cold-Pitch Window": 6,
-      "Verify Runway / Caution": 9,
       "Steady Selective Hiring": 13,
+      "Steady / Evergreen Reqs": 1,
+      "ATS Link Unverified": 8,
       "Quiet / Unconfirmed ATS": 110
     }
   },
@@ -25,7 +27,7 @@
       "startups": 18,
       "open_roles": 330,
       "expansion_count": 8,
-      "caution_count": 1,
+      "caution_count": 0,
       "top_roles": [
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
@@ -1192,453 +1194,6 @@
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
     },
     {
-      "company": "Cardboard",
-      "ecosystem": "YC India",
-      "stage": "Seed",
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Y Combinator",
-      "city_hub": "Bengaluru",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "All 7 open roles have aged >=45 days without fresh postings or recent funding news."
-      ],
-      "open_roles": 7,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 7,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Technical Product Manager",
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?",
-        "I noticed 7 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/cardboard",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Product Engineer (Mobile)",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
-          "posted": "2026-10-03"
-        },
-        {
-          "title": "Product Engineer (Fullstack)",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/cardboard/744b9881-cf83-4b20-b6dd-5ef8e8082e62",
-          "posted": "2026-08-26"
-        },
-        {
-          "title": "Senior Applied ML Engineer, Evals & Data",
-          "track": "AI / ML & Agents",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/cardboard/2aa3c489-f09e-4b92-b338-67dc86feec7d",
-          "posted": "2026-08-15"
-        },
-        {
-          "title": "Backend Engineer",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
-          "posted": "2026-08-13"
-        },
-        {
-          "title": "Founding Design Engineer",
-          "track": "Founding Engineer",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/cardboard/8ef0724c-e8f8-48ca-9f11-e21096b7474c",
-          "posted": "2026-06-22"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (YC India)",
-          "url": "https://jobs.ashbyhq.com/cardboard",
-          "headline": "7 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Bloom Rehab (WTFund)",
-      "ecosystem": "WTFund (≤25)",
-      "stage": "Pre-Seed",
-      "sector": "HealthTech",
-      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
-      "city_hub": "Bengaluru",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://wtfund.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (WTFund (≤25))",
-          "url": "https://wtfund.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Dmodot",
-      "ecosystem": "Pitch To Get Rich",
-      "stage": "Seed",
-      "sector": "D2C Footwear",
-      "vc_backers": "Fashion Entrepreneur Fund (FEF)",
-      "city_hub": "Mumbai",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)",
-        "Brand / Performance Marketer"
-      ],
-      "predicted_hubs": [
-        "Mumbai"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://dmodot.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (Pitch To Get Rich)",
-          "url": "https://dmodot.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Get-A-Whey (Shark Tank S1)",
-      "ecosystem": "Shark Tank India",
-      "stage": "Seed / Growth",
-      "sector": "D2C Functional Food",
-      "vc_backers": "Aman / Vineeta / Ashneer",
-      "city_hub": "Mumbai",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)",
-        "Brand / Performance Marketer"
-      ],
-      "predicted_hubs": [
-        "Mumbai"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://getawhey.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (Shark Tank India)",
-          "url": "https://getawhey.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "InnerGize (WTFund)",
-      "ecosystem": "WTFund (≤25)",
-      "stage": "Pre-Seed",
-      "sector": "Wearable HealthTech",
-      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://wtfund.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (WTFund (≤25))",
-          "url": "https://wtfund.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Lenskart (Peyush Bansal)",
-      "ecosystem": "Shark Tank India",
-      "stage": "Unicorn / Scaleup",
-      "sector": "D2C / Tech Retail",
-      "vc_backers": "SoftBank / Alpha Wave / Peyush Bansal",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'broken' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)",
-        "Brand / Performance Marketer"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://www.lenskart.com/careers",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (Shark Tank India)",
-          "url": "https://www.lenskart.com/careers",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "O3 Security (WTFund)",
-      "ecosystem": "WTFund (≤25)",
-      "stage": "Pre-Seed",
-      "sector": "Cybersecurity",
-      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
-      "city_hub": "Bengaluru",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://wtfund.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (WTFund (≤25))",
-          "url": "https://wtfund.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Prava (WTFund)",
-      "ecosystem": "WTFund (≤25)",
-      "stage": "Pre-Seed",
-      "sector": "Consumer / DeepTech",
-      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
-      "city_hub": "Bengaluru",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://wtfund.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (WTFund (≤25))",
-          "url": "https://wtfund.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
-      "company": "Turocrates AI (WTFund)",
-      "ecosystem": "WTFund (≤25)",
-      "stage": "Pre-Seed",
-      "sector": "Applied AI",
-      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
-      "city_hub": "Bengaluru",
-      "signal_status": "Verify Runway / Caution",
-      "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
-      "founder_verified": false,
-      "layman_summary": "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere.",
-      "reasons": [
-        "Public career URL status is 'unreachable' with 0 open ATS postings."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?",
-        "Have hiring budgets for this department been signed off for the next 2 quarters?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "https://wtfund.in",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Careers (WTFund (≤25))",
-          "url": "https://wtfund.in",
-          "headline": "0 public openings"
-        }
-      ],
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
-    },
-    {
       "company": "Snitch (Shark Tank S2)",
       "ecosystem": "Shark Tank India",
       "stage": "Series A",
@@ -1649,7 +1204,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (36 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (36 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "36 active ATS posting(s) sustained cleanly."
       ],
@@ -1732,7 +1287,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (30 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (30 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "30 active ATS posting(s) sustained cleanly."
       ],
@@ -1816,7 +1371,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (21 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (21 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "21 active ATS posting(s) sustained cleanly."
       ],
@@ -1899,7 +1454,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (17 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (17 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "17 active ATS posting(s) sustained cleanly."
       ],
@@ -1983,7 +1538,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (13 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (13 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "13 active ATS posting(s) sustained cleanly."
       ],
@@ -2065,7 +1620,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (11 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (11 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "11 active ATS posting(s) sustained cleanly."
       ],
@@ -2148,7 +1703,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (10 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (10 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "10 active ATS posting(s) sustained cleanly."
       ],
@@ -2232,7 +1787,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (10 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (10 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "10 active ATS posting(s) sustained cleanly."
       ],
@@ -2316,7 +1871,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (9 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (9 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "9 active ATS posting(s) sustained cleanly."
       ],
@@ -2400,7 +1955,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (6 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (6 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "6 active ATS posting(s) sustained cleanly."
       ],
@@ -2484,7 +2039,7 @@
       "confidence": "Medium",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (2 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (2 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "2 active ATS posting(s) sustained cleanly."
       ],
@@ -2547,7 +2102,7 @@
       "confidence": "Low",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (2 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (2 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "2 active ATS posting(s) sustained cleanly."
       ],
@@ -2607,7 +2162,7 @@
       "confidence": "Low",
       "layoff_freeze_risk": "Low",
       "founder_verified": false,
-      "layman_summary": "Healthy steady hiring (2 open roles); no distress flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (2 open roles); no restructuring flags spotted in open data.",
       "reasons": [
         "2 active ATS posting(s) sustained cleanly."
       ],
@@ -2658,6 +2213,448 @@
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
     },
     {
+      "company": "Cardboard",
+      "ecosystem": "YC India",
+      "stage": "Seed",
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Y Combinator",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady / Evergreen Reqs",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "Unknown (Check Req Freshness)",
+      "founder_verified": false,
+      "layman_summary": "7 role(s) open >=45 days (typical evergreen pipeline); ask HR about active interview timelines.",
+      "reasons": [
+        "7 open role(s) have stayed posted >=45 days (common for ongoing talent pipelines; verify timeline with HR)."
+      ],
+      "open_roles": 7,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 7,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Technical Product Manager",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Technical Product Manager be measured in the first 90 days?",
+        "I noticed 7 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/cardboard",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Product Engineer (Mobile)",
+          "track": "Product & Full-Stack",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
+          "posted": "2026-10-03"
+        },
+        {
+          "title": "Product Engineer (Fullstack)",
+          "track": "Product & Full-Stack",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/744b9881-cf83-4b20-b6dd-5ef8e8082e62",
+          "posted": "2026-08-26"
+        },
+        {
+          "title": "Senior Applied ML Engineer, Evals & Data",
+          "track": "AI / ML & Agents",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/2aa3c489-f09e-4b92-b338-67dc86feec7d",
+          "posted": "2026-08-15"
+        },
+        {
+          "title": "Backend Engineer",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
+          "posted": "2026-08-13"
+        },
+        {
+          "title": "Founding Design Engineer",
+          "track": "Founding Engineer",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/cardboard/8ef0724c-e8f8-48ca-9f11-e21096b7474c",
+          "posted": "2026-06-22"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (YC India)",
+          "url": "https://jobs.ashbyhq.com/cardboard",
+          "headline": "7 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Bloom Rehab (WTFund)",
+      "ecosystem": "WTFund (≤25)",
+      "stage": "Pre-Seed",
+      "sector": "HealthTech",
+      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
+      "city_hub": "Bengaluru",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://wtfund.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (WTFund (≤25))",
+          "url": "https://wtfund.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Dmodot",
+      "ecosystem": "Pitch To Get Rich",
+      "stage": "Seed",
+      "sector": "D2C Footwear",
+      "vc_backers": "Fashion Entrepreneur Fund (FEF)",
+      "city_hub": "Mumbai",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Mumbai"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://dmodot.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (Pitch To Get Rich)",
+          "url": "https://dmodot.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Get-A-Whey (Shark Tank S1)",
+      "ecosystem": "Shark Tank India",
+      "stage": "Seed / Growth",
+      "sector": "D2C Functional Food",
+      "vc_backers": "Aman / Vineeta / Ashneer",
+      "city_hub": "Mumbai",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Mumbai"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://getawhey.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (Shark Tank India)",
+          "url": "https://getawhey.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "InnerGize (WTFund)",
+      "ecosystem": "WTFund (≤25)",
+      "stage": "Pre-Seed",
+      "sector": "Wearable HealthTech",
+      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
+      "city_hub": "Delhi NCR",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://wtfund.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (WTFund (≤25))",
+          "url": "https://wtfund.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Lenskart (Peyush Bansal)",
+      "ecosystem": "Shark Tank India",
+      "stage": "Unicorn / Scaleup",
+      "sector": "D2C / Tech Retail",
+      "vc_backers": "SoftBank / Alpha Wave / Peyush Bansal",
+      "city_hub": "Delhi NCR",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'broken' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://www.lenskart.com/careers",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (Shark Tank India)",
+          "url": "https://www.lenskart.com/careers",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "O3 Security (WTFund)",
+      "ecosystem": "WTFund (≤25)",
+      "stage": "Pre-Seed",
+      "sector": "Cybersecurity",
+      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
+      "city_hub": "Bengaluru",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://wtfund.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (WTFund (≤25))",
+          "url": "https://wtfund.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Prava (WTFund)",
+      "ecosystem": "WTFund (≤25)",
+      "stage": "Pre-Seed",
+      "sector": "Consumer / DeepTech",
+      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
+      "city_hub": "Bengaluru",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://wtfund.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (WTFund (≤25))",
+          "url": "https://wtfund.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "Turocrates AI (WTFund)",
+      "ecosystem": "WTFund (≤25)",
+      "stage": "Pre-Seed",
+      "sector": "Applied AI",
+      "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
+      "city_hub": "Bengaluru",
+      "signal_status": "ATS Link Unverified",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Unknown (Technical Fetch Status)",
+      "founder_verified": false,
+      "layman_summary": "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly.",
+      "reasons": [
+        "Automated link check returned 'unreachable' (sites often block bots or host jobs elsewhere; check official website directly)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://wtfund.in",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (WTFund (≤25))",
+          "url": "https://wtfund.in",
+          "headline": "0 public openings"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
       "company": "Actlogica",
       "ecosystem": "Zerodha Rainmatter",
       "stage": "Seed / Growth",
@@ -2666,11 +2663,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2711,11 +2708,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2756,11 +2753,11 @@
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2801,11 +2798,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2846,11 +2843,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2891,11 +2888,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2936,11 +2933,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -2981,11 +2978,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3026,11 +3023,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3071,11 +3068,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3116,11 +3113,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3161,11 +3158,11 @@
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3206,11 +3203,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3251,11 +3248,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3296,11 +3293,11 @@
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3341,11 +3338,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3386,11 +3383,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3431,11 +3428,11 @@
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3476,11 +3473,11 @@
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3521,11 +3518,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3566,11 +3563,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3611,11 +3608,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3656,11 +3653,11 @@
       "city_hub": "Jaipur",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3701,11 +3698,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3746,11 +3743,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3791,11 +3788,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3836,11 +3833,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3881,11 +3878,11 @@
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3926,11 +3923,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -3971,11 +3968,11 @@
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4016,11 +4013,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4061,11 +4058,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4106,11 +4103,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4151,11 +4148,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4196,11 +4193,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4241,11 +4238,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4286,11 +4283,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4331,11 +4328,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4376,11 +4373,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4421,11 +4418,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4466,11 +4463,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4511,11 +4508,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4556,11 +4553,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4601,11 +4598,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4646,11 +4643,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4691,11 +4688,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4736,11 +4733,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4781,11 +4778,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4826,11 +4823,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4871,11 +4868,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4916,11 +4913,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -4961,11 +4958,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5006,11 +5003,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5051,11 +5048,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5096,11 +5093,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5141,11 +5138,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5186,11 +5183,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5231,11 +5228,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5276,11 +5273,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5321,11 +5318,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5366,11 +5363,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5411,11 +5408,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5456,11 +5453,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5501,11 +5498,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5546,11 +5543,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5591,11 +5588,11 @@
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5636,11 +5633,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5681,11 +5678,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5726,11 +5723,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5771,11 +5768,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5816,11 +5813,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5861,11 +5858,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5906,11 +5903,11 @@
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5951,11 +5948,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -5996,11 +5993,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6041,11 +6038,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6086,11 +6083,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6131,11 +6128,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6176,11 +6173,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6221,11 +6218,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6266,11 +6263,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6311,11 +6308,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6356,11 +6353,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6401,11 +6398,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6446,11 +6443,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6491,11 +6488,11 @@
       "city_hub": "Chennai",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6536,11 +6533,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6581,11 +6578,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6626,11 +6623,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6671,11 +6668,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6716,11 +6713,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6761,11 +6758,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6806,11 +6803,11 @@
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6851,11 +6848,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6896,11 +6893,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6941,11 +6938,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -6986,11 +6983,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7031,11 +7028,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7076,11 +7073,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7121,11 +7118,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7166,11 +7163,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7211,11 +7208,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7256,11 +7253,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7301,11 +7298,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7346,11 +7343,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7391,11 +7388,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7436,11 +7433,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7481,11 +7478,11 @@
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7526,11 +7523,11 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
@@ -7571,11 +7568,11 @@
       "city_hub": "Remote India",
       "signal_status": "Quiet / Unconfirmed ATS",
       "confidence": "Low",
-      "layoff_freeze_risk": "Watch",
+      "layoff_freeze_risk": "Unknown (No Public ATS Data)",
       "founder_verified": false,
       "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
       "reasons": [
-        "No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn)."
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,

@@ -13,7 +13,7 @@ _FUNDING_WORDS = re.compile(
 )
 _IPO_WORDS = re.compile(r"\b(ipo|drhp|sebi|public company|listed|buyback|esop liquidity|esop buyback)\b", re.I)
 _CAUTION_WORDS = re.compile(
-    r"\b(layoff|layoffs|fired|cuts?\s+\d+%|downsize|shut\s*down|shuts|closes|loss widening|probe|notice|resigns?|exits?)\b",
+    r"\b(layoff|layoffs|laid\s+off|cuts?\s+\d+%|downsize|downsizing|shut\s*down|shuts\s+down|halts\s+operations)\b",
     re.I,
 )
 _EXPANSION_WORDS = re.compile(
@@ -113,8 +113,8 @@ def _predict_roles_for_startup(
     low_sec = sector.lower()
     if signal_status == "Pre-IPO / Liquidity Track" or "ipo" in low_stg:
         base = ["Staff Platform / SRE Engineer", "Financial Controller / FP&A", "InfoSec & SOC2 Compliance", "Corporate Legal Counsel"]
-    elif signal_status == "Verify Runway / Caution":
-        base = ["Revenue-Critical AE / Key Accounts", "Retention & Support Lead", "Core Systems Generalist (Backfill Only)"]
+    elif signal_status == "Reported Caution News":
+        base = ["Revenue-Critical AE / Key Accounts", "Retention & Support Lead", "Core Systems Generalist (Ask HR Scope)"]
     elif "early" in low_stg or "seed" in low_stg or open_roles <= 3:
         base = ["Founding Full-Stack Engineer", "Applied AI / ML Builder", "First GTM / Founder's Office", "Product Engineer"]
     elif "series a" in low_stg or "series b" in low_stg:
@@ -222,21 +222,13 @@ def build_predictions_payload(
         has_funding_news = any(n["event_type"] == "Funding Round" for n in matched_news)
         has_exp_news = any(n["event_type"] == "Expansion / M&A" for n in matched_news)
 
-        # Determine primary signal status & layoff/freeze risk cleanly with transparent rules
+        # Determine primary signal status safely: Caution applies ONLY to cited restructuring/layoff press reports
         reasons: list[str] = []
-        risk = "Low"
+        risk = "Low (Public Open-Source Signal)"
         if has_caution_news:
-            status = "Verify Runway / Caution"
-            risk = "Elevated (Verify Directly)"
-            reasons.append("Matched caution/restructuring headline in public startup news.")
-        elif link_status in ("broken", "unreachable") and open_roles == 0:
-            status = "Verify Runway / Caution"
-            risk = "Watch"
-            reasons.append(f"Public career URL status is '{link_status}' with 0 open ATS postings.")
-        elif open_roles > 0 and stale_45d == open_roles and fresh_14d == 0 and not has_funding_news and not has_ipo_news:
-            status = "Verify Runway / Caution"
-            risk = "Watch"
-            reasons.append(f"All {open_roles} open roles have aged >=45 days without fresh postings or recent funding news.")
+            status = "Reported Caution News"
+            risk = "Check Cited Press Report"
+            reasons.append("Matched layoff/restructuring news coverage in public RSS feeds (see clickable source below).")
         elif has_ipo_news:
             status = "Pre-IPO / Liquidity Track"
             risk = "Low"
@@ -252,14 +244,22 @@ def build_predictions_payload(
                 reasons.append(f"{fresh_14d} fresh role(s) added in last 14 days across {len(cities_active)} hub(s).")
             if has_funding_news or has_exp_news:
                 reasons.append("Backed by recent capital inflow or market expansion coverage.")
+        elif open_roles > 0 and stale_45d == open_roles and fresh_14d == 0:
+            status = "Steady / Evergreen Reqs"
+            risk = "Unknown (Check Req Freshness)"
+            reasons.append(f"{open_roles} open role(s) have stayed posted >=45 days (common for ongoing talent pipelines; verify timeline with HR).")
         elif open_roles > 0:
             status = "Steady Selective Hiring"
             risk = "Low"
             reasons.append(f"{open_roles} active ATS posting(s) sustained cleanly.")
+        elif link_status in ("broken", "unreachable"):
+            status = "ATS Link Unverified"
+            risk = "Unknown (Technical Fetch Status)"
+            reasons.append(f"Automated link check returned '{link_status}' (sites often block bots or host jobs elsewhere; check official website directly).")
         else:
             status = "Quiet / Unconfirmed ATS"
-            risk = "Watch"
-            reasons.append("No active ATS job postings matched on tracked boards (may still hire privately or via LinkedIn).")
+            risk = "Unknown (No Public ATS Data)"
+            reasons.append("No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach).")
 
         # Confidence reflects evidence corroboration across independent layers
         evidence_layers = int(open_roles > 0) + int(bool(matched_news)) + int(fresh_14d > 0 or stale_45d > 0)
@@ -281,8 +281,8 @@ def build_predictions_payload(
         ]
         if status == "Pre-IPO / Liquidity Track":
             questions.append("With public-listing preparations underway, what is the expected ESOP exercise/liquidity timeline?")
-        elif status == "Verify Runway / Caution":
-            questions.append("I saw caution signals or older job reqs publicly—is this role net-new growth or an essential backfill?")
+        elif status == "Reported Caution News":
+            questions.append("Public news reported team changes recently—is this team net-new growth or unaffected core operations?")
             questions.append("Have hiring budgets for this department been signed off for the next 2 quarters?")
         elif status == "Pre-ATS Cold-Pitch Window":
             questions.append("Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?")
@@ -298,10 +298,14 @@ def build_predictions_payload(
             layman_summary = "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week."
         elif status == "Pre-IPO / Liquidity Track":
             layman_summary = "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value."
-        elif status == "Verify Runway / Caution":
-            layman_summary = "Warning flag from open news or aging job posts—double-check runway and leadership health before resigning elsewhere."
+        elif status == "Reported Caution News":
+            layman_summary = "Public press recently reported restructuring/layoff news (cited below)—verify current team scope before switching."
+        elif status == "Steady / Evergreen Reqs":
+            layman_summary = f"{open_roles} role(s) open >=45 days (typical evergreen pipeline); ask HR about active interview timelines."
+        elif status == "ATS Link Unverified":
+            layman_summary = "Automated script couldn't fetch this careers URL directly (often anti-bot protection); check their official site directly."
         elif status == "Steady Selective Hiring":
-            layman_summary = f"Healthy steady hiring ({open_roles} open roles); no distress flags spotted in open data."
+            layman_summary = f"Healthy steady hiring ({open_roles} open roles); no restructuring flags spotted in open data."
         else:
             layman_summary = "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals)."
 
@@ -420,9 +424,11 @@ def build_predictions_payload(
         "Expansion Wave": 0,
         "Pre-IPO / Liquidity Track": 1,
         "Pre-ATS Cold-Pitch Window": 2,
-        "Verify Runway / Caution": 3,
-        "Steady Selective Hiring": 4,
-        "Quiet / Unconfirmed ATS": 5,
+        "Steady Selective Hiring": 3,
+        "Steady / Evergreen Reqs": 4,
+        "Reported Caution News": 5,
+        "ATS Link Unverified": 6,
+        "Quiet / Unconfirmed ATS": 7,
     }
     forecasts.sort(key=lambda f: (priority.get(f["signal_status"], 9), -f["open_roles"], f["company"].lower()))
 
@@ -438,7 +444,7 @@ def build_predictions_payload(
         entry["open_roles"] += f["open_roles"]
         if f["signal_status"] in ("Expansion Wave", "Pre-ATS Cold-Pitch Window", "Pre-IPO / Liquidity Track"):
             entry["expansion_count"] += 1
-        elif f["signal_status"] == "Verify Runway / Caution":
+        elif f["signal_status"] == "Reported Caution News":
             entry["caution_count"] += 1
         for r in f["predicted_next_roles"]:
             if r not in entry["top_roles"] and len(entry["top_roles"]) < 4:
@@ -457,7 +463,8 @@ def build_predictions_payload(
             "expansion_wave_count": status_counts.get("Expansion Wave", 0),
             "pre_ats_window_count": status_counts.get("Pre-ATS Cold-Pitch Window", 0),
             "pre_ipo_count": status_counts.get("Pre-IPO / Liquidity Track", 0),
-            "caution_watchlist_count": status_counts.get("Verify Runway / Caution", 0),
+            "caution_watchlist_count": status_counts.get("Reported Caution News", 0),
+            "unverified_link_count": status_counts.get("ATS Link Unverified", 0),
             "status_counts": status_counts,
         },
         "sector_macro": sector_summary[:8],
