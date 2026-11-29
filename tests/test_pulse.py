@@ -133,6 +133,21 @@ class IndiaStartupPulseTests(unittest.TestCase):
             self.assertEqual(root.tag, "rss")
             self.assertGreaterEqual(len(root.findall(".//item")), 3)
 
+    def test_03_suppressions_opt_out_and_polls_schema(self) -> None:
+        cfg, hub, hist, rss = self._sample_inputs()
+        payload = build_predictions_payload(
+            hub_data=hub,
+            history_data=hist,
+            live_rss=rss,
+            sources_cfg=cfg,
+            suppressions={"excluded_companies": ["StalePay"]},
+        )
+        names = {f["company"] for f in payload["forecasts"]}
+        self.assertNotIn("StalePay", names)
+        polls_path = Path(__file__).resolve().parent.parent / "data" / "polls.json"
+        polls_db = json.loads(polls_path.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(polls_db.get("polls", [])), 3)
+
 
 if __name__ == "__main__":
     unittest.main()

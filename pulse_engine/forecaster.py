@@ -142,9 +142,12 @@ def build_predictions_payload(
     history_data: dict[str, Any],
     live_rss: list[dict[str, Any]],
     sources_cfg: dict[str, Any],
+    suppressions: dict[str, Any] | None = None,
     warnings: list[str] | None = None,
 ) -> dict[str, Any]:
     """Combine ATS longitudinal state + funding/regulatory/caution RSS into forecasts."""
+    supp = suppressions or {}
+    excluded = {str(c).strip().lower() for c in (supp.get("excluded_companies") or []) if str(c).strip()}
     now = _parse_date(str(hub_data.get("generated_at") or ""), datetime.now(timezone.utc))
     job_first_seen: dict[str, str] = history_data.get("job_first_seen") or {}
     jobs: list[dict[str, Any]] = hub_data.get("jobs") or []
@@ -349,7 +352,7 @@ def build_predictions_payload(
     # 1. Evaluate every tracked startup from India-Startups-Hiring
     for st in startups:
         comp = str(st.get("Company") or "").strip()
-        if not comp:
+        if not comp or comp.lower() in excluded:
             continue
         c_low = comp.lower()
         tracked_names.add(c_low)
@@ -381,7 +384,7 @@ def build_predictions_payload(
             continue
         top_n = ch_items[0]
         comp = str(top_n["company_hint"]).strip()
-        if len(comp) < 3 or comp.lower() in ("india", "weekly", "startup", "report"):
+        if len(comp) < 3 or comp.lower() in ("india", "weekly", "startup", "report") or comp.lower() in excluded:
             continue
         forecasts.append(
             _evaluate_entity(

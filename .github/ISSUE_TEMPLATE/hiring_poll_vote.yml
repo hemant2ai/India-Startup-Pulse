@@ -1,0 +1,30 @@
+name: Vote in Public Hiring Poll
+description: Cast one verified vote in an active India-Startup-Pulse community hiring poll (automated via GitHub Issue-Ops).
+title: "[POLL-VOTE]"
+labels: ["poll-vote"]
+body:
+  - type: dropdown
+    id: poll_id
+    attributes:
+      label: Poll ID
+      description: Choose which poll you are voting in.
+      options:
+        - india-hiring-pulse-2026
+        - offer-priority-2026
+        - sector-wave-2026
+    validations:
+      required: true
+  - type: input
+    id: choice
+    attributes:
+      label: Selected Option (Exact Text)
+      description: Paste or keep the pre-filled option text cleanly.
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Optional Anonymous Experience Note
+      description: Briefly share why (no confidential NDA or personal attacks).
+    validations:
+      required: false

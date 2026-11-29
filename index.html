@@ -179,6 +179,7 @@
     </div>
     <div class="actions">
       <button id="mode-toggle" class="btn">&#127793; Simple Career Mode</button>
+      <button class="btn" onclick="openCommunityTab()">Polls &amp; Suggest / Remove</button>
       <a class="btn" href="assets/alerts.xml" target="_blank">RSS Alerts</a>
       <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Open Live Jobs Board &rarr;</a>
     </div>
@@ -197,6 +198,7 @@
       <button class="tab-btn" data-tab="macro">3. Sector Heatmap &amp; Role Shifts</button>
       <button class="tab-btn" data-tab="backtest">4. Backtest Track Record</button>
       <button class="tab-btn" data-tab="news">5. Source News &amp; Corrections</button>
+      <button class="tab-btn" data-tab="community">6. Public Hiring Polls &amp; Suggest / Remove</button>
     </div>
 
     <section id="tab-checker" class="panel active">
@@ -279,7 +281,44 @@
           </ul>
           <p style="margin-top:14px;">
             <a class="btn primary" href="https://github.com/hemant2ai/India-Startup-Pulse/issues/new?template=correction.md" target="_blank">Submit Founder / Data Correction &rarr;</a>
+            <button class="btn" onclick="openCommunityTab('remove')">Request Removal (Opt-Out) &rarr;</button>
           </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-community" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Public Hiring Polls (Serverless Issue-Ops)</h2>
+          <p class="kpi-sub" style="margin-bottom:12px;">Vote with 1 click via GitHub Issue-Ops (1 verified GitHub handle = 1 vote per poll). Results update automatically in <code>data/polls.json</code>.</p>
+          <div id="polls-container">Loading polls...</div>
+        </div>
+        <div class="card">
+          <h2>Suggest Startup / Feature or Report &amp; Request Removal</h2>
+          <p class="kpi-sub" style="margin-bottom:12px;">Help keep signals accurate — or request immediate opt-out/removal of any listing.</p>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <label style="font-size:0.84rem; font-weight:600;">Request Type
+              <select id="comm-action-type" style="width:100%; margin-top:4px;">
+                <option value="suggest">Suggest Missing Startup / Signal / Feature</option>
+                <option value="remove">Request Full Removal (Opt-Out)</option>
+                <option value="report">Report Inaccuracy or Dispute Caution Flag</option>
+              </select>
+            </label>
+            <label style="font-size:0.84rem; font-weight:600;">Startup Name or Feature Title
+              <input id="comm-company" type="search" placeholder="e.g., Zepto, Sarvam AI, or ESOP Calculator" style="width:100%; margin-top:4px;" />
+            </label>
+            <label style="font-size:0.84rem; font-weight:600;">Official Proof / Reference Link (Optional)
+              <input id="comm-url" type="search" placeholder="https://..." style="width:100%; margin-top:4px;" />
+            </label>
+            <label style="font-size:0.84rem; font-weight:600;">Details / Reason
+              <textarea id="comm-details" rows="3" placeholder="Share correction, reason for removal, or feature suggestion..." style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:10px; padding:9px; font-family:inherit;"></textarea>
+            </label>
+            <div class="actions" style="margin-top:4px;">
+              <button id="comm-submit-btn" class="btn primary">Open Pre-Filled GitHub Form &rarr;</button>
+            </div>
+            <div class="kpi-sub">Submitted items are tracked transparently via GitHub Issues; approved removals are placed in <code>data/suppressions.json</code>.</div>
+          </div>
         </div>
       </div>
     </section>
@@ -288,8 +327,20 @@
   <script>
     let PRED = null;
     let BACK = null;
+    let POLLS = null;
     let SIMPLE_MODE = true;
     let SELECTED_COMPANY = null;
+    const REPO_BASE = "https://github.com/hemant2ai/India-Startup-Pulse/issues/new";
+
+    function openCommunityTab(mode="", company="") {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      document.querySelector('.tab-btn[data-tab="community"]').classList.add("active");
+      document.getElementById("tab-community").classList.add("active");
+      if (mode) document.getElementById("comm-action-type").value = mode;
+      if (company) document.getElementById("comm-company").value = company;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
 
     const STATUS_PILL = (s) => {
       if (s === "Expansion Wave") return ["exp", "Expanding"];
@@ -335,6 +386,8 @@
       renderMacro();
       renderBacktest();
       renderNews();
+      renderPolls();
+      setupCommunityForm();
     }
 
     function kpi(label, val, sub, color) {
@@ -400,6 +453,8 @@
         <div class="actions" style="margin-bottom:14px;">
           ${jobsBtn}
           <a class="btn" href="${f.jobs_portal_url}" target="_blank">Search in India-Startups-Hiring</a>
+          <button class="btn" onclick="openCommunityTab('suggest', decodeURIComponent('${encodeURIComponent(f.company)}'))">Suggest Update</button>
+          <button class="btn" style="border-color:#fca5a5; color:#991b1b;" onclick="openCommunityTab('remove', decodeURIComponent('${encodeURIComponent(f.company)}'))">Report / Remove</button>
         </div>
         <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.86rem;">
           <strong>Signals Observed (${f.confidence} Confidence):</strong>
@@ -489,12 +544,67 @@
       `).join("");
     }
 
+    function renderPolls() {
+      const box = document.getElementById("polls-container");
+      if (!POLLS || !POLLS.polls) { box.innerHTML = '<p class="kpi-sub">Polls unavailable.</p>'; return; }
+      box.innerHTML = POLLS.polls.map(poll => {
+        const total = Object.values(poll.options).reduce((a, b) => a + Number(b || 0), 0) || 1;
+        const rows = Object.entries(poll.options).map(([opt, cnt]) => {
+          const pct = ((Number(cnt) / total) * 100).toFixed(0);
+          const voteUrl = `${REPO_BASE}?template=hiring_poll_vote.yml&poll_id=${encodeURIComponent(poll.id)}&choice=${encodeURIComponent(opt)}`;
+          return `
+            <div style="margin-bottom:9px;">
+              <div style="display:flex; justify-content:space-between; gap:8px; font-size:0.84rem; align-items:center;">
+                <span>${opt}</span>
+                <span><strong>${cnt}</strong> (${pct}%) <a href="${voteUrl}" target="_blank" style="margin-left:6px; color:var(--accent); font-weight:700; text-decoration:none;">Vote &rarr;</a></span>
+              </div>
+              <div style="height:8px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-top:4px;">
+                <div style="height:100%; width:${pct}%; background:var(--accent); border-radius:999px;"></div>
+              </div>
+            </div>
+          `;
+        }).join("");
+        return `
+          <div class="entity-item" style="cursor:default; margin-bottom:14px;">
+            <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:8px;">
+              <strong>${poll.question}</strong>
+              <span class="pill preats">${poll.category}</span>
+            </div>
+            ${rows}
+            <div class="kpi-sub">Total verified votes: ${total} &bull; Powered by GitHub Issue-Ops</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setupCommunityForm() {
+      const btn = document.getElementById("comm-submit-btn");
+      if (!btn || btn.dataset.bound) return;
+      btn.dataset.bound = "1";
+      btn.addEventListener("click", () => {
+        const kind = document.getElementById("comm-action-type").value;
+        const comp = document.getElementById("comm-company").value.trim();
+        const url = document.getElementById("comm-url").value.trim();
+        const details = document.getElementById("comm-details").value.trim();
+        let targetUrl = "";
+        if (kind === "suggest") {
+          targetUrl = `${REPO_BASE}?template=suggest_signal.yml&company_or_feature=${encodeURIComponent(comp)}&source_url=${encodeURIComponent(url)}&details=${encodeURIComponent(details)}`;
+        } else {
+          const reqLabel = kind === "remove" ? "Request Full Listing Removal (Opt-Out)" : "Dispute or Correct Caution / Runway Flag";
+          targetUrl = `${REPO_BASE}?template=report_or_remove.yml&request_type=${encodeURIComponent(reqLabel)}&company=${encodeURIComponent(comp)}&verification_url=${encodeURIComponent(url)}&details=${encodeURIComponent(details)}`;
+        }
+        window.open(targetUrl, "_blank");
+      });
+    }
+
     Promise.all([
       fetch("data/predictions.json").then(r => r.json()),
-      fetch("data/backtest_accuracy.json").then(r => r.json())
-    ]).then(([p, b]) => {
+      fetch("data/backtest_accuracy.json").then(r => r.json()),
+      fetch("data/polls.json").then(r => r.json()).catch(() => null)
+    ]).then(([p, b, polls]) => {
       PRED = p;
       BACK = b;
+      POLLS = polls;
       renderAll();
     }).catch(err => {
       document.getElementById("summary-kpis").innerHTML = `<div class="card">Failed loading prediction data (${err}). Run <code>python run_pulse.py</code> cleanly.</div>`;

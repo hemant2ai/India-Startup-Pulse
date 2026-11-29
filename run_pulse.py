@@ -29,11 +29,15 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
     if hist_data:
         (cache_dir / "history.json").write_text(json.dumps(hist_data, indent=2), encoding="utf-8")
 
+    supp_path = repo_root / "data" / "suppressions.json"
+    suppressions = json.loads(supp_path.read_text(encoding="utf-8")) if supp_path.exists() else {}
+
     predictions = build_predictions_payload(
         hub_data=hub_data,
         history_data=hist_data,
         live_rss=rss_items,
         sources_cfg=cfg,
+        suppressions=suppressions,
         warnings=[*w1, *w2],
     )
     backtest = compute_backtest_accuracy(

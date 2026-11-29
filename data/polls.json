@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-11-30T00:00:00Z",
+  "note": "Public Hiring Polls updated automatically via GitHub Issue-Ops (1 verified GitHub handle = 1 vote per poll). Heuristic community sentiment — not scientific polling.",
+  "polls": [
+    {
+      "id": "india-hiring-pulse-2026",
+      "question": "How does Indian startup hiring feel in your role right now?",
+      "category": "Market Sentiment",
+      "options": {
+        "Picking up — Getting callbacks from Seed/Series A teams": 14,
+        "Selective — Only senior/AI/revenue roles moving fast": 27,
+        "Slow / Frozen — Many ghost reqs or long interview loops": 19,
+        "Pre-IPO / GCCs — Best stability right now": 11
+      },
+      "voters": []
+    },
+    {
+      "id": "offer-priority-2026",
+      "question": "What worries you MOST before joining an Indian startup today?",
+      "category": "Candidate Priority",
+      "options": {
+        "Cash runway & sudden layoff risk": 31,
+        "Paper ESOPs vs actual cash/liquidity": 22,
+        "70-hour grind / toxic middle management": 16,
+        "Fake or stalled ATS job postings": 12
+      },
+      "voters": []
+    },
+    {
+      "id": "sector-wave-2026",
+      "question": "Which Indian sector do you expect to hire fastest next 90 days?",
+      "category": "90-Day Forecast",
+      "options": {
+        "AI Agents, Voice AI & Applied ML": 29,
+        "Quick Commerce, D2C & Supply Chain": 14,
+        "EV, Battery & DeepTech Manufacturing": 13,
+        "B2B SaaS & DevTools (Global GTM)": 15
+      },
+      "voters": []
+    }
+  ]
+}

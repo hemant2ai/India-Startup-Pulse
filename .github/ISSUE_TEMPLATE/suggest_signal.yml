@@ -1,0 +1,35 @@
+name: Suggest Startup, Signal, or Feature
+description: Suggest an Indian startup, ATS career link, RSS feed, or feature idea for India-Startup-Pulse.
+title: "[SUGGESTION] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: suggestion_type
+    attributes:
+      label: Suggestion Type
+      options:
+        - Add Indian Startup / ATS Link
+        - Share Funding / Expansion / Hiring Signal
+        - Request New Portal Feature / Metric
+        - Suggest New Public Data Source
+    validations:
+      required: true
+  - type: input
+    id: company_or_feature
+    attributes:
+      label: Startup Name or Feature Title
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Website, Careers Link, or News URL
+      placeholder: https://...
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Why It Helps Users
+    validations:
+      required: true

@@ -1,0 +1,46 @@
+name: Report Inaccuracy or Request Removal (Opt-Out)
+description: Report outdated info, dispute a caution/runway flag, or request removal of a company listing from India-Startup-Pulse.
+title: "[REPORT / REMOVE] "
+labels: ["report-remove"]
+body:
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Action Requested
+      options:
+        - Request Full Listing Removal (Opt-Out)
+        - Dispute or Correct Caution / Runway Flag
+        - Report Outdated Job Count / Broken Link
+        - Update Undisclosed Funding / Bootstrapped Profitability
+    validations:
+      required: true
+  - type: input
+    id: company
+    attributes:
+      label: Startup / Company Name
+    validations:
+      required: true
+  - type: dropdown
+    id: requester_role
+    attributes:
+      label: Your Relation
+      options:
+        - Founder / Official Representative
+        - HR / Recruiting Team
+        - Employee / Candidate
+        - Community Reviewer
+    validations:
+      required: true
+  - type: input
+    id: verification_url
+    attributes:
+      label: Official Proof / Domain Link (for corrections)
+      placeholder: https://...
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Reason / Correction Details
+    validations:
+      required: true
