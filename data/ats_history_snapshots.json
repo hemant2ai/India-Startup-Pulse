@@ -2,15 +2,16 @@
   {
     "date": "2026-11-29",
     "summary": {
-      "total_entities_analyzed": 146,
+      "total_entities_analyzed": 148,
       "total_live_open_roles": 400,
       "expansion_wave_count": 9,
-      "pre_ats_window_count": 5,
-      "pre_ipo_count": 0,
+      "pre_ats_window_count": 6,
+      "pre_ipo_count": 1,
       "caution_watchlist_count": 9,
       "status_counts": {
         "Expansion Wave": 9,
-        "Pre-ATS Cold-Pitch Window": 5,
+        "Pre-IPO / Liquidity Track": 1,
+        "Pre-ATS Cold-Pitch Window": 6,
         "Verify Runway / Caution": 9,
         "Steady Selective Hiring": 13,
         "Quiet / Unconfirmed ATS": 110
@@ -62,6 +63,11 @@
         "open_roles": 9,
         "risk": "Low"
       },
+      "Battery Smart": {
+        "status": "Pre-IPO / Liquidity Track",
+        "open_roles": 0,
+        "risk": "Low"
+      },
       "Finnable": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
@@ -78,6 +84,11 @@
         "risk": "Low"
       },
       "Lakshya Aerotech": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "Namma Yatri": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "Low"
@@ -603,16 +614,6 @@
         "risk": "Watch"
       },
       "PrimeVault": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Watch"
-      },
-      "Procol": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Watch"
-      },
-      "Quicko": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Watch"

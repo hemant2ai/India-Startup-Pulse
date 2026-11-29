@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-11-29T19:36:31Z",
+  "generated_at": "2026-11-29T19:37:06Z",
   "upstream_hub_generated_at": "2026-11-29T15:20:43Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 146,
+    "total_entities_analyzed": 148,
     "total_live_open_roles": 400,
     "expansion_wave_count": 9,
-    "pre_ats_window_count": 5,
-    "pre_ipo_count": 0,
+    "pre_ats_window_count": 6,
+    "pre_ipo_count": 1,
     "caution_watchlist_count": 9,
     "status_counts": {
       "Expansion Wave": 9,
-      "Pre-ATS Cold-Pitch Window": 5,
+      "Pre-IPO / Liquidity Track": 1,
+      "Pre-ATS Cold-Pitch Window": 6,
       "Verify Runway / Caution": 9,
       "Steady Selective Hiring": 13,
       "Quiet / Unconfirmed ATS": 110
@@ -33,16 +34,16 @@
       ]
     },
     {
-      "sector": "AI / Agents & Infra",
-      "startups": 5,
+      "sector": "Aero / EV / Hardware",
+      "startups": 3,
       "open_roles": 0,
-      "expansion_count": 5,
+      "expansion_count": 3,
       "caution_count": 0,
       "top_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
       ]
     },
     {
@@ -59,6 +60,58 @@
       ]
     },
     {
+      "sector": "Fintech / Lending",
+      "startups": 1,
+      "open_roles": 0,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ]
+    },
+    {
+      "sector": "D2C / Retail",
+      "startups": 1,
+      "open_roles": 0,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ]
+    },
+    {
+      "sector": "Mobility / Logistics",
+      "startups": 1,
+      "open_roles": 0,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ]
+    },
+    {
+      "sector": "HealthTech / MedTech",
+      "startups": 1,
+      "open_roles": 0,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ]
+    },
+    {
       "sector": "D2C Fashion Tech",
       "startups": 1,
       "open_roles": 36,
@@ -69,57 +122,6 @@
         "Senior Backend / Distributed Systems",
         "Product Manager (Core)",
         "Supply Chain & City Ops Lead"
-      ]
-    },
-    {
-      "sector": "B2B, Marketing",
-      "startups": 1,
-      "open_roles": 11,
-      "expansion_count": 0,
-      "caution_count": 0,
-      "top_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ]
-    },
-    {
-      "sector": "Payroll & Consent APIs",
-      "startups": 1,
-      "open_roles": 6,
-      "expansion_count": 0,
-      "caution_count": 0,
-      "top_roles": [
-        "Technical Product Manager",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ]
-    },
-    {
-      "sector": "Healthcare, Consumer Health and Wellness",
-      "startups": 3,
-      "open_roles": 2,
-      "expansion_count": 0,
-      "caution_count": 0,
-      "top_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ]
-    },
-    {
-      "sector": "HealthTech",
-      "startups": 1,
-      "open_roles": 0,
-      "expansion_count": 0,
-      "caution_count": 1,
-      "top_roles": [
-        "Revenue-Critical AE / Key Accounts",
-        "Retention & Support Lead",
-        "Core Systems Generalist (Backfill Only)"
       ]
     }
   ],
@@ -866,11 +868,55 @@
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
     },
     {
+      "company": "Battery Smart",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "IPO",
+      "sector": "Aero / EV / Hardware",
+      "vc_backers": "Reported Signal",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-IPO / Liquidity Track",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Low",
+      "layman_summary": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.",
+      "reasons": [
+        "Public conversion / SEBI DRHP / ESOP liquidity track detected in open filings & press."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "With public-listing preparations underway, what is the expected ESOP exercise/liquidity timeline?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Sun, 29 Nov 2026 13:40)",
+          "url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+          "headline": "Exclusive: Battery Smart converts into public company after back-to-back fundraises"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
       "company": "Finnable",
       "ecosystem": "News Radar (Entrackr)",
       "stage": "Series C",
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 405 Cr",
+      "sector": "Fintech / Lending",
+      "vc_backers": "Rs405Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "confidence": "Low",
@@ -884,10 +930,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -902,7 +948,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Thu, 26 Nov 2026 11:07:26)",
+          "label": "Entrackr (Thu, 26 Nov 2026 11:07)",
           "url": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322",
           "headline": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others"
         }
@@ -913,8 +959,8 @@
       "company": "GIVA",
       "ecosystem": "News Radar (Entrackr)",
       "stage": "Reported in News",
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 90 Cr",
+      "sector": "D2C / Retail",
+      "vc_backers": "Rs90Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "confidence": "Low",
@@ -928,10 +974,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -946,7 +992,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Thu, 26 Nov 2026 11:09:07)",
+          "label": "Entrackr (Thu, 26 Nov 2026 11:09)",
           "url": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
           "headline": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion"
         }
@@ -957,8 +1003,8 @@
       "company": "Green Aero",
       "ecosystem": "News Radar (Entrackr)",
       "stage": "Series A",
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "$14 Mn",
+      "sector": "Aero / EV / Hardware",
+      "vc_backers": "$14Mn",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "confidence": "Low",
@@ -972,10 +1018,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -990,7 +1036,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Thu, 26 Nov 2026 10:54:33)",
+          "label": "Entrackr (Thu, 26 Nov 2026 10:54)",
           "url": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
           "headline": "Green Aero raises $14 Mn led by Crane Ventures"
         }
@@ -1000,9 +1046,9 @@
     {
       "company": "Lakshya Aerotech",
       "ecosystem": "News Radar (Entrackr)",
-      "stage": "seed",
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 2.5 Cr",
+      "stage": "Seed",
+      "sector": "Aero / EV / Hardware",
+      "vc_backers": "Rs2.5Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "confidence": "Low",
@@ -1016,10 +1062,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -1034,7 +1080,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 25 Nov 2026 15:27:18)",
+          "label": "Entrackr (Wed, 25 Nov 2026 15:27)",
           "url": "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370",
           "headline": "Lakshya Aerotech raises Rs 2.5 Cr seed round from Samkhyaa Group promoter"
         }
@@ -1042,11 +1088,11 @@
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
     },
     {
-      "company": "OSSO",
+      "company": "Namma Yatri",
       "ecosystem": "News Radar (Entrackr)",
-      "stage": "extended seed",
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 2.5 Cr",
+      "stage": "pre-Series A",
+      "sector": "Mobility / Logistics",
+      "vc_backers": "Rs27.25Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "confidence": "Low",
@@ -1060,10 +1106,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -1078,7 +1124,51 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 25 Nov 2026 17:24:52)",
+          "label": "Entrackr (Fri, 27 Nov 2026 09:58)",
+          "url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
+          "headline": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation"
+        }
+      ],
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+    },
+    {
+      "company": "OSSO",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Extended Seed",
+      "sector": "HealthTech / MedTech",
+      "vc_backers": "Rs2.5Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Low",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Wed, 25 Nov 2026 17:24)",
           "url": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772",
           "headline": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round"
         }
@@ -7373,554 +7463,495 @@
   "news_digest": [
     {
       "source": "Entrackr",
-      "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
-      "link": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
-      "published": "Sun, 29 Nov 2026 13:40:57",
-      "summary": "Battery-swapping startup Battery Smart is preparing for a potential initial public offering (IPO) as it moves to convert itself from a private limited company into a public limited company. The company's shareholders have approved a proposal to convert Battery",
-      "categories": [
-        "Exclusive",
-        "All Stories"
-      ],
-      "company_hint": "",
+      "company_hint": "Battery Smart",
       "amount_label": "",
       "round_stage": "IPO",
+      "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+      "summary": "Battery-swapping startup Battery Smart  is preparing for a potential initial public offering (IPO) as it moves to convert itself from a private limited company into a public limited company. \n The company's shareholders ",
+      "link": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+      "published": "Sun, 29 Nov 2026 13:40",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Liquidity Signal",
+      "sector": "Aero / EV / Hardware",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Hiring"
     },
     {
       "source": "Entrackr",
-      "title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
-      "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
-      "published": "Sat, 28 Nov 2026 11:17:39",
-      "summary": "This week, 15 Indian startups raised $190.18 million across three growth-stage and 11 early-stage deals, including one undisclosed round. The week also witnessed five key appointments, four fund launches, three acquisitions, 340 employee layoffs and an ESOP bu",
-      "categories": [
-        "Weekly Funding Report",
-        "Report",
-        "All Stories"
-      ],
       "company_hint": "",
       "amount_label": "$190.18 million",
       "round_stage": "",
-      "event_type": "Layoff / Caution",
-      "sector": "AI / Agents & Infra"
+      "title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
+      "summary": "This week, 15 Indian startups raised $190.18 million across three growth-stage and 11 early-stage deals, including one undisclosed round. The week also witnessed five key appointments, four fund launches, three acquisiti",
+      "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
+      "published": "Sat, 28 Nov 2026 11:17",
+      "ats_status": "Market Signal",
+      "event_type": "Weekly Digest",
+      "risk_signal": "Market Digest",
+      "sector": "Ecosystem Macro",
+      "predicted_roles": [
+        "Track Newly Funded Cos.",
+        "Cold-Pitch Seed Founders"
+      ],
+      "prep_focus": "Spot newly backed startups inside the weekly report and reach out 2–6 weeks before ATS boards go live.",
+      "hiring_window": "Weekly Macro Signal"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs52Cr",
+      "round_stage": "",
       "title": "Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
+      "summary": "Logistics major Delhivery has initiated arbitration proceedings against the former shareholders of Ecom Express, seeking Rs 51.88 crore in compensation for losses identified after its acquisition of the logistics company",
       "link": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794",
-      "published": "Fri, 27 Nov 2026 21:26:30",
-      "summary": "Logistics major Delhivery has initiated arbitration proceedings against the former shareholders of Ecom Express, seeking Rs 51.88 crore in compensation for losses identified after its acquisition of the logistics company in July 2025. In a stock exchange filin",
-      "categories": [
-        "News",
-        "All Stories"
+      "published": "Fri, 27 Nov 2026 21:26",
+      "ats_status": "Market Signal",
+      "event_type": "Layoff / Caution",
+      "risk_signal": "Caution / Risk",
+      "sector": "Mobility / Logistics",
+      "predicted_roles": [
+        "Verify Runway First",
+        "Core Revenue / Profitability Roles"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 52 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "prep_focus": "Check burn rate, recent restructuring & profitability trajectory before investing interview prep.",
+      "hiring_window": "Wait / Verify Runway"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs400Cr",
+      "round_stage": "",
       "title": "Foxtale’s income nearly doubles to Rs 400 Cr in FY26; losses narrow 10%",
+      "summary": "India’s skincare and beauty market has become increasingly competitive, with homegrown brands such as Minimalist, Innovist, Sugar Cosmetics and Foxtale vying for a larger share of the market. While some brands have manag",
       "link": "https://entrackr.com/fintrackr/foxtales-income-nearly-doubles-to-rs-400-cr-in-fy26-losses-narrow-10-12844924",
-      "published": "Fri, 27 Nov 2026 14:00:37",
-      "summary": "India’s skincare and beauty market has become increasingly competitive, with homegrown brands such as Minimalist, Innovist, Sugar Cosmetics and Foxtale vying for a larger share of the market. While some brands have managed to scale their revenue and turn profi",
-      "categories": [
-        "Fintrackr",
-        "All Stories"
+      "published": "Fri, 27 Nov 2026 14:00",
+      "ats_status": "Market Signal",
+      "event_type": "Revenue Growth",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 400 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
+      "hiring_window": "Series A/Growth Hiring (2–6 wks)"
     },
     {
       "source": "Entrackr",
-      "title": "Swiggy’s Instamart to cut 340 roles amid restructuring and GenAI push",
-      "link": "https://entrackr.com/news/swiggys-instamart-to-cut-340-roles-amid-restructuring-and-genai-push-12845148",
-      "published": "Fri, 27 Nov 2026 12:16:48",
-      "summary": "Swiggy’s quick commerce arm Instamart is set to impact around 340 roles as part of an organisational restructuring, with the company looking to bring in new ways of working and increase the use of generative AI (GenAI), sources told Entrackr. The changes are a",
-      "categories": [
-        "News",
-        "All Stories"
-      ],
       "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "Entrackr",
+      "amount_label": "$15Mn",
+      "round_stage": "Series A",
       "title": "Decoding: Henfruit founder retains 58.08% stake after $15 Mn Series A",
+      "summary": "Branded egg company Henfruit has raised Rs 143.5 crore ($15 million) in its Series A round at a valuation of around Rs 494 crore ($54 million). While the company has not disclosed the complete details of the transaction,",
       "link": "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932",
-      "published": "Fri, 27 Nov 2026 11:15:52",
-      "summary": "Branded egg company Henfruit has raised Rs 143.5 crore ($15 million) in its Series A round at a valuation of around Rs 494 crore ($54 million). While the company has not disclosed the complete details of the transaction, we have decoded the funding round, its ",
-      "categories": [
-        "Decoding",
-        "All Stories"
-      ],
-      "company_hint": "",
-      "amount_label": "$15 Mn",
-      "round_stage": "Series A",
+      "published": "Fri, 27 Nov 2026 11:15",
+      "ats_status": "Market Signal",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
+      "hiring_window": "Series A/Growth Hiring (2–6 wks)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs105",
+      "round_stage": "IPO",
       "title": "FirstCry-backed Swara Baby Products fixes Rs 105-111 price band for Rs 800 Cr IPO",
+      "summary": "FirstCry-backed Swara Baby Products has fixed the price band for its initial public offering (IPO) at Rs 105-111 per share. The company will open its Rs 800 crore IPO for subscription on December 2.  \n  The issue compris",
       "link": "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862",
-      "published": "Fri, 27 Nov 2026 10:54:42",
-      "summary": "FirstCry-backed Swara Baby Products has fixed the price band for its initial public offering (IPO) at Rs 105-111 per share. The company will open its Rs 800 crore IPO for subscription on December 2. The issue comprises a fresh issue of Rs 500 crore and an offe",
-      "categories": [
-        "News",
-        "All Stories"
-      ],
-      "company_hint": "",
-      "amount_label": "Rs 105",
-      "round_stage": "IPO",
+      "published": "Fri, 27 Nov 2026 10:54",
+      "ats_status": "Market Signal",
       "event_type": "IPO / Public Track",
-      "sector": "Indian Tech Startup"
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Hiring"
     },
     {
       "source": "Entrackr",
-      "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
-      "link": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-      "published": "Fri, 27 Nov 2026 09:58:42",
-      "summary": "Google-backed ride-hailing platform Namma Yatri has raised Rs 27.25 crore in an ongoing pre-Series A funding round led by new investor Michael & Susan Dell Foundation, with participation from Narayana Hrudayalaya Limited. In March 2026, Bengaluru-based company",
-      "categories": [
-        "Exclusive",
-        "All Stories"
-      ],
-      "company_hint": "",
-      "amount_label": "Rs 27.25 Cr",
+      "company_hint": "Namma Yatri",
+      "amount_label": "Rs27.25Cr",
       "round_stage": "pre-Series A",
+      "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
+      "summary": "Google-backed ride-hailing platform Namma Yatri has raised Rs 27.25 crore in an ongoing pre-Series A funding round led by new investor Michael & Susan Dell Foundation, with participation from Narayana Hrudayalaya Limited",
+      "link": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
+      "published": "Fri, 27 Nov 2026 09:58",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "Mobility / Logistics",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "High ESOP leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Cold-Pitch Founders (2–6 wks pre-ATS)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs262Cr",
+      "round_stage": "",
       "title": "Norwest Venture Partners sells 2.15% stake in Amagi for Rs 262 Cr through block deal",
+      "summary": "Global investment firm Norwest Venture Partners has offloaded a 2.15% stake in SaaS company Amagi through a block deal worth Rs 262.44 crore.   \n  According to exchange data, Norwest Venture Partners X Mauritius sold 47.",
       "link": "https://entrackr.com/news/norwest-venture-partners-sells-215-stake-in-amagi-for-rs-262-cr-through-block-deal-12844123",
-      "published": "Thu, 26 Nov 2026 22:22:35",
-      "summary": "Global investment firm Norwest Venture Partners has offloaded a 2.15% stake in SaaS company Amagi through a block deal worth Rs 262.44 crore. According to exchange data, Norwest Venture Partners X Mauritius sold 47.37 lakh shares at Rs 554 each on the NSE. The",
-      "categories": [
-        "News",
-        "All Stories"
+      "published": "Thu, 26 Nov 2026 22:22",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 262 Cr",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "B2B SaaS & DevTools"
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to AI / SaaS.",
+      "hiring_window": "Series A/Growth Hiring (2–6 wks)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs37.5Cr",
+      "round_stage": "",
       "title": "Namma Yatri's revenue grows 89% to Rs 37.5 Cr in FY26; losses narrow 15%",
+      "summary": "Namma Yatri entered the ride-hailing market in 2022 as an auto-rickshaw booking platform. It adopted a different approach in a segment dominated by Uber, Rapido and Ola. The Bengaluru-based company reported an 89.4% year",
       "link": "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953",
-      "published": "Thu, 26 Nov 2026 14:25:01",
-      "summary": "Namma Yatri entered the ride-hailing market in 2022 as an auto-rickshaw booking platform. It adopted a different approach in a segment dominated by Uber, Rapido and Ola. The Bengaluru-based company reported an 89.4% year-on-year increase in operating revenue i",
-      "categories": [
-        "Fintrackr",
-        "All Stories"
+      "published": "Thu, 26 Nov 2026 14:25",
+      "ats_status": "Market Signal",
+      "event_type": "Revenue Growth",
+      "risk_signal": "Positive / Capital",
+      "sector": "Mobility / Logistics",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 37.5 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Mobility / Logistics.",
+      "hiring_window": "Series A/Growth Hiring (2–6 wks)"
     },
     {
       "source": "Entrackr",
-      "title": "Nexent Capital launches $1 Bn fund for AI infra, advanced energy investments",
-      "link": "https://entrackr.com/snippets/nexent-capital-launches-1-bn-fund-for-ai-infra-advanced-energy-investments-12842840",
-      "published": "Thu, 26 Nov 2026 13:47:16",
-      "summary": "Nexent Capital IFSC has launched Nexent Capital ADGM Fund I, a closed-end fund targeting $1 billion in capital commitments, with the corpus expandable to $1.6 billion. The fund will focus on quantum-ready AI infrastructure and advanced energy investments. The ",
-      "categories": [
-        "Snippets"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "Entrackr",
-      "title": "Uber appoints former Zomato food delivery CEO Rakesh Ranjan as India president",
-      "link": "https://entrackr.com/snippets/uber-appoints-former-zomato-food-delivery-ceo-rakesh-ranjan-as-india-president-12842354",
-      "published": "Thu, 26 Nov 2026 11:21:53",
-      "summary": "Uber has appointed former Zomato food delivery CEO Rakesh Ranjan as president for India and South Asia. He will take charge from January 4, 2027, and report to Dom Taylor, Uber’s regional general manager for Asia Pacific. The appointment follows the departure ",
-      "categories": [
-        "Snippets"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "D2C & Quick Commerce"
-    },
-    {
-      "source": "Entrackr",
-      "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
-      "link": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
-      "published": "Thu, 26 Nov 2026 11:09:07",
-      "summary": "Jewellery brand GIVA has raised Rs 90 crore in debt financing from alternative credit platform BlackSoil, its second fundraise in November. The latest financing comes shortly after GIVA raised over $100 million in a funding round led by Multiples Alternate Ass",
-      "categories": [
-        "News",
-        "All Stories"
-      ],
       "company_hint": "GIVA",
-      "amount_label": "Rs 90 Cr",
+      "amount_label": "Rs90Cr",
       "round_stage": "",
+      "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
+      "summary": "Jewellery brand GIVA has raised Rs 90 crore in debt financing from alternative credit platform BlackSoil, its second fundraise in November.  \n  The latest financing comes shortly after GIVA raised over    $100 million   ",
+      "link": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
+      "published": "Thu, 26 Nov 2026 11:09",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Retail Expansion Mgr",
+        "Marketplace Ops",
+        "Supply Chain",
+        "Store Analytics"
+      ],
+      "prep_focus": "Prep D2C inventory turns, city expansion playbooks, quick-commerce & omnichannel ops metrics.",
+      "hiring_window": "Active Expansion Hiring (2–4 wks)"
     },
     {
       "source": "Entrackr",
-      "title": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
-      "link": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322",
-      "published": "Thu, 26 Nov 2026 11:07:26",
-      "summary": "Finnable has raised Rs 405 crore in its Series C round from a mix of new and existing investors as it looks to expand its lending business across multiple products. The round saw participation from Bharat Value Fund, part of Pantomath Group, Pratithi Investmen",
-      "categories": [
-        "News",
-        "All Stories"
-      ],
       "company_hint": "Finnable",
-      "amount_label": "Rs 405 Cr",
+      "amount_label": "Rs405Cr",
       "round_stage": "Series C",
+      "title": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
+      "summary": "Finnable has raised Rs 405 crore in its Series C round from a mix of new and existing investors as it looks to expand its lending business across multiple products.  \n  The round saw participation from Bharat Value Fund,",
+      "link": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322",
+      "published": "Thu, 26 Nov 2026 11:07",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Backend Payments / Core",
+        "Credit Risk & Data",
+        "Collections Tech",
+        "RBI Compliance"
+      ],
+      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
+      "hiring_window": "Active Scale Hiring"
     },
     {
       "source": "Entrackr",
-      "title": "Green Aero raises $14 Mn led by Crane Ventures",
-      "link": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
-      "published": "Thu, 26 Nov 2026 10:54:33",
-      "summary": "Bengaluru-based aerospace startup Green Aero has raised $14 million in a Series A funding round led by Crane Ventures. The round also saw participation from 3one4 Capital, Antler Elevate and existing investors pi Ventures, Antler India and Rebalance. Back in J",
-      "categories": [
-        "News",
-        "All Stories"
-      ],
       "company_hint": "Green Aero",
-      "amount_label": "$14 Mn",
+      "amount_label": "$14Mn",
       "round_stage": "Series A",
+      "title": "Green Aero raises $14 Mn led by Crane Ventures",
+      "summary": "Bengaluru-based aerospace startup Green Aero has raised $14 million in a Series A funding round led by Crane Ventures. The round also saw participation from 3one4 Capital, Antler Elevate and existing investors pi Venture",
+      "link": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
+      "published": "Thu, 26 Nov 2026 10:54",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "Aero / EV / Hardware",
+      "predicted_roles": [
+        "Embedded / Firmware",
+        "Controls / Robotics",
+        "Mechanical / CAD",
+        "Test Systems Eng"
+      ],
+      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
+      "hiring_window": "Cold-Pitch Founders (2–6 wks pre-ATS)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs105Cr",
+      "round_stage": "",
       "title": "Kiwi spends Rs 105 Cr on ads; earns Rs 16 Cr revenue in FY26",
+      "summary": "India's credit-on-UPI market has attracted several fintech startups looking to tap the growing adoption of digital payments and RuPay credit cards. Kiwi has built its business around this emerging opportunity, but moneti",
       "link": "https://entrackr.com/fintrackr/kiwi-spends-rs-105-cr-on-ads-earns-rs-16-cr-revenue-in-fy26-12842213",
-      "published": "Thu, 26 Nov 2026 10:34:42",
-      "summary": "India's credit-on-UPI market has attracted several fintech startups looking to tap the growing adoption of digital payments and RuPay credit cards. Kiwi has built its business around this emerging opportunity, but monetising the model remains a challenge, with",
-      "categories": [
-        "Fintrackr",
-        "All Stories"
+      "published": "Thu, 26 Nov 2026 10:34",
+      "ats_status": "Market Signal",
+      "event_type": "Acquisition",
+      "risk_signal": "M&A Integration",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Backend Payments / Core",
+        "Credit Risk & Data",
+        "Collections Tech",
+        "RBI Compliance"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 105 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
+      "hiring_window": "Cold-Pitch Founders (2–6 wks pre-ATS)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "IPO",
       "title": "Zostel moves Delhi HC to revive 7% stake claim in OYO parent",
+      "summary": "Zostel has approached the Delhi High Court seeking to revive its claim to a 7% stake in Oravel Stays, OYO's parent company, as it moves towards a proposed IPO.  \n  The company has challenged a May 2025 order that set asi",
       "link": "https://entrackr.com/snippets/zostel-moves-delhi-hc-to-revive-7-stake-claim-in-oyo-parent-12841558",
-      "published": "Thu, 26 Nov 2026 00:15:03",
-      "summary": "Zostel has approached the Delhi High Court seeking to revive its claim to a 7% stake in Oravel Stays, OYO's parent company, as it moves towards a proposed IPO. The company has challenged a May 2025 order that set aside a 2021 arbitral award recognising its ent",
-      "categories": [
-        "Snippets"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "IPO",
+      "published": "Thu, 26 Nov 2026 00:15",
+      "ats_status": "Market Signal",
       "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Hiring"
     },
     {
       "source": "Entrackr",
-      "title": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
-      "link": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772",
-      "published": "Wed, 25 Nov 2026 17:24:52",
-      "summary": "Gurugram-based orthopaedic healthcare startup OSSO has raised Rs 2.5 crore as part of its extended seed funding round. The company will use the fresh capital to expand its clinical capabilities and presence across the National Capital Region (NCR), OSSO said i",
-      "categories": [
-        "Snippets"
-      ],
       "company_hint": "OSSO",
-      "amount_label": "Rs 2.5 Cr",
-      "round_stage": "extended seed",
+      "amount_label": "Rs2.5Cr",
+      "round_stage": "Extended Seed",
+      "title": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
+      "summary": "Gurugram-based orthopaedic healthcare startup OSSO has raised Rs 2.5 crore as part of its extended seed funding round.  \n  The company will use the fresh capital to expand its clinical capabilities and presence across th",
+      "link": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772",
+      "published": "Wed, 25 Nov 2026 17:24",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "HealthTech / MedTech",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "High ESOP leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Cold-Pitch Founders (2–6 wks pre-ATS)"
     },
     {
       "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs726Cr",
+      "round_stage": "",
       "title": "Libas’ revenue grows 19% to Rs 726 Cr in FY26; losses narrow marginally",
+      "summary": "India’s ethnic wear market is seeing growing competition from established brands such as Biba, Manyavar and Fabindia, alongside newer labels targeting demand for contemporary ethnic and fusion wear. Players such as Libas",
       "link": "https://entrackr.com/fintrackr/libas-revenue-grows-19-to-rs-726-cr-in-fy26-losses-narrow-marginally-12840277",
-      "published": "Wed, 25 Nov 2026 15:54:20",
-      "summary": "India’s ethnic wear market is seeing growing competition from established brands such as Biba, Manyavar and Fabindia, alongside newer labels targeting demand for contemporary ethnic and fusion wear. Players such as Libas are building an omnichannel presence wi",
-      "categories": [
-        "Fintrackr",
-        "D2CTRACKR",
-        "All Stories"
+      "published": "Wed, 25 Nov 2026 15:54",
+      "ats_status": "Market Signal",
+      "event_type": "Revenue Growth",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Retail Expansion Mgr",
+        "Marketplace Ops",
+        "Supply Chain",
+        "Store Analytics"
       ],
-      "company_hint": "",
-      "amount_label": "Rs 726 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
+      "prep_focus": "Prep D2C inventory turns, city expansion playbooks, quick-commerce & omnichannel ops metrics.",
+      "hiring_window": "Active Expansion Hiring (2–4 wks)"
     },
     {
       "source": "Entrackr",
-      "title": "Lakshya Aerotech raises Rs 2.5 Cr seed round from Samkhyaa Group promoter",
-      "link": "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370",
-      "published": "Wed, 25 Nov 2026 15:27:18",
-      "summary": "Lakshya Aerotech has raised Rs 2.5 crore in a seed funding round from Santosh Kumar, promoter of Samkhyaa Group. The company will use the funds for research and development (R&D), engineering infrastructure, product development and strengthening its indigenous",
-      "categories": [
-        "Snippets"
-      ],
       "company_hint": "Lakshya Aerotech",
-      "amount_label": "Rs 2.5 Cr",
-      "round_stage": "seed",
+      "amount_label": "Rs2.5Cr",
+      "round_stage": "Seed",
+      "title": "Lakshya Aerotech raises Rs 2.5 Cr seed round from Samkhyaa Group promoter",
+      "summary": "Lakshya Aerotech has raised Rs 2.5 crore in a seed funding round from Santosh Kumar, promoter of Samkhyaa Group.  \n  The company will use the funds for research and development (R&D), engineering infrastructure, product ",
+      "link": "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370",
+      "published": "Wed, 25 Nov 2026 15:27",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "Aero / EV / Hardware",
+      "predicted_roles": [
+        "Embedded / Firmware",
+        "Controls / Robotics",
+        "Mechanical / CAD",
+        "Test Systems Eng"
+      ],
+      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
+      "hiring_window": "Cold-Pitch Founders (2–6 wks pre-ATS)"
     },
     {
       "source": "Inc42",
-      "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-      "link": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-      "published": "Sun, 29 Nov 2026 05:30:38",
-      "summary": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart’s headquarters in Bentonville in Arkansas for what should have been…",
-      "categories": [
-        "In-Depth",
-        "The Outline"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "Inc42",
-      "title": "Indian Startup IPO Tracker 2026",
-      "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-      "published": "Sun, 29 Nov 2026 00:22:54",
-      "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
-      "categories": [
-        "In-Depth",
-        "Listicle"
-      ],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "IPO",
+      "title": "Indian Startup IPO Tracker 2026",
+      "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+      "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "published": "Sun, 29 Nov 2026 00:22",
+      "ats_status": "Market Signal",
       "event_type": "IPO / Public Track",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "Inc42",
-      "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
-      "link": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
-      "published": "Sat, 28 Nov 2026 14:40:58",
-      "summary": "A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added…",
-      "categories": [
-        "News",
-        "Follow Up"
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
       ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Hiring"
     },
     {
       "source": "Inc42",
-      "title": "PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most",
-      "link": "https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/",
-      "published": "Sat, 28 Nov 2026 13:27:01",
-      "summary": "New-age tech stocks ended November’s final trading week on a mixed note, with PB Fintech leading the gainers. While 33…",
-      "categories": [
-        "News",
-        "Inc42 Markets"
-      ],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "$147Mn",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "Inc42",
-      "title": "Last Rites, Booked in Advance: India’s New Funeral Business",
-      "link": "https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/",
-      "published": "Sat, 28 Nov 2026 12:52:24",
-      "summary": "“No time for relationships, no company for parents. After hospitals, even ‘final farewells’ have now become a business,” an X…",
-      "categories": [
-        "News"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "Inc42",
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-      "published": "Sat, 28 Nov 2026 11:21:59",
-      "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
-      "categories": [
-        "In-Depth",
-        "Listicle"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "IPO / Public Track",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "Inc42",
-      "title": "Fintech Startups To Watch: Startups That Caught Our Eye In November",
-      "link": "https://inc42.com/startups/fintech-startups-to-watch-startups-that-caught-our-eye-in-november/",
-      "published": "Sat, 28 Nov 2026 09:37:11",
-      "summary": "It was a stormy November for the Indian fintech sector. Even as the Diwali season brought a surge in digital…",
-      "categories": [
-        "Startup Stories",
-        "Fintech Startups To Watch"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Fintech & Payments"
-    },
-    {
-      "source": "Inc42",
-      "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
-      "link": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
-      "published": "Sat, 28 Nov 2026 07:46:51",
-      "summary": "Next time you want to order groceries, book a restaurant, or check your bank balance, you may not have to…",
-      "categories": [
-        "In-Depth",
-        "Follow Up"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "Inc42",
-      "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-      "link": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
-      "published": "Sat, 28 Nov 2026 07:45:38",
-      "summary": "The Indian startup ecosystem continued to mature in FY26, with 22 new-age tech companies making their public market debut as…",
-      "categories": [
-        "In-Depth"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "Inc42",
-      "title": "How Kapiva Is Gearing Up On Its Growth Strategy As It Targets ₹1,000 Cr In Revenue",
-      "link": "https://inc42.com/startups/how-kapiva-is-gearing-up-on-its-growth-strategy-as-it-targets-%e2%82%b91000-cr-in-revenue/",
-      "published": "Sat, 28 Nov 2026 06:30:29",
-      "summary": "Ayurveda has been part of India’s healthcare landscape, with generations of consumers relying on it for their health and wellness…",
-      "categories": [
-        "Startup Stories",
-        "BrandLabs"
-      ],
-      "company_hint": "",
-      "amount_label": "₹1",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "D2C & Quick Commerce"
-    },
-    {
-      "source": "Inc42",
-      "title": "Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
-      "link": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
-      "published": "Sat, 28 Nov 2026 06:22:33",
-      "summary": "Logistics company Delhivery has initiated arbitration proceedings against Ecom Express’ former investors, British International Investment PLC, Eaglebay Investment, and PG…",
-      "categories": [
-        "News"
-      ],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "Inc42",
       "title": "From Finnable To M — Indian Startups Raised About $147 Mn This Week",
-      "link": "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/",
-      "published": "Sat, 28 Nov 2026 03:30:23",
       "summary": "The Indian startup funding market ended November on a softer note. Homegrown new-age tech ventures managed to raise a mere…",
-      "categories": [
-        "News",
-        "Funding Galore"
+      "link": "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/",
+      "published": "Sat, 28 Nov 2026 03:30",
+      "ats_status": "Market Signal",
+      "event_type": "Weekly Digest",
+      "risk_signal": "Market Digest",
+      "sector": "Ecosystem Macro",
+      "predicted_roles": [
+        "Track Newly Funded Cos.",
+        "Cold-Pitch Seed Founders"
       ],
-      "company_hint": "",
-      "amount_label": "$147 Mn",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "prep_focus": "Spot newly backed startups inside the weekly report and reach out 2–6 weeks before ATS boards go live.",
+      "hiring_window": "Weekly Macro Signal"
     },
     {
-      "source": "Inc42",
-      "title": "RBI Clubs 25 Card Payment Circulars Into A Single Framework",
-      "link": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
-      "published": "Fri, 27 Nov 2026 20:31:12",
-      "summary": "The Reserve Bank of India (RBI) has clubbed 25 existing circulars, governing debit, credit and prepaid card transactions, under a…",
-      "categories": [
-        "News"
-      ],
+      "source": "YourStory",
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "title": "Masters’ Union hit by widespread job cuts, employees say",
+      "summary": "Masters’ Union layoffs are estimated to have affected over 350 employees, disproportionately impacting sales staff and including recent hires, according to sources.",
+      "link": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
+      "published": "Fri, 27 Nov 2026 11:37",
+      "ats_status": "Market Signal",
+      "event_type": "Layoff / Caution",
+      "risk_signal": "Caution / Risk",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Verify Runway First",
+        "Core Revenue / Profitability Roles"
+      ],
+      "prep_focus": "Check burn rate, recent restructuring & profitability trajectory before investing interview prep.",
+      "hiring_window": "Wait / Verify Runway"
     },
     {
-      "source": "Inc42",
-      "title": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-      "link": "https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/",
-      "published": "Fri, 27 Nov 2026 15:26:19",
-      "summary": "Rapido’s food delivery platform Ownly is set to introduce distance-based delivery charges for customers in Bengaluru from November 30, marking…",
-      "categories": [
-        "News"
+      "source": "YourStory",
+      "company_hint": "",
+      "amount_label": "$25.2 million",
+      "round_stage": "",
+      "title": "AI app builder Rocket.new to shut down on December 31",
+      "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platf",
+      "link": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+      "published": "Sun, 29 Nov 2026 12:05",
+      "ats_status": "Market Signal",
+      "event_type": "Layoff / Caution",
+      "risk_signal": "Caution / Risk",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Verify Runway First",
+        "Core Revenue / Profitability Roles"
       ],
+      "prep_focus": "Check burn rate, recent restructuring & profitability trajectory before investing interview prep.",
+      "hiring_window": "Wait / Verify Runway"
+    },
+    {
+      "source": "YourStory",
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "D2C & Quick Commerce"
+      "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
+      "summary": "The last week of November saw a dip in venture capital funding and this was primarily due to lower number of deals.",
+      "link": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-21-27-vc-inflow-dips-on-modest-deal-activity",
+      "published": "Fri, 27 Nov 2026 13:40",
+      "ats_status": "Market Signal",
+      "event_type": "Weekly Digest",
+      "risk_signal": "Market Digest",
+      "sector": "Ecosystem Macro",
+      "predicted_roles": [
+        "Track Newly Funded Cos.",
+        "Cold-Pitch Seed Founders"
+      ],
+      "prep_focus": "Spot newly backed startups inside the weekly report and reach out 2–6 weeks before ATS boards go live.",
+      "hiring_window": "Weekly Macro Signal"
     },
     {
-      "source": "Inc42",
-      "title": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure",
-      "link": "https://inc42.com/buzz/cert-in-flags-five-cybersecurity-vulnerabilities-in-whatsapp-warns-of-data-exposure/",
-      "published": "Fri, 27 Nov 2026 15:16:11",
-      "summary": "India’s nodal cybersecurity agency CERT-In has flagged five vulnerabilities in Meta’s messenger platform WhatsApp which can be exploited by attackers…",
-      "categories": [
-        "News"
-      ],
+      "source": "YourStory",
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs51.88Cr",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "B2B SaaS & DevTools"
+      "title": "Delhivery initiates arbitration against former shareholders of Ecom Express over Rs 51.88 Cr claims",
+      "summary": "The logistics company alleges it identified certain losses after acquiring Ecom Express in July 2025 and has sought indemnification from the sellers British International Investment PLC, Warburg Pincus affiliate Eaglebay",
+      "link": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims",
+      "published": "Sat, 28 Nov 2026 16:18",
+      "ats_status": "Market Signal",
+      "event_type": "Layoff / Caution",
+      "risk_signal": "Caution / Risk",
+      "sector": "Mobility / Logistics",
+      "predicted_roles": [
+        "Verify Runway First",
+        "Core Revenue / Profitability Roles"
+      ],
+      "prep_focus": "Check burn rate, recent restructuring & profitability trajectory before investing interview prep.",
+      "hiring_window": "Wait / Verify Runway"
     }
   ],
   "warnings": []

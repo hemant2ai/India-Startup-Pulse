@@ -50,7 +50,7 @@ def compute_backtest_accuracy(
             parts = [p for p in url.split("/") if p]
             slug = ""
             if "ashbyhq.com" in url or "lever.co" in url or "greenhouse.io" in url:
-                slug = parts[3].lower() if len(parts) > 3 else ""
+                slug = parts[2].lower() if len(parts) > 2 else ""
             elif ".keka.com" in url:
                 slug = parts[1].split(".")[0].lower() if len(parts) > 1 else ""
             if slug:
