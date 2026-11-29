@@ -10,6 +10,7 @@ from pulse_engine.backtester import compute_backtest_accuracy
 from pulse_engine.forecaster import build_predictions_payload
 from pulse_engine.ingest import fetch_rss_articles, load_hub_and_history
 from pulse_engine.rss_alerts import write_alerts_rss
+from pulse_engine.trends import build_trends_payload
 
 REPO_ROOT = Path(__file__).resolve().parent
 
@@ -46,14 +47,20 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
         predictions_payload=predictions,
         snapshot_log_path=repo_root / "data" / "ats_history_snapshots.json",
     )
+    trends = build_trends_payload(
+        hub_data=hub_data,
+        history_data=hist_data,
+        predictions_payload=predictions,
+    )
 
     out_dir = repo_root / "data"
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "predictions.json").write_text(json.dumps(predictions, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "backtest_accuracy.json").write_text(json.dumps(backtest, indent=2, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "trends.json").write_text(json.dumps(trends, indent=2, ensure_ascii=False), encoding="utf-8")
     rss_path = write_alerts_rss(predictions, repo_root / "assets" / "alerts.xml")
 
-    return {"predictions": predictions, "backtest": backtest, "rss_path": str(rss_path)}
+    return {"predictions": predictions, "backtest": backtest, "trends": trends, "rss_path": str(rss_path)}
 
 
 def main(argv: list[str] | None = None) -> int:

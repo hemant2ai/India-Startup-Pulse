@@ -179,6 +179,7 @@
     </div>
     <div class="actions">
       <button id="mode-toggle" class="btn">&#127793; Simple Career Mode</button>
+      <button class="btn" onclick="openTab('trends')">History &amp; Skill Demand</button>
       <button class="btn" onclick="openCommunityTab()">Polls &amp; Suggest / Remove</button>
       <a class="btn" href="assets/alerts.xml" target="_blank">RSS Alerts</a>
       <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Open Live Jobs Board &rarr;</a>
@@ -200,6 +201,7 @@
       <button class="tab-btn" data-tab="news">5. Source News &amp; Corrections</button>
       <button class="tab-btn" data-tab="community">6. Public Hiring Polls &amp; Suggest / Remove</button>
       <button class="tab-btn" data-tab="tools">7. Offer Compare &amp; ESOP Calculator</button>
+      <button class="tab-btn" data-tab="trends">8. Hiring History, Role &amp; Skill Demand</button>
     </div>
 
     <section id="tab-checker" class="panel active">
@@ -376,15 +378,74 @@
         </div>
       </div>
     </section>
+
+    <section id="tab-trends" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <h2 style="margin:0;">Monthly ATS Hiring Velocity</h2>
+            <button id="copy-digest-btn" class="btn">Copy Weekly Pulse Summary</button>
+          </div>
+          <p class="kpi-sub" id="trends-velocity-sub">Loading longitudinal hiring velocity...</p>
+          <svg id="history-svg" viewBox="0 0 640 240" style="width:100%; height:auto; display:block;"></svg>
+        </div>
+        <div class="card">
+          <h2>Seniority Mix &amp; Geographic / Work-Mode Split</h2>
+          <p class="kpi-sub">Spot realistic entry-level vs. senior ratios and remote vs. Bengaluru concentration across live openings.</p>
+          <div id="seniority-bars" style="margin-top:10px;"></div>
+          <h3 style="margin-top:16px;">Top City Hubs &amp; Work Modes</h3>
+          <div id="city-mode-bars"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Live Skill Demand Explorer (Click a Skill)</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Extracted deterministically from live ATS titles across tracked startups:</p>
+          <div id="skill-bars"></div>
+        </div>
+        <div class="card">
+          <h2 id="skill-detail-title">Matching Roles &amp; Resume Skill-Gap Check</h2>
+          <div id="skill-detail-list" class="scroll-box" style="max-height:240px; margin-bottom:14px;"></div>
+          <div style="border-top:1px solid var(--border); padding-top:12px;">
+            <h3 style="margin-bottom:6px;">Quick Resume Skill-Gap Checker</h3>
+            <p class="kpi-sub" style="margin:0 0 8px;">Check skills you already use to see what else is trending in Indian startup offers:</p>
+            <div id="my-skills-checks" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px; font-size:0.82rem;"></div>
+            <div id="skill-gap-output" class="kpi-sub" style="background:var(--soft); padding:10px; border-radius:8px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Role Track Demand</h2>
+          <div style="overflow-x:auto;"><table id="role-demand-table"></table></div>
+        </div>
+        <div class="card">
+          <h2>Stage-to-Role Sequencing Pattern</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Notice what startups prioritize at Seed vs. Series A/B vs. Scaleup:</p>
+          <div style="overflow-x:auto;"><table id="stage-pattern-table"></table></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
     let PRED = null;
     let BACK = null;
     let POLLS = null;
+    let TRENDS = null;
     let SIMPLE_MODE = true;
     let SELECTED_COMPANY = null;
     const REPO_BASE = "https://github.com/hemant2ai/India-Startup-Pulse/issues/new";
+
+    function openTab(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      document.querySelector(`.tab-btn[data-tab="${tabName}"]`).classList.add("active");
+      document.getElementById("tab-" + tabName).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
 
     function openCommunityTab(mode="", company="") {
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
@@ -443,6 +504,7 @@
       renderPolls();
       setupCommunityForm();
       setupTools();
+      renderTrends();
     }
 
     function kpi(label, val, sub, color) {
@@ -728,14 +790,121 @@
       `;
     }
 
+    function renderTrends() {
+      if (!TRENDS) return;
+      const hist = TRENDS.monthly_history || [];
+      document.getElementById("trends-velocity-sub").textContent = `Tracking ${TRENDS.history_events_tracked} historical ATS postings across ${hist.length} recent months (${TRENDS.total_live_jobs} active roles today).`;
+      const svg = document.getElementById("history-svg");
+      if (hist.length) {
+        const W = 640, H = 240, padL = 36, padB = 34, padT = 18, padR = 16;
+        const maxV = Math.max(1, ...hist.map(h => h.new_jobs));
+        const bw = Math.max(14, (W - padL - padR) / hist.length - 8);
+        let sHtml = `<line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#cbd5e1" />`;
+        hist.forEach((h, i) => {
+          const x = padL + i * ((W - padL - padR) / hist.length) + 4;
+          const bh = Math.max(3, (h.new_jobs / maxV) * (H - padB - padT));
+          const y = H - padB - bh;
+          sHtml += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="5" fill="#0284c7" opacity="0.88" />`;
+          sHtml += `<text x="${(x + bw/2).toFixed(1)}" y="${(y - 5).toFixed(1)}" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">${h.new_jobs}</text>`;
+          sHtml += `<text x="${(x + bw/2).toFixed(1)}" y="${H - 14}" fill="#64748b" font-size="10" text-anchor="middle">${h.month.slice(2)}</text>`;
+        });
+        svg.innerHTML = sHtml;
+      }
+
+      document.getElementById("seniority-bars").innerHTML = (TRENDS.seniority_mix || []).map(x => `
+        <div style="margin-bottom:8px;">
+          <div style="display:flex; justify-content:space-between; font-size:0.84rem;"><span>${x.tier}</span><strong>${x.count} (${x.share_pct}%)</strong></div>
+          <div style="height:8px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-top:3px;">
+            <div style="height:100%; width:${x.share_pct}%; background:var(--purple); border-radius:999px;"></div>
+          </div>
+        </div>
+      `).join("");
+
+      const modesStr = Object.entries(TRENDS.work_mode_mix || {}).map(([k, v]) => `${k}: ${v}`).join(" | ");
+      document.getElementById("city-mode-bars").innerHTML =
+        `<div class="kpi-sub" style="margin-bottom:8px;">Work Modes: <strong>${modesStr}</strong></div>` +
+        (TRENDS.city_mix || []).slice(0, 5).map(c => `<span class="pill steady" style="margin:3px 5px 0 0;">${c.city}: ${c.count} (${c.share_pct}%)</span>`).join("");
+
+      const skills = TRENDS.skill_demand || [];
+      document.getElementById("skill-bars").innerHTML = skills.map((sk, idx) => `
+        <div class="entity-item" style="padding:10px 12px; margin-bottom:8px;" onclick="showSkillDetail(${idx})">
+          <div style="display:flex; justify-content:space-between; gap:8px; font-size:0.86rem;">
+            <strong>${sk.skill}</strong>
+            <span><strong>${sk.role_count}</strong> roles (${sk.share_pct}%)</span>
+          </div>
+          <div style="height:7px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin:5px 0;">
+            <div style="height:100%; width:${Math.min(100, sk.share_pct * 2)}%; background:var(--good); border-radius:999px;"></div>
+          </div>
+          <div class="kpi-sub">Peak Stage: ${sk.dominant_stage} &bull; Hiring: ${sk.companies.slice(0, 3).join(", ") || "Multiple"}</div>
+        </div>
+      `).join("");
+      if (skills.length) showSkillDetail(0);
+
+      // Skill-Gap Checker
+      const checksBox = document.getElementById("my-skills-checks");
+      checksBox.innerHTML = skills.slice(0, 8).map((sk, i) => `
+        <label style="display:inline-flex; align-items:center; gap:4px; background:var(--soft); padding:4px 8px; border-radius:8px; border:1px solid var(--border); cursor:pointer;">
+          <input type="checkbox" class="my-skill-cb" value="${sk.skill}" ${i < 2 ? "checked" : ""} /> ${sk.short_tag}
+        </label>
+      `).join("");
+      const updateGap = () => {
+        const have = new Set([...document.querySelectorAll(".my-skill-cb:checked")].map(el => el.value));
+        const missing = skills.filter(s => !have.has(s.skill) && s.role_count > 0).slice(0, 3);
+        document.getElementById("skill-gap-output").innerHTML = missing.length
+          ? `<strong>Top Missing High-Demand Skills to Add Next:</strong> ${missing.map(m => `${m.short_tag} (${m.role_count} roles)`).join(", ")}`
+          : `Strong coverage! You already match the top demanded live skill families.`;
+      };
+      checksBox.querySelectorAll(".my-skill-cb").forEach(cb => cb.addEventListener("change", updateGap));
+      updateGap();
+
+      document.getElementById("role-demand-table").innerHTML =
+        `<tr><th>Role Track</th><th>Open Roles</th><th>Share</th><th>Example Companies</th></tr>` +
+        (TRENDS.role_demand || []).map(r => `<tr><td><strong>${r.role_track}</strong></td><td>${r.count}</td><td>${r.share_pct}%</td><td>${r.sample_companies.join(", ") || "-"}</td></tr>`).join("");
+
+      document.getElementById("stage-pattern-table").innerHTML =
+        `<tr><th>Company Stage</th><th>Total Open Roles</th><th>Most Demanded Role Tracks</th></tr>` +
+        (TRENDS.stage_patterns || []).map(sp => `<tr><td><strong>${sp.stage}</strong></td><td>${sp.total_roles}</td><td>${sp.top_tracks.map(t => `${t.track} (${t.count})`).join(", ") || "-"}</td></tr>`).join("");
+
+      const copyBtn = document.getElementById("copy-digest-btn");
+      if (copyBtn && !copyBtn.dataset.bound) {
+        copyBtn.dataset.bound = "1";
+        copyBtn.addEventListener("click", () => {
+          const topRole = TRENDS.role_demand?.[0];
+          const topSkill = TRENDS.skill_demand?.[0];
+          const latestM = hist[hist.length - 1];
+          const txt = `India Startup Pulse Weekly Snapshot (${TRENDS.total_live_jobs} live roles):\n• Latest Month Velocity (${latestM?.month}): ${latestM?.new_jobs} new ATS postings\n• Top Role Track: ${topRole?.role_track} (${topRole?.share_pct}%)\n• Top Skill Demand: ${topSkill?.skill} (${topSkill?.role_count} roles)\n• Explore live + Offer Check + ESOP Calc: https://hemant2ai.github.io/India-Startup-Pulse/\n(Open-source heuristic signals; verify independently.)`;
+          navigator.clipboard?.writeText(txt);
+          copyBtn.textContent = "Copied!";
+          setTimeout(() => { copyBtn.textContent = "Copy Weekly Pulse Summary"; }, 2000);
+        });
+      }
+    }
+
+    function showSkillDetail(idx) {
+      const sk = TRENDS?.skill_demand?.[idx];
+      if (!sk) return;
+      document.getElementById("skill-detail-title").textContent = `${sk.skill} — ${sk.role_count} Matching Roles`;
+      document.getElementById("skill-detail-list").innerHTML = (sk.sample_roles || []).map(r => `
+        <div class="entity-item" style="cursor:default; padding:9px 11px; margin-bottom:7px;">
+          <div style="display:flex; justify-content:space-between; gap:8px;">
+            <strong>${r.company}</strong>
+            <a href="${r.url}" target="_blank" style="color:var(--accent); font-weight:700; text-decoration:none;">Apply &rarr;</a>
+          </div>
+          <div class="kpi-sub">${r.title} &bull; ${r.city}</div>
+        </div>
+      `).join("") || '<p class="kpi-sub">No active sample roles matched.</p>';
+    }
+
     Promise.all([
       fetch("data/predictions.json").then(r => r.json()),
       fetch("data/backtest_accuracy.json").then(r => r.json()),
-      fetch("data/polls.json").then(r => r.json()).catch(() => null)
-    ]).then(([p, b, polls]) => {
+      fetch("data/polls.json").then(r => r.json()).catch(() => null),
+      fetch("data/trends.json").then(r => r.json()).catch(() => null)
+    ]).then(([p, b, polls, tr]) => {
       PRED = p;
       BACK = b;
       POLLS = polls;
+      TRENDS = tr;
       renderAll();
     }).catch(err => {
       document.getElementById("summary-kpis").innerHTML = `<div class="card">Failed loading prediction data (${err}). Run <code>python run_pulse.py</code> cleanly.</div>`;

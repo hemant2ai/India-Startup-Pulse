@@ -187,6 +187,17 @@ class IndiaStartupPulseTests(unittest.TestCase):
         self.assertEqual(by_name["StalePay"]["signal_status"], "Steady Selective Hiring")
         self.assertIn("Founder Verified", by_name["StalePay"]["layoff_freeze_risk"])
 
+    def test_05_trends_history_and_skill_demand(self) -> None:
+        from pulse_engine.trends import build_trends_payload
+
+        cfg, hub, hist, rss = self._sample_inputs()
+        payload = build_predictions_payload(hub_data=hub, history_data=hist, live_rss=rss, sources_cfg=cfg)
+        tr = build_trends_payload(hub_data=hub, history_data=hist, predictions_payload=payload)
+        self.assertGreaterEqual(len(tr["monthly_history"]), 2)
+        self.assertGreaterEqual(len(tr["role_demand"]), 2)
+        self.assertGreaterEqual(len(tr["skill_demand"]), 5)
+        self.assertGreaterEqual(len(tr["seniority_mix"]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
