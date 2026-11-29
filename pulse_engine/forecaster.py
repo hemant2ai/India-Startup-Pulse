@@ -13,7 +13,7 @@ _FUNDING_WORDS = re.compile(
 )
 _IPO_WORDS = re.compile(r"\b(ipo|drhp|sebi|public company|listed|buyback|esop liquidity|esop buyback)\b", re.I)
 _CAUTION_WORDS = re.compile(
-    r"\b(layoff|layoffs|laid\s+off|cuts?\s+\d+%|downsize|downsizing|shut\s*down|shuts\s+down|halts\s+operations)\b",
+    r"(?:\b(?:layoff|layoffs|laid\s+off|downsize|downsizing|shut\s*down|shuts\s+down|halts\s+operations)\b|\bcuts?\s+\d+%)",
     re.I,
 )
 _EXPANSION_WORDS = re.compile(
