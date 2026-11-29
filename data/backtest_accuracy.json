@@ -1,0 +1,13 @@
+{
+  "evaluated_at": "2026-11-29T19:36:31Z",
+  "historical_cohort_size": 4,
+  "sustained_hiring_count": 3,
+  "expansion_persistence_rate": 0.75,
+  "snapshot_days_recorded": 1,
+  "longitudinal_snapshot_eval": null,
+  "honest_methodology_notes": [
+    "Cohort accuracy measures whether startups showing >=2 ATS openings 15–75 days ago still maintain active pipelines today.",
+    "Public news RSS & ATS snapshots miss private Stealth hires, undisclosed internal funding bridges, and offline referrals.",
+    "Caution flags measure public uncertainty signals—never treat a Watch/Caution badge as confirmed layoff or insolvency proof."
+  ]
+}

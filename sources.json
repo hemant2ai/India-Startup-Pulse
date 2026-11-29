@@ -1,0 +1,12 @@
+{
+  "ecosystem": "India-Startup-Pulse",
+  "hub_json_url": "https://raw.githubusercontent.com/hemant2ai/India-Startups-Hiring/main/data/india_startups_hub.json",
+  "history_json_url": "https://raw.githubusercontent.com/hemant2ai/India-Startups-Hiring/main/data/history.json",
+  "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+  "funding_rss": [
+    { "name": "Entrackr", "url": "https://entrackr.com/rss" },
+    { "name": "Inc42", "url": "https://inc42.com/feed/" },
+    { "name": "YourStory", "url": "https://yourstory.com/feed" }
+  ],
+  "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions."
+}

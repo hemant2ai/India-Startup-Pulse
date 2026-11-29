@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --soft: #f1f5f9;
+      --border: #e2e8f0;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --good: #059669;
+      --warn: #d97706;
+      --bad: #dc2626;
+      --purple: #7c3aed;
+      --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 25;
+    }
+    .brand h1 { margin: 0; font-size: 1.28rem; }
+    .brand p { margin: 2px 0 0; font-size: 0.86rem; color: var(--muted); }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--soft); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.good { background: var(--good); border-color: var(--good); color: #fff; }
+    main { max-width: 1240px; margin: 0 auto; padding: 20px 20px 60px; }
+
+    .disclaimer-bar {
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      color: #78350f;
+      margin-bottom: 18px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .card h2, .card h3 { margin: 0 0 10px; font-size: 1.04rem; }
+    .kpi-val { font-size: 1.8rem; font-weight: 800; margin: 4px 0; }
+    .kpi-sub { font-size: 0.8rem; color: var(--muted); }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+    .tab-btn.active { background: #e0f2fe; border-color: var(--accent); color: #0369a1; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+    input[type="search"], select {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 9px 13px;
+      font-size: 0.92rem;
+    }
+    input[type="search"] { flex: 1; min-width: 240px; }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .pill.exp { background: #d1fae5; color: #065f46; }
+    .pill.preats { background: #e0f2fe; color: #075985; }
+    .pill.ipo { background: #ede9fe; color: #5b21b6; }
+    .pill.caution { background: #fee2e2; color: #991b1b; }
+    .pill.steady { background: #f1f5f9; color: #334155; }
+    .entity-item {
+      border: 1px solid var(--border);
+      background: var(--soft);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .entity-item:hover, .entity-item.selected { border-color: var(--accent); background: #f0f9ff; }
+    .scroll-box { max-height: 520px; overflow-y: auto; padding-right: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { font-size: 0.76rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+    .mono { font-family: var(--mono); font-size: 0.8rem; }
+    .q-list { margin: 8px 0; padding-left: 18px; font-size: 0.9rem; }
+    .source-chip {
+      display: inline-block;
+      font-size: 0.78rem;
+      background: var(--soft);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--accent);
+      margin: 3px 6px 3px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>India-Startup-Pulse</h1>
+      <p>Predictive Hiring Waves, Expansion Hubs, Layoff/Runway Watch &amp; Offer Sanity-Check Engine</p>
+    </div>
+    <div class="actions">
+      <button id="mode-toggle" class="btn">&#127793; Simple Career Mode</button>
+      <a class="btn" href="assets/alerts.xml" target="_blank">RSS Alerts</a>
+      <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Open Live Jobs Board &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="disclaimer-bar" id="global-disclaimer">
+      <strong>Open-Source Signal Disclaimer:</strong> Automated predictions and caution flags are heuristic estimates derived strictly from public startup news RSS feeds and public career pages. They are <strong>not</strong> financial, legal, or career advice, and a <em>"Verify Runway / Caution"</em> badge is <strong>not</strong> proof of distress or layoffs (startups may be profitable, raising quietly, or hiring via referrals). Always verify independently before switching jobs.
+    </div>
+
+    <section class="kpi-grid" id="summary-kpis"></section>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="checker">1. Offer Sanity-Check &amp; Predictions</button>
+      <button class="tab-btn" data-tab="compass">2. Match My Career Track</button>
+      <button class="tab-btn" data-tab="macro">3. Sector Heatmap &amp; Role Shifts</button>
+      <button class="tab-btn" data-tab="backtest">4. Backtest Track Record</button>
+      <button class="tab-btn" data-tab="news">5. Source News &amp; Corrections</button>
+    </div>
+
+    <section id="tab-checker" class="panel active">
+      <div class="search-row">
+        <input id="startup-search" type="search" placeholder="Search any startup before applying or accepting an offer (e.g., Sarvam, Zepto, Battery Smart, Snitch)..." />
+        <select id="status-filter">
+          <option value="ALL">All Signals</option>
+          <option value="Expansion Wave">Expansion Wave</option>
+          <option value="Pre-ATS Cold-Pitch Window">Pre-ATS Cold-Pitch Window</option>
+          <option value="Pre-IPO / Liquidity Track">Pre-IPO / Liquidity Track</option>
+          <option value="Verify Runway / Caution">Verify Runway / Caution</option>
+          <option value="Steady Selective Hiring">Steady Selective Hiring</option>
+        </select>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Matched Startups &amp; Signals</h3>
+          <div class="scroll-box" id="startup-list"></div>
+        </div>
+        <div class="card" id="offer-detail">
+          <h3>Before You Join — Offer Sanity-Check Card</h3>
+          <p class="kpi-sub">Select a startup on the left to inspect its open-source forecast and tailored interview questions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-compass" class="panel">
+      <div class="card" style="margin-bottom:16px;">
+        <h3>Find Rising Waves Matching Your Role</h3>
+        <div class="search-row" style="margin-bottom:0;">
+          <select id="role-track-select">
+            <option value="">All Roles / Skills</option>
+            <option value="AI">AI / ML &amp; Agents</option>
+            <option value="Engineer">Backend / Full-Stack / Systems</option>
+            <option value="Product">Product Management</option>
+            <option value="GTM">GTM / Growth / Sales</option>
+            <option value="Finance">Finance / Compliance / Legal</option>
+            <option value="Ops">Supply Chain / City Ops / Marketing</option>
+          </select>
+          <select id="appetite-select">
+            <option value="ALL">Any Risk / Stage Appetite</option>
+            <option value="EARLY">High-Upside Early (Seed / Pre-ATS)</option>
+            <option value="SCALE">Balanced Growth (Expansion / Series A+)</option>
+            <option value="IPO">Mature Stability (Pre-IPO / Liquidity)</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <div style="overflow-x:auto;"><table id="compass-table"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-macro" class="panel">
+      <div class="card">
+        <h2>Indian Sector Expansion vs. Caution Matrix</h2>
+        <div style="overflow-x:auto;"><table id="macro-table"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-backtest" class="panel">
+      <div class="grid-2">
+        <div class="card" id="backtest-summary"></div>
+        <div class="card" id="backtest-notes"></div>
+      </div>
+    </section>
+
+    <section id="tab-news" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Public RSS Signals Feeding This Run</h2>
+          <div class="scroll-box" id="news-list"></div>
+        </div>
+        <div class="card">
+          <h2>Transparency, Limitations &amp; Founder Corrections</h2>
+          <p>Because <strong>India-Startup-Pulse</strong> relies strictly on public RSS news feeds and public career pages, it cannot observe:</p>
+          <ul class="q-list">
+            <li>Undisclosed bridge rounds or internal investor extensions.</li>
+            <li>Profitable bootstrapped startups operating with intentionally small teams.</li>
+            <li>Private referral hiring when ATS links are temporarily paused.</li>
+          </ul>
+          <p style="margin-top:14px;">
+            <a class="btn primary" href="https://github.com/hemant2ai/India-Startup-Pulse/issues/new?template=correction.md" target="_blank">Submit Founder / Data Correction &rarr;</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let PRED = null;
+    let BACK = null;
+    let SIMPLE_MODE = true;
+    let SELECTED_COMPANY = null;
+
+    const STATUS_PILL = (s) => {
+      if (s === "Expansion Wave") return ["exp", "Expanding"];
+      if (s === "Pre-ATS Cold-Pitch Window") return ["preats", "Cold-Pitch Window"];
+      if (s === "Pre-IPO / Liquidity Track") return ["ipo", "Pre-IPO Track"];
+      if (s === "Verify Runway / Caution") return ["caution", "Verify / Caution"];
+      return ["steady", s];
+    };
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    document.getElementById("mode-toggle").addEventListener("click", () => {
+      SIMPLE_MODE = !SIMPLE_MODE;
+      document.getElementById("mode-toggle").innerHTML = SIMPLE_MODE ? "&#127793; Simple Career Mode" : "&#128202; Analyst / Quant Mode";
+      if (SELECTED_COMPANY) showOfferCard(SELECTED_COMPANY);
+      renderList();
+    });
+
+    function renderAll() {
+      const s = PRED.summary;
+      document.getElementById("summary-kpis").innerHTML = [
+        kpi("Startups & Signals Tracked", s.total_entities_analyzed, `${s.total_live_open_roles} verified live open roles`, "var(--accent)"),
+        kpi("Expansion Waves", s.expansion_wave_count, "Fresh hiring bursts or capital inflows", "var(--good)"),
+        kpi("Pre-ATS Cold-Pitch", s.pre_ats_window_count, "Just funded, career board not filled yet", "#0369a1"),
+        kpi("Pre-IPO / Liquidity", s.pre_ipo_count, "Governance, Infra & ESOP prep track", "var(--purple)"),
+        kpi("Caution Watchlist", s.caution_watchlist_count, "Public signal only — verify independently", "var(--bad)")
+      ].join("");
+
+      document.getElementById("startup-search").addEventListener("input", renderList);
+      document.getElementById("status-filter").addEventListener("change", renderList);
+      document.getElementById("role-track-select").addEventListener("change", renderCompass);
+      document.getElementById("appetite-select").addEventListener("change", renderCompass);
+
+      renderList();
+      renderCompass();
+      renderMacro();
+      renderBacktest();
+      renderNews();
+    }
+
+    function kpi(label, val, sub, color) {
+      return `<div class="card"><div class="kpi-sub">${label}</div><div class="kpi-val" style="color:${color}">${val}</div><div class="kpi-sub">${sub}</div></div>`;
+    }
+
+    function renderList() {
+      const q = document.getElementById("startup-search").value.trim().toLowerCase();
+      const st = document.getElementById("status-filter").value;
+      const items = PRED.forecasts.filter(f => {
+        if (st !== "ALL" && f.signal_status !== st) return false;
+        if (!q) return true;
+        return `${f.company} ${f.sector} ${f.city_hub} ${f.vc_backers}`.toLowerCase().includes(q);
+      });
+
+      const listEl = document.getElementById("startup-list");
+      listEl.innerHTML = items.slice(0, 80).map((f, idx) => {
+        const [cls, nice] = STATUS_PILL(f.signal_status);
+        const sel = SELECTED_COMPANY ? SELECTED_COMPANY === f.company : idx === 0;
+        if (!SELECTED_COMPANY && idx === 0) SELECTED_COMPANY = f.company;
+        return `
+          <div class="entity-item ${sel ? 'selected' : ''}" data-comp="${encodeURIComponent(f.company)}">
+            <div style="display:flex; justify-content:space-between; gap:8px; align-items:center; flex-wrap:wrap;">
+              <strong>${f.company}</strong>
+              <span class="pill ${cls}">${SIMPLE_MODE ? nice : f.signal_status}</span>
+            </div>
+            <div class="kpi-sub" style="margin-top:4px;">${f.sector} &bull; ${f.stage} &bull; ${f.open_roles} open role(s) &bull; Confidence: ${f.confidence}</div>
+            <div style="font-size:0.84rem; margin-top:5px;">${f.layman_summary}</div>
+          </div>
+        `;
+      }).join("") || '<p class="kpi-sub">No startups matched that filter.</p>';
+
+      listEl.querySelectorAll(".entity-item").forEach(el => {
+        el.addEventListener("click", () => {
+          SELECTED_COMPANY = decodeURIComponent(el.dataset.comp);
+          listEl.querySelectorAll(".entity-item").forEach(x => x.classList.remove("selected"));
+          el.classList.add("selected");
+          showOfferCard(SELECTED_COMPANY);
+        });
+      });
+      if (SELECTED_COMPANY) showOfferCard(SELECTED_COMPANY);
+    }
+
+    function showOfferCard(name) {
+      const f = PRED.forecasts.find(x => x.company === name);
+      if (!f) return;
+      const [cls, nice] = STATUS_PILL(f.signal_status);
+      const jobsBtn = f.direct_jobs_available && f.career_url
+        ? `<a class="btn good" href="${f.career_url}" target="_blank">Apply Directly (${f.open_roles} Open) &rarr;</a>`
+        : `<a class="btn primary" href="${f.jobs_portal_url}" target="_blank">Check Live Directory &rarr;</a>`;
+
+      const pitch = `Hi team at ${f.company} — I noticed your recent ${f.signal_status.toLowerCase()} signal in ${f.sector}. With experience aligned to ${f.predicted_next_roles[0]}, I'd love to explore how I can contribute over the next quarter.`;
+
+      document.getElementById("offer-detail").innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;">
+          <div>
+            <h3 style="margin:0;">${f.company}</h3>
+            <div class="kpi-sub">${f.ecosystem} &bull; ${f.stage} &bull; ${f.vc_backers}</div>
+          </div>
+          <span class="pill ${cls}">${f.signal_status}</span>
+        </div>
+        <p style="margin:12px 0; font-size:0.93rem;">${f.layman_summary}</p>
+        <div class="actions" style="margin-bottom:14px;">
+          ${jobsBtn}
+          <a class="btn" href="${f.jobs_portal_url}" target="_blank">Search in India-Startups-Hiring</a>
+        </div>
+        <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.86rem;">
+          <strong>Signals Observed (${f.confidence} Confidence):</strong>
+          <ul class="q-list">${f.reasons.map(r => `<li>${r}</li>`).join("")}</ul>
+          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | risk=${f.layoff_freeze_risk}</div>` : `<div><strong>Layoff / Freeze Watch:</strong> ${f.layoff_freeze_risk}</div>`}
+        </div>
+        <div style="margin-bottom:12px;">
+          <strong style="font-size:0.88rem;">Predicted Next Roles (2–12 Week Forecast):</strong><br/>
+          ${f.predicted_next_roles.map(r => `<span class="pill preats" style="margin:4px 4px 0 0;">${r}</span>`).join("")}
+        </div>
+        <div style="margin-bottom:12px;">
+          <strong style="font-size:0.88rem;">Smart Questions to Ask Before Joining / Switching:</strong>
+          <ul class="q-list">${f.due_diligence_questions.map(q => `<li>${q}</li>`).join("")}</ul>
+        </div>
+        <div style="margin-bottom:12px;">
+          <strong style="font-size:0.86rem;">Tailored Cold-Pitch Opener (If Reaching Founders):</strong>
+          <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:9px 11px; font-size:0.84rem; margin-top:4px;">${pitch}</div>
+        </div>
+        <div>
+          <strong style="font-size:0.82rem; color:var(--muted);">Public Sources Checked:</strong><br/>
+          ${f.sources.map(s => `<a class="source-chip" href="${s.url}" target="_blank">${s.label}</a>`).join("") || '<span class="kpi-sub">Upstream cohort snapshot</span>'}
+        </div>
+        <div class="kpi-sub" style="margin-top:12px; border-top:1px solid var(--border); padding-top:8px;">
+          <em>Note: ${f.disclaimer}</em>
+        </div>
+      `;
+    }
+
+    function renderCompass() {
+      const roleQ = document.getElementById("role-track-select").value.toLowerCase();
+      const app = document.getElementById("appetite-select").value;
+      const matches = PRED.forecasts.filter(f => {
+        if (f.signal_status === "Verify Runway / Caution" || f.signal_status === "Quiet / Unconfirmed ATS") return false;
+        if (roleQ && !f.predicted_next_roles.join(" ").toLowerCase().includes(roleQ)) return false;
+        if (app === "EARLY" && !(f.signal_status === "Pre-ATS Cold-Pitch Window" || f.stage.toLowerCase().includes("seed") || f.stage.toLowerCase().includes("early"))) return false;
+        if (app === "SCALE" && f.signal_status !== "Expansion Wave") return false;
+        if (app === "IPO" && f.signal_status !== "Pre-IPO / Liquidity Track") return false;
+        return true;
+      }).slice(0, 40);
+
+      let html = `<tr><th>Startup</th><th>Signal</th><th>Predicted Roles</th><th>Predicted Hubs</th><th>Open Roles Link</th></tr>`;
+      for (const f of matches) {
+        const [cls] = STATUS_PILL(f.signal_status);
+        html += `<tr>
+          <td><strong>${f.company}</strong><div class="kpi-sub">${f.sector} (${f.stage})</div></td>
+          <td><span class="pill ${cls}">${f.signal_status}</span></td>
+          <td>${f.predicted_next_roles.slice(0,3).join(", ")}</td>
+          <td>${f.predicted_hubs.join(", ")}</td>
+          <td>${f.direct_jobs_available && f.career_url ? `<a href="${f.career_url}" target="_blank">Apply (${f.open_roles}) &rarr;</a>` : `<a href="${f.jobs_portal_url}" target="_blank">Pitch / Directory &rarr;</a>`}</td>
+        </tr>`;
+      }
+      document.getElementById("compass-table").innerHTML = html;
+    }
+
+    function renderMacro() {
+      let html = `<tr><th>Sector</th><th>Tracked Startups</th><th>Expansion Signals</th><th>Caution Flags</th><th>Live Open Roles</th><th>Predicted Demand Roles</th></tr>`;
+      for (const m of PRED.sector_macro) {
+        html += `<tr><td><strong>${m.sector}</strong></td><td>${m.startups}</td><td style="color:var(--good); font-weight:700;">${m.expansion_count}</td><td style="color:var(--bad);">${m.caution_count}</td><td>${m.open_roles}</td><td>${m.top_roles.join(", ")}</td></tr>`;
+      }
+      document.getElementById("macro-table").innerHTML = html;
+    }
+
+    function renderBacktest() {
+      if (!BACK) return;
+      document.getElementById("backtest-summary").innerHTML = `
+        <h3>Empirical Follow-Through Scorecard</h3>
+        <div class="kpi-val" style="color:var(--good)">${(BACK.expansion_persistence_rate * 100).toFixed(1)}% Sustained Hiring</div>
+        <p class="kpi-sub">Evaluated <strong>${BACK.historical_cohort_size}</strong> startups that opened 2+ ATS postings 15–75 days prior in <code>history.json</code>; <strong>${BACK.sustained_hiring_count}</strong> still maintain active hiring pipelines today.</p>
+        <p class="kpi-sub">Rolling snapshot days stored for longitudinal calibration: <strong>${BACK.snapshot_days_recorded}</strong></p>
+      `;
+      document.getElementById("backtest-notes").innerHTML = `
+        <h3>Honest Methodology &amp; Blind Spots</h3>
+        <ul class="q-list">${BACK.honest_methodology_notes.map(n => `<li>${n}</li>`).join("")}</ul>
+      `;
+    }
+
+    function renderNews() {
+      document.getElementById("news-list").innerHTML = PRED.news_digest.map(n => `
+        <div class="entity-item" style="cursor:default;">
+          <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--muted);">
+            <strong>${n.source} &bull; ${n.event_type}</strong>
+            <span>${n.published || ''}</span>
+          </div>
+          <div style="font-weight:600; margin:4px 0;"><a href="${n.link}" target="_blank" style="color:var(--ink); text-decoration:none;">${n.title}</a></div>
+          <div class="kpi-sub">${n.sector} ${n.amount_label ? '| ' + n.amount_label : ''}</div>
+        </div>
+      `).join("");
+    }
+
+    Promise.all([
+      fetch("data/predictions.json").then(r => r.json()),
+      fetch("data/backtest_accuracy.json").then(r => r.json())
+    ]).then(([p, b]) => {
+      PRED = p;
+      BACK = b;
+      renderAll();
+    }).catch(err => {
+      document.getElementById("summary-kpis").innerHTML = `<div class="card">Failed loading prediction data (${err}). Run <code>python run_pulse.py</code> cleanly.</div>`;
+    });
+  </script>
+</body>
+</html>

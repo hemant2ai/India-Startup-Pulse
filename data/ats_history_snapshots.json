@@ -1,0 +1,622 @@
+[
+  {
+    "date": "2026-11-29",
+    "summary": {
+      "total_entities_analyzed": 146,
+      "total_live_open_roles": 400,
+      "expansion_wave_count": 9,
+      "pre_ats_window_count": 5,
+      "pre_ipo_count": 0,
+      "caution_watchlist_count": 9,
+      "status_counts": {
+        "Expansion Wave": 9,
+        "Pre-ATS Cold-Pitch Window": 5,
+        "Verify Runway / Caution": 9,
+        "Steady Selective Hiring": 13,
+        "Quiet / Unconfirmed ATS": 110
+      }
+    },
+    "companies": {
+      "Meesho": {
+        "status": "Expansion Wave",
+        "open_roles": 63,
+        "risk": "Low"
+      },
+      "Plane": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "Low"
+      },
+      "Sarvam AI": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "Low"
+      },
+      "Razorpay": {
+        "status": "Expansion Wave",
+        "open_roles": 23,
+        "risk": "Low"
+      },
+      "Slice": {
+        "status": "Expansion Wave",
+        "open_roles": 20,
+        "risk": "Low"
+      },
+      "SigNoz": {
+        "status": "Expansion Wave",
+        "open_roles": 15,
+        "risk": "Low"
+      },
+      "Slurrp Farm": {
+        "status": "Expansion Wave",
+        "open_roles": 15,
+        "risk": "Low"
+      },
+      "Bolna AI": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "Low"
+      },
+      "Groww": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "Low"
+      },
+      "Finnable": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "GIVA": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "Green Aero": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "Lakshya Aerotech": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "OSSO": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "Low"
+      },
+      "Cardboard": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 7,
+        "risk": "Watch"
+      },
+      "Bloom Rehab (WTFund)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Dmodot": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Get-A-Whey (Shark Tank S1)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "InnerGize (WTFund)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Lenskart (Peyush Bansal)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "O3 Security (WTFund)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Prava (WTFund)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Turocrates AI (WTFund)": {
+        "status": "Verify Runway / Caution",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Snitch (Shark Tank S2)": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 36,
+        "risk": "Low"
+      },
+      "Composio": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 30,
+        "risk": "Low"
+      },
+      "TrueFoundry": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 21,
+        "risk": "Low"
+      },
+      "Bureau": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 17,
+        "risk": "Low"
+      },
+      "FamPay": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 13,
+        "risk": "Low"
+      },
+      "Rivia.AI": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 11,
+        "risk": "Low"
+      },
+      "CRED": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 10,
+        "risk": "Low"
+      },
+      "Observe.AI": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 10,
+        "risk": "Low"
+      },
+      "Fi Money": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 9,
+        "risk": "Low"
+      },
+      "TartanHQ": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 6,
+        "risk": "Low"
+      },
+      "DevRev": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 2,
+        "risk": "Low"
+      },
+      "IMT Care": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 2,
+        "risk": "Low"
+      },
+      "Smallest.ai": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 2,
+        "risk": "Low"
+      },
+      "Actlogica": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Adalat AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "AdilQadri Fragrances (Shark Tank S3)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "AlgoTest": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "AlgoUniversity": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Aloe Ecell": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Apollo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Aravolta": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "AssetPlus": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Atomicwork": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Betterhalf": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Beyond Snack (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "BeyondIRR": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Binks": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Blix (Shark Tank S3)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Blostem": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Blue Tokai Coffee": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "BrowserStack": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Bummer (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "BusinessOnBot": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Capitalmind": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Card91": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "CarDekho Group (Amit Jain)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Cashfree Payments": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Castler": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Cinnamon Kitchen (Shark Tank S3)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Cityfurnish": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "ClickPe": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Clinikally": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "CloudTailor": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Codingal": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Conscious Chemist (Shark Tank)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Coulomb AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "CRASTE": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Digio": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Digital Labour Chowk": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Ditto": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Drip Capital": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Enerjazz": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Epifi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Explorex": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Fold": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "FrontPage": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Goalteller": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "GoldenPi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "GoSats": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "GroMo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Hammer Lifestyle (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Helloverify": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Hissa": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Indiadatahub": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "IndiaGold": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Indus": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Infer": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "InferEdge": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Infinity": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Inito": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Jodo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Jupiter": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Jupiter Money": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Kalam Labs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Kalpi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Kambala": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Kodo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Lab0": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Landeed": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Leena AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "M2P Fintech": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Material Depot": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Morphle Labs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Mprofit": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Neodocs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Neysa AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "NullPointer": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "OneAssure": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "OneFin": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Optifye.ai": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "PensionBox": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Perfora (Shark Tank S2)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Philocaly": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Prime Investor": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "PrimeVault": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Procol": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      },
+      "Quicko": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Watch"
+      }
+    }
+  }
+]
