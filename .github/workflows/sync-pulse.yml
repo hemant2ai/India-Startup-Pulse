@@ -26,5 +26,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/predictions.json data/backtest_accuracy.json data/scorecard.json data/ats_history_snapshots.json data/trends.json data/predictions.jsonl data/snapshots.db assets/alerts.xml assets/feed.json assets/feeds/
+          git add data/predictions.json data/backtest_accuracy.json data/scorecard.json data/ats_history_snapshots.json data/trends.json data/funding_overview.json data/predictions.jsonl data/snapshots.db assets/alerts.xml assets/feed.json assets/feeds/
           git diff --cached --quiet || (git commit -m "chore(pulse): sync startup predictions, backtests & RSS alerts" && git push)

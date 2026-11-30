@@ -1,0 +1,887 @@
+{
+  "generated_at": "2026-11-30T04:12:33Z",
+  "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+  "master_overview": {
+    "total_startups": 148,
+    "total_open_roles": 390,
+    "by_maturity": [
+      {
+        "maturity": "early",
+        "startups": 76,
+        "open_roles": 176
+      },
+      {
+        "maturity": "growth",
+        "startups": 64,
+        "open_roles": 204
+      },
+      {
+        "maturity": "seed",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "maturity": "series_a",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "maturity": "pre_ipo",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "maturity": "series_b_plus",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "maturity": "late_stage",
+        "startups": 1,
+        "open_roles": 10
+      }
+    ],
+    "by_city": [
+      {
+        "city": "Bengaluru",
+        "startups": 107,
+        "open_roles": 369
+      },
+      {
+        "city": "Delhi NCR",
+        "startups": 26,
+        "open_roles": 21
+      },
+      {
+        "city": "Mumbai",
+        "startups": 6,
+        "open_roles": 0
+      },
+      {
+        "city": "Gujarat",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "city": "Hyderabad",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "city": "Jaipur",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "city": "Chennai",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "city": "Remote India",
+        "startups": 1,
+        "open_roles": 0
+      }
+    ],
+    "by_sector": [
+      {
+        "sector": "Fintech / Climate / Health",
+        "startups": 38,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / Fintech / SaaS",
+        "startups": 18,
+        "open_roles": 320
+      },
+      {
+        "sector": "Fintech",
+        "startups": 7,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B",
+        "startups": 5,
+        "open_roles": 0
+      },
+      {
+        "sector": "Fintech, Payments",
+        "startups": 4,
+        "open_roles": 0
+      },
+      {
+        "sector": "Aero / EV / Hardware",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "sector": "Healthcare, Consumer Health and Wellness",
+        "startups": 3,
+        "open_roles": 2
+      },
+      {
+        "sector": "Education",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "sector": "Fintech, Credit and Lending",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "Fintech, Asset Management",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Sales",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Recruiting and Talent",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Nutrition",
+        "startups": 1,
+        "open_roles": 15
+      },
+      {
+        "sector": "Fintech / Lending",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C / Retail",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Mobility / Logistics",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "HealthTech / MedTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Fashion Tech",
+        "startups": 1,
+        "open_roles": 36
+      },
+      {
+        "sector": "B2B, Marketing",
+        "startups": 1,
+        "open_roles": 11
+      },
+      {
+        "sector": "Payroll & Consent APIs",
+        "startups": 1,
+        "open_roles": 6
+      },
+      {
+        "sector": "HealthTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Clean Snacks",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Footwear",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Functional Food",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Wearable HealthTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C / Tech Retail",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Cybersecurity",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer / DeepTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Applied AI",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Government",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Fragrance",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "CleanTech / Hardware",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Infrastructure",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Enterprise AI SaaS",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer, Social",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Snacks",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer, Apparel and Cosmetics",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "EdTech Robotics",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Specialty Coffee & Retail",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "DevTools / Cloud QA",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Apparel",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Operations",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "AutoTech & Fintech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer, Home and Personal",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "FashionTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Skincare",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Circular Packaging",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Blue-Collar Jobs Tech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Industrials, Climate",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Consumer Audio Tech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Human Resources",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Digital Banking / Fintech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Industrials, Aviation and Space",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Real Estate and Construction",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Healthcare, Medical Devices",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Healthcare",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI Cloud / GPU Infra",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Consumer Care",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Menswear D2C",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B SaaS / AI",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Mobility Tech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Account Aggregator / ONDC APIs",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Engineering, Product and Design",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C F&B",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Security Compliance SaaS",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Regional OTT Tech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "B2B, Retail",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Fintech, Consumer Finance",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Real Estate and Construction, Housing and Real Estate",
+        "startups": 1,
+        "open_roles": 0
+      }
+    ],
+    "by_ats": [
+      {
+        "ats_type": "other",
+        "startups": 121
+      },
+      {
+        "ats_type": "ashby",
+        "startups": 9
+      },
+      {
+        "ats_type": "greenhouse",
+        "startups": 7
+      },
+      {
+        "ats_type": "lever",
+        "startups": 4
+      }
+    ],
+    "macro_context_notes": [
+      "Bengaluru remains the primary AI & DeepTech hub (~43-47% of national VC funding in 2025-2026).",
+      "Mumbai anchors Fintech (Lending/WealthTech) and D2C/Consumer consolidation.",
+      "Delhi-NCR (Gurugram/Noida) leads Quick Commerce, B2B Enterprise & Consumer Tech.",
+      "2025-2026 capital pattern: fewer total deals with larger, unit-economics-focused cheques."
+    ]
+  },
+  "funding_patterns": [
+    {
+      "stage_key": "seed",
+      "label": "Pre-Seed / Seed / Angel",
+      "hiring_lag": "1–4 weeks post-round",
+      "primary_focus": "MVP, initial 10–50 customers, founding team",
+      "mindset": "High-agency generalists over narrow specialists",
+      "base_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "Founding Product / Growth Lead",
+        "Founder's Office (Generalist)"
+      ],
+      "tracked_startups": 63,
+      "live_open_roles": 61,
+      "avg_open_roles": 1.0
+    },
+    {
+      "stage_key": "series_a",
+      "label": "Series A",
+      "hiring_lag": "3–8 weeks post-round",
+      "primary_focus": "Repeatable PMF, first middle-management layer, scalable infra",
+      "mindset": "Playbook builders & metric-driven execution",
+      "base_roles": [
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)",
+        "Enterprise AE / Performance Marketing",
+        "DevOps / Security Engineer"
+      ],
+      "tracked_startups": 16,
+      "live_open_roles": 163,
+      "avg_open_roles": 10.2
+    },
+    {
+      "stage_key": "series_b_plus",
+      "label": "Series B / C+ (Growth & Scaleup)",
+      "hiring_lag": "4–12 weeks post-round",
+      "primary_focus": "Multi-city / global expansion, revenue leadership, compliance",
+      "mindset": "Deep domain specialists, Directors & VPs",
+      "base_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_startups": 68,
+      "live_open_roles": 166,
+      "avg_open_roles": 2.4
+    },
+    {
+      "stage_key": "pre_ipo",
+      "label": "Pre-IPO / Public Track",
+      "hiring_lag": "Ongoing / Quarterly headcount",
+      "primary_focus": "SEBI DRHP readiness, SOC2/InfoSec, margin & governance",
+      "mindset": "Audit-ready systems & enterprise governance",
+      "base_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_startups": 1,
+      "live_open_roles": 0,
+      "avg_open_roles": 0.0
+    }
+  ],
+  "funding_role_predictions": [
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Fri, 27 Nov 2026 11:37:36",
+      "title": "Masters’ Union hit by widespread job cuts, employees say",
+      "link": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Fri, 27 Nov 2026 13:40:22",
+      "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
+      "link": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-21-27-vc-inflow-dips-on-modest-deal-activity",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "EV, Climate & Deeptech",
+      "source": "YourStory",
+      "published": "Sun, 29 Nov 2026 14:07:51",
+      "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
+      "link": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Embedded / Firmware Engineer",
+        "Manufacturing & Supply Ops Lead",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$25.2 million",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Sun, 29 Nov 2026 12:05:29",
+      "title": "AI app builder Rocket.new to shut down on December 31",
+      "link": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "EV, Climate & Deeptech",
+      "source": "YourStory",
+      "published": "Sun, 29 Nov 2026 13:57:56",
+      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
+      "link": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Embedded / Firmware Engineer",
+        "Manufacturing & Supply Ops Lead",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$25.2 million",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Mon, 30 Nov 2026 03:22:56",
+      "title": "Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years",
+      "link": "https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Battery Smart",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "Aero / EV / Hardware",
+      "source": "Entrackr",
+      "published": "Sun, 29 Nov 2026 13:40",
+      "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+      "link": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs52Cr",
+      "sector": "Mobility / Logistics",
+      "source": "Entrackr",
+      "published": "Fri, 27 Nov 2026 21:26",
+      "title": "Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
+      "link": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "$15Mn",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Fri, 27 Nov 2026 11:15",
+      "title": "Decoding: Henfruit founder retains 58.08% stake after $15 Mn Series A",
+      "link": "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)",
+        "Enterprise AE / Performance Marketing",
+        "DevOps / Security Engineer"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs105",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Fri, 27 Nov 2026 10:54",
+      "title": "FirstCry-backed Swara Baby Products fixes Rs 105-111 price band for Rs 800 Cr IPO",
+      "link": "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Namma Yatri",
+      "event_type": "Funding Round",
+      "round_stage": "pre-Series A",
+      "amount_label": "Rs27.25Cr",
+      "sector": "Mobility / Logistics",
+      "source": "Entrackr",
+      "published": "Fri, 27 Nov 2026 09:58",
+      "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
+      "link": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs262Cr",
+      "sector": "AI / SaaS",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 22:22",
+      "title": "Norwest Venture Partners sells 2.15% stake in Amagi for Rs 262 Cr through block deal",
+      "link": "https://entrackr.com/news/norwest-venture-partners-sells-215-stake-in-amagi-for-rs-262-cr-through-block-deal-12844123",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "GIVA",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs90Cr",
+      "sector": "D2C / Retail",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 11:09",
+      "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
+      "link": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Finnable",
+      "event_type": "Funding Round",
+      "round_stage": "Series C",
+      "amount_label": "Rs405Cr",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 11:07",
+      "title": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
+      "link": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Green Aero",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "$14Mn",
+      "sector": "Aero / EV / Hardware",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 10:54",
+      "title": "Green Aero raises $14 Mn led by Crane Ventures",
+      "link": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Acquisition",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs105Cr",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 10:34",
+      "title": "Kiwi spends Rs 105 Cr on ads; earns Rs 16 Cr revenue in FY26",
+      "link": "https://entrackr.com/fintrackr/kiwi-spends-rs-105-cr-on-ads-earns-rs-16-cr-revenue-in-fy26-12842213",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Thu, 26 Nov 2026 00:15",
+      "title": "Zostel moves Delhi HC to revive 7% stake claim in OYO parent",
+      "link": "https://entrackr.com/snippets/zostel-moves-delhi-hc-to-revive-7-stake-claim-in-oyo-parent-12841558",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "OSSO",
+      "event_type": "Funding Round",
+      "round_stage": "Extended Seed",
+      "amount_label": "Rs2.5Cr",
+      "sector": "HealthTech / MedTech",
+      "source": "Entrackr",
+      "published": "Wed, 25 Nov 2026 17:24",
+      "title": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
+      "link": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    }
+  ]
+}

@@ -243,6 +243,18 @@ class IndiaStartupPulseTests(unittest.TestCase):
             self.assertEqual(jf["version"], "https://jsonfeed.org/version/1.1")
             self.assertGreaterEqual(len(jf["items"]), 3)
 
+    def test_07_funding_patterns_and_role_predictor(self) -> None:
+        from pulse_engine.funding_patterns import build_funding_overview_payload
+        from pulse_engine.validate import validate_funding_overview
+
+        cfg, hub, hist, rss = self._sample_inputs()
+        payload = build_predictions_payload(hub_data=hub, history_data=hist, live_rss=rss, sources_cfg=cfg)
+        fo = build_funding_overview_payload(predictions_payload=payload)
+        self.assertEqual(validate_funding_overview(fo), [])
+        self.assertEqual(len(fo["funding_patterns"]), 4)
+        self.assertGreaterEqual(len(fo["funding_role_predictions"]), 2)
+        self.assertGreaterEqual(len(fo["funding_role_predictions"][0]["predicted_roles"]), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

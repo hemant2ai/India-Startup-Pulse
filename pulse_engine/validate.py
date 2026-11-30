@@ -54,12 +54,19 @@ def validate_scorecard(payload: dict[str, Any]) -> list[str]:
     return errors
 
 
+def validate_funding_overview(payload: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    errors += _require_keys(payload, ["generated_at", "disclaimer", "master_overview", "funding_patterns", "funding_role_predictions"], "funding_overview")
+    return errors
+
+
 def run_all_validations(
     *,
     predictions: dict[str, Any] | None = None,
     trends: dict[str, Any] | None = None,
     polls: dict[str, Any] | None = None,
     scorecard: dict[str, Any] | None = None,
+    funding_overview: dict[str, Any] | None = None,
 ) -> dict[str, list[str]]:
     results: dict[str, list[str]] = {}
     if predictions is not None:
@@ -70,4 +77,6 @@ def run_all_validations(
         results["polls"] = validate_polls(polls)
     if scorecard is not None:
         results["scorecard"] = validate_scorecard(scorecard)
+    if funding_overview is not None:
+        results["funding_overview"] = validate_funding_overview(funding_overview)
     return results

@@ -13,6 +13,7 @@ import yaml
 
 from pulse_engine.backtester import compute_backtest_accuracy
 from pulse_engine.forecaster import build_predictions_payload
+from pulse_engine.funding_patterns import build_funding_overview_payload
 from pulse_engine.ingest import fetch_rss_articles, load_hub_and_history
 from pulse_engine.rss_alerts import write_alerts_rss
 from pulse_engine.scorer import PredictionLog
@@ -107,6 +108,10 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
         history_data=hist_data,
         predictions_payload=predictions,
     )
+    funding_overview = build_funding_overview_payload(
+        predictions_payload=predictions,
+        companies_registry=companies_registry,
+    )
 
     polls_path = repo_root / "data" / "polls.json"
     polls = json.loads(polls_path.read_text(encoding="utf-8")) if polls_path.exists() else None
@@ -116,6 +121,7 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
         trends=trends,
         polls=polls,
         scorecard=scorecard,
+        funding_overview=funding_overview,
     )
     all_errors = {k: v for k, v in val_results.items() if v}
     if all_errors:
@@ -127,6 +133,7 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
     (out_dir / "backtest_accuracy.json").write_text(json.dumps(backtest, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "scorecard.json").write_text(json.dumps(scorecard, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "trends.json").write_text(json.dumps(trends, indent=2, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "funding_overview.json").write_text(json.dumps(funding_overview, indent=2, ensure_ascii=False), encoding="utf-8")
     rss_path = write_alerts_rss(predictions, repo_root / "assets" / "alerts.xml")
 
     return {
@@ -134,6 +141,7 @@ def run_sync(*, repo_root: Path = REPO_ROOT, offline: bool = False) -> dict[str,
         "backtest": backtest,
         "scorecard": scorecard,
         "trends": trends,
+        "funding_overview": funding_overview,
         "rss_path": str(rss_path),
     }
 

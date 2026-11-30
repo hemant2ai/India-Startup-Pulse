@@ -280,6 +280,20 @@
           <a class="source-chip" href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;ssid=15&amp;smid=10" target="_blank">SEBI DRHP IPO Filings &rarr;</a>
         </div>
       </div>
+      <div class="card" style="margin-bottom:14px;">
+        <h2>Indian Startup Master Overview (Maturity, Hubs &amp; Ecosystem Context)</h2>
+        <div id="master-overview-box">Loading master overview...</div>
+      </div>
+      <div class="card" style="margin-bottom:14px;">
+        <h2>Funding-to-Hiring Stage Patterns (Seed &rarr; Series A &rarr; Series B+ &rarr; Pre-IPO)</h2>
+        <p class="kpi-sub" style="margin-bottom:10px;">How capital rounds translate into hiring lags and role families across Indian startups:</p>
+        <div style="overflow-x:auto;"><table id="funding-patterns-table"></table></div>
+      </div>
+      <div class="card" style="margin-bottom:14px;">
+        <h2>Funding News &rarr; Role Predictor (Live RSS Signal-to-Role Map)</h2>
+        <p class="kpi-sub" style="margin-bottom:10px;">Recent funding, expansion, and IPO press events mapped to predicted roles &amp; hiring windows:</p>
+        <div id="funding-role-predictor"></div>
+      </div>
       <div class="card">
         <h2>Indian Sector Expansion vs. Caution Matrix</h2>
         <div style="overflow-x:auto;"><table id="macro-table"></table></div>
@@ -462,6 +476,7 @@
     let SCORECARD = null;
     let POLLS = null;
     let TRENDS = null;
+    let FUNDING_OV = null;
     let SIMPLE_MODE = true;
     let SELECTED_COMPANY = null;
     let SHOW_ALL_LIST = false;
@@ -703,6 +718,42 @@
         html += `<tr><td><strong>${m.sector}</strong></td><td>${m.startups}</td><td style="color:var(--good); font-weight:700;">${m.expansion_count}</td><td style="color:var(--bad);">${m.caution_count}</td><td>${m.open_roles}</td><td>${m.top_roles.join(", ")}</td></tr>`;
       }
       document.getElementById("macro-table").innerHTML = html;
+
+      if (!FUNDING_OV) return;
+      const mo = FUNDING_OV.master_overview || {};
+      const matChips = (mo.by_maturity || []).map(x => `<span class="source-chip"><strong>${x.maturity}</strong>: ${x.startups} startups (${x.open_roles} roles)</span>`).join("");
+      const cityChips = (mo.by_city || []).slice(0, 6).map(x => `<span class="source-chip"><strong>${x.city}</strong>: ${x.startups} startups (${x.open_roles} roles)</span>`).join("");
+      const macroNotes = (mo.macro_context_notes || []).map(n => `<li>${n}</li>`).join("");
+      document.getElementById("master-overview-box").innerHTML = `
+        <div style="margin-bottom:8px;"><strong>By Maturity Stage:</strong><br/>${matChips}</div>
+        <div style="margin-bottom:8px;"><strong>By City Hub:</strong><br/>${cityChips}</div>
+        <ul class="q-list">${macroNotes}</ul>
+      `;
+
+      let fpHtml = `<tr><th>Stage</th><th>Hiring Lag</th><th>Tracked / Roles</th><th>Primary Focus &amp; Mindset</th><th>Top Roles Unlocked</th></tr>`;
+      for (const fp of (FUNDING_OV.funding_patterns || [])) {
+        fpHtml += `<tr>
+          <td><strong>${fp.label}</strong></td>
+          <td>${fp.hiring_lag}</td>
+          <td>${fp.tracked_startups} startups<br/><span class="kpi-sub">${fp.live_open_roles} open roles (avg ${fp.avg_open_roles})</span></td>
+          <td>${fp.primary_focus}<div class="kpi-sub">${fp.mindset}</div></td>
+          <td>${(fp.base_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</td>
+        </tr>`;
+      }
+      document.getElementById("funding-patterns-table").innerHTML = fpHtml;
+
+      const preds = FUNDING_OV.funding_role_predictions || [];
+      document.getElementById("funding-role-predictor").innerHTML = preds.map(p => `
+        <div class="entity-item" style="cursor:default;">
+          <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <strong>${p.company} ${p.amount_label ? `(${p.amount_label})` : ""}</strong>
+            <span class="pill exp">${p.event_type} &bull; ${p.round_stage}</span>
+          </div>
+          <div class="kpi-sub" style="margin:4px 0;">${p.source} (${p.published || "Recent"}) &bull; ${p.sector} &bull; <strong>Window:</strong> ${p.hiring_window}</div>
+          <div style="font-size:0.86rem; margin-bottom:6px;"><a href="${p.link}" target="_blank" style="color:var(--ink); text-decoration:none; font-weight:600;">${p.title} &rarr;</a></div>
+          <div><strong>Predicted Next Roles:</strong> ${(p.predicted_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
+        </div>
+      `).join("") || '<p class="kpi-sub">No recent funding/expansion RSS events matched.</p>';
     }
 
     function renderBacktest() {
@@ -984,13 +1035,15 @@
       fetch("data/backtest_accuracy.json").then(r => r.json()),
       fetch("data/polls.json").then(r => r.json()).catch(() => null),
       fetch("data/trends.json").then(r => r.json()).catch(() => null),
-      fetch("data/scorecard.json").then(r => r.json()).catch(() => null)
-    ]).then(([p, b, polls, tr, sc]) => {
+      fetch("data/scorecard.json").then(r => r.json()).catch(() => null),
+      fetch("data/funding_overview.json").then(r => r.json()).catch(() => null)
+    ]).then(([p, b, polls, tr, sc, fo]) => {
       PRED = p;
       BACK = b;
       POLLS = polls;
       TRENDS = tr;
       SCORECARD = sc;
+      FUNDING_OV = fo;
       renderAll();
     }).catch(err => {
       document.getElementById("summary-kpis").innerHTML = `<div class="card">Failed loading prediction data (${err}). Run <code>python run_pulse.py</code> cleanly.</div>`;
