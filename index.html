@@ -4,6 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar</title>
+  <meta name="description" content="Open-source predictive hiring waves, expansion hubs, two-stage ESOP tax estimator, and interview due-diligence radar for 140+ Indian startups." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hemant2ai.github.io/India-Startup-Pulse/" />
+  <meta property="og:title" content="India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar" />
+  <meta property="og:description" content="Spot real hiring waves vs. stale reqs, stress-test ESOP offers, and prep due-diligence questions before switching Indian startups." />
+  <meta property="og:image" content="https://hemant2ai.github.io/India-Startup-Pulse/assets/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar" />
+  <meta name="twitter:description" content="Open-source hiring velocity, ESOP reality calculator, and skill-demand radar for Indian startups." />
+  <meta name="twitter:image" content="https://hemant2ai.github.io/India-Startup-Pulse/assets/og-preview.jpg" />
   <style>
     :root {
       --bg: #f8fafc;
@@ -218,6 +228,7 @@
           <option value="Steady Selective Hiring">Steady Selective Hiring</option>
           <option value="Steady / Evergreen Reqs">Steady / Evergreen Reqs</option>
           <option value="ATS Link Unverified">ATS Link Unverified</option>
+          <option value="WATCHLIST">&#11088; Saved Watchlist</option>
         </select>
       </div>
       <div class="grid-2">
@@ -453,7 +464,23 @@
     let TRENDS = null;
     let SIMPLE_MODE = true;
     let SELECTED_COMPANY = null;
+    let SHOW_ALL_LIST = false;
+    let WATCHLIST = new Set(JSON.parse(localStorage.getItem("isp_watchlist") || "[]"));
     const REPO_BASE = "https://github.com/hemant2ai/India-Startup-Pulse/issues/new";
+
+    function toggleWatchlist(name) {
+      if (WATCHLIST.has(name)) WATCHLIST.delete(name);
+      else WATCHLIST.add(name);
+      localStorage.setItem("isp_watchlist", JSON.stringify([...WATCHLIST]));
+      renderList();
+      if (SELECTED_COMPANY === name) showOfferCard(name);
+    }
+
+    function copyFeedUrl(slug, btn) {
+      const url = `https://hemant2ai.github.io/India-Startup-Pulse/assets/feeds/company/${slug}.xml`;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      if (btn) { btn.textContent = "Copied RSS URL!"; setTimeout(() => { btn.textContent = "Copy Company RSS"; }, 1800); }
+    }
 
     function openTab(tabName) {
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
@@ -537,20 +564,23 @@
       const q = document.getElementById("startup-search").value.trim().toLowerCase();
       const st = document.getElementById("status-filter").value;
       const items = PRED.forecasts.filter(f => {
-        if (st !== "ALL" && f.signal_status !== st) return false;
+        if (st === "WATCHLIST" && !WATCHLIST.has(f.company)) return false;
+        if (st !== "ALL" && st !== "WATCHLIST" && f.signal_status !== st) return false;
         if (!q) return true;
         return `${f.company} ${f.sector} ${f.city_hub} ${f.vc_backers}`.toLowerCase().includes(q);
       });
 
+      const visible = SHOW_ALL_LIST ? items : items.slice(0, 80);
       const listEl = document.getElementById("startup-list");
-      listEl.innerHTML = items.slice(0, 80).map((f, idx) => {
+      let html = visible.map((f, idx) => {
         const [cls, nice] = STATUS_PILL(f.signal_status);
         const sel = SELECTED_COMPANY ? SELECTED_COMPANY === f.company : idx === 0;
         if (!SELECTED_COMPANY && idx === 0) SELECTED_COMPANY = f.company;
+        const star = WATCHLIST.has(f.company) ? "&#11088; " : "";
         return `
           <div class="entity-item ${sel ? 'selected' : ''}" data-comp="${encodeURIComponent(f.company)}">
             <div style="display:flex; justify-content:space-between; gap:8px; align-items:center; flex-wrap:wrap;">
-              <strong>${f.company}</strong>
+              <strong>${star}${f.company}</strong>
               <span class="pill ${cls}">${SIMPLE_MODE ? nice : f.signal_status}</span>
             </div>
             <div class="kpi-sub" style="margin-top:4px;">${f.sector} &bull; ${f.stage} &bull; ${f.open_roles} open role(s) &bull; Confidence: ${f.confidence}</div>
@@ -558,6 +588,11 @@
           </div>
         `;
       }).join("") || '<p class="kpi-sub">No startups matched that filter.</p>';
+
+      if (items.length > 80) {
+        html += `<button class="btn" style="width:100%; margin-top:6px;" onclick="SHOW_ALL_LIST=!SHOW_ALL_LIST; renderList();">${SHOW_ALL_LIST ? "Show Top 80 Only" : `Show All ${items.length} Startups`}</button>`;
+      }
+      listEl.innerHTML = html;
 
       listEl.querySelectorAll(".entity-item").forEach(el => {
         el.addEventListener("click", () => {
@@ -596,6 +631,8 @@
         <div class="actions" style="margin-bottom:14px;">
           ${jobsBtn}
           <a class="btn" href="${f.jobs_portal_url}" target="_blank">Search in India-Startups-Hiring</a>
+          <button class="btn" onclick="toggleWatchlist(decodeURIComponent('${encodeURIComponent(f.company)}'))">${WATCHLIST.has(f.company) ? "&#11088; Saved" : "&#9734; Save Watchlist"}</button>
+          <button class="btn" onclick="copyFeedUrl('${f.slug || f.company.toLowerCase().replace(/[^a-z0-9]+/g,'-')}', this)">Copy Company RSS</button>
           <button class="btn" onclick="openCompareWith(decodeURIComponent('${encodeURIComponent(f.company)}'))">Compare Offer</button>
           <button class="btn" onclick="openCommunityTab('suggest', decodeURIComponent('${encodeURIComponent(f.company)}'))">Suggest Update</button>
           <button class="btn" style="border-color:#fca5a5; color:#991b1b;" onclick="openCommunityTab('remove', decodeURIComponent('${encodeURIComponent(f.company)}'))">Report / Remove</button>
