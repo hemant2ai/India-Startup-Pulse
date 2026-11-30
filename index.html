@@ -3,30 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar</title>
-  <meta name="description" content="Open-source predictive hiring waves, expansion hubs, two-stage ESOP tax estimator, and interview due-diligence radar for 140+ Indian startups." />
+  <title>India-Startup-Pulse — Hiring, Funding &amp; Career Safety Radar</title>
+  <meta name="description" content="Open-source predictive hiring waves, funding-to-role predictor, two-stage ESOP tax estimator, and interview due-diligence radar for 140+ Indian startups." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hemant2ai.github.io/India-Startup-Pulse/" />
-  <meta property="og:title" content="India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar" />
-  <meta property="og:description" content="Spot real hiring waves vs. stale reqs, stress-test ESOP offers, and prep due-diligence questions before switching Indian startups." />
+  <meta property="og:title" content="India-Startup-Pulse — Hiring, Funding &amp; Career Safety Radar" />
+  <meta property="og:description" content="Spot real hiring waves vs. stale reqs, predict roles from funding rounds, and stress-test ESOP offers before switching Indian startups." />
   <meta property="og:image" content="https://hemant2ai.github.io/India-Startup-Pulse/assets/og-preview.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="India-Startup-Pulse — Hiring, Expansion &amp; Career Safety Radar" />
-  <meta name="twitter:description" content="Open-source hiring velocity, ESOP reality calculator, and skill-demand radar for Indian startups." />
+  <meta name="twitter:title" content="India-Startup-Pulse — Hiring, Funding &amp; Career Safety Radar" />
+  <meta name="twitter:description" content="Open-source hiring velocity, funding-to-role predictor, and ESOP reality calculator for Indian startups." />
   <meta name="twitter:image" content="https://hemant2ai.github.io/India-Startup-Pulse/assets/og-preview.jpg" />
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f4f7fb;
       --surface: #ffffff;
       --soft: #f1f5f9;
       --border: #e2e8f0;
       --ink: #0f172a;
       --muted: #475569;
       --accent: #0284c7;
+      --accent-soft: #e0f2fe;
       --good: #059669;
       --warn: #d97706;
       --bad: #dc2626;
       --purple: #7c3aed;
+      --radius: 14px;
       --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
@@ -37,11 +39,14 @@
       background: var(--bg);
       color: var(--ink);
       line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
+    /* Top Navigation */
     header {
-      background: var(--surface);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      padding: 16px 24px;
+      padding: 14px 24px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -49,176 +54,216 @@
       gap: 12px;
       position: sticky;
       top: 0;
-      z-index: 25;
+      z-index: 30;
     }
-    .brand h1 { margin: 0; font-size: 1.28rem; }
-    .brand p { margin: 2px 0 0; font-size: 0.86rem; color: var(--muted); }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 14px;
+    .brand h1 { margin: 0; font-size: 1.25rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+    .brand p { margin: 2px 0 0; font-size: 0.82rem; color: var(--muted); }
+    .sync-pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #0369a1;
+      background: var(--accent-soft);
+      padding: 2px 8px;
       border-radius: 999px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn {
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--ink);
-      font-size: 0.85rem;
+      padding: 7px 13px;
+      border-radius: 9px;
+      font-size: 0.82rem;
       font-weight: 600;
-      text-decoration: none;
       cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s, border-color 0.15s;
     }
-    .btn:hover { background: var(--soft); }
-    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .btn.good { background: var(--good); border-color: var(--good); color: #fff; }
-    main { max-width: 1240px; margin: 0 auto; padding: 20px 20px 60px; }
+    .btn:hover { background: var(--soft); border-color: #cbd5e1; }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn.primary:hover { background: #0369a1; }
+    .btn.good { background: var(--good); color: #fff; border-color: var(--good); }
+    .btn.good:hover { background: #047857; }
 
+    main { max-width: 1260px; margin: 0 auto; padding: 18px 20px 56px; }
+
+    /* Compact Mandatory Disclaimer */
     .disclaimer-bar {
       background: #fffbeb;
-      border: 1px solid #f59e0b;
-      border-radius: 12px;
-      padding: 12px 16px;
-      font-size: 0.86rem;
+      border: 1px solid #fde68a;
       color: #78350f;
-      margin-bottom: 18px;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
     }
+
+    /* KPI Strip */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 12px;
       margin-bottom: 18px;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
     }
-    .card h2, .card h3 { margin: 0 0 10px; font-size: 1.04rem; }
-    .kpi-val { font-size: 1.8rem; font-weight: 800; margin: 4px 0; }
-    .kpi-sub { font-size: 0.8rem; color: var(--muted); }
+    .card h2 { margin: 0 0 8px; font-size: 1.05rem; letter-spacing: -0.01em; }
+    .card h3 { margin: 0 0 8px; font-size: 0.96rem; }
+    .kpi-val { font-size: 1.55rem; font-weight: 800; margin: 2px 0; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 0.78rem; color: var(--muted); }
+
+    /* Clean 5-Tab Bar */
     .tabs {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
-      margin-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
-    }
-    .tab-btn {
       background: var(--surface);
       border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.86rem;
-    }
-    .tab-btn.active { background: #e0f2fe; border-color: var(--accent); color: #0369a1; }
-    .panel { display: none; }
-    .panel.active { display: block; }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-      gap: 16px;
+      padding: 6px;
+      border-radius: 12px;
       margin-bottom: 18px;
     }
-    .search-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-      align-items: center;
+    .tab-btn {
+      flex: 1 1 auto;
+      text-align: center;
+      background: transparent;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      color: var(--muted);
+      transition: all 0.15s;
     }
-    input[type="search"], select {
+    .tab-btn:hover { background: var(--soft); color: var(--ink); }
+    .tab-btn.active { background: var(--ink); color: #fff; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    /* Grids & Controls */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; }
+    .grid-2-eq { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    @media (max-width: 920px) {
+      .grid-2, .grid-2-eq { grid-template-columns: 1fr; }
+    }
+    .search-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    input[type="search"], input[type="number"], input[type="text"], select, textarea {
+      font-family: var(--sans);
+      padding: 9px 12px;
       border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.86rem;
       background: var(--surface);
       color: var(--ink);
-      border-radius: 10px;
-      padding: 9px 13px;
-      font-size: 0.92rem;
     }
-    input[type="search"] { flex: 1; min-width: 240px; }
+    input[type="search"] { flex: 1; min-width: 220px; }
+
+    /* List & Pills */
+    .scroll-box { max-height: 680px; overflow-y: auto; padding-right: 4px; }
+    .entity-item {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+      margin-bottom: 9px;
+      cursor: pointer;
+      background: var(--surface);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .entity-item:hover { border-color: #94a3b8; background: #fafcff; }
+    .entity-item.selected { border-color: var(--accent); background: #f0f9ff; box-shadow: 0 0 0 1px var(--accent); }
+
     .pill {
       display: inline-block;
-      padding: 3px 10px;
+      padding: 2px 9px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.72rem;
       font-weight: 700;
+      letter-spacing: 0.01em;
     }
-    .pill.exp { background: #d1fae5; color: #065f46; }
+    .pill.exp { background: #dcfce7; color: #166534; }
     .pill.preats { background: #e0f2fe; color: #075985; }
     .pill.ipo { background: #ede9fe; color: #5b21b6; }
     .pill.caution { background: #fee2e2; color: #991b1b; }
     .pill.steady { background: #f1f5f9; color: #334155; }
-    .entity-item {
-      border: 1px solid var(--border);
-      background: var(--soft);
-      border-radius: 12px;
-      padding: 13px 15px;
-      margin-bottom: 10px;
-      cursor: pointer;
-    }
-    .entity-item:hover, .entity-item.selected { border-color: var(--accent); background: #f0f9ff; }
-    .scroll-box { max-height: 520px; overflow-y: auto; padding-right: 4px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
-    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
-    th { font-size: 0.76rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
-    .mono { font-family: var(--mono); font-size: 0.8rem; }
-    .q-list { margin: 8px 0; padding-left: 18px; font-size: 0.9rem; }
+    .pill.quiet { background: #fef3c7; color: #92400e; }
+
     .source-chip {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       background: var(--soft);
       border: 1px solid var(--border);
-      padding: 4px 9px;
+      padding: 4px 10px;
       border-radius: 8px;
       text-decoration: none;
       color: var(--accent);
       margin: 3px 6px 3px 0;
     }
+    .source-chip:hover { background: #e2e8f0; }
+
+    .q-list { margin: 8px 0 0; padding-left: 18px; }
+    .q-list li { margin-bottom: 5px; font-size: 0.86rem; }
+    .mono { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.03em; background: var(--soft); }
+    .section-gap { margin-bottom: 16px; }
   </style>
 </head>
 <body>
   <header>
     <div class="brand">
-      <h1>India-Startup-Pulse</h1>
-      <p>Predictive Hiring Waves, Expansion Hubs, Layoff/Runway Watch &amp; Offer Sanity-Check Engine</p>
-      <p id="last-updated-banner" style="font-size:0.78rem; color:var(--muted); margin-top:4px;">Loading sync timestamp...</p>
+      <h1>
+        India-Startup-Pulse
+        <span class="sync-pill" id="last-updated-banner">Loading...</span>
+      </h1>
+      <p>Hiring Waves, Funding-to-Role Predictor, ESOP Reality &amp; Interview Due Diligence</p>
     </div>
     <div class="actions">
-      <button id="mode-toggle" class="btn">&#127793; Simple Career Mode</button>
-      <button class="btn" onclick="openTab('trends')">History &amp; Skill Demand</button>
-      <button class="btn" onclick="openCommunityTab()">Polls &amp; Suggest / Remove</button>
-      <a class="btn" href="assets/alerts.xml" target="_blank">RSS Alerts</a>
+      <button id="mode-toggle" class="btn">&#127793; Simple Mode</button>
+      <a class="btn" href="assets/alerts.xml" target="_blank">RSS</a>
       <a class="btn" href="assets/feed.json" target="_blank">JSON Feed</a>
-      <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Open Live Jobs Board &rarr;</a>
+      <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Live Jobs Board &rarr;</a>
     </div>
   </header>
 
   <main>
     <div class="disclaimer-bar" id="global-disclaimer">
-      <strong>Mandatory Disclaimers &amp; Open-Source Limitations:</strong> Automated predictions and press tags are heuristic estimates derived strictly from public startup news RSS feeds and public career pages. They are <strong>not</strong> financial, legal, or career advice, and a <em>"Reported Caution News"</em> badge strictly points to cited third-party press articles — never proof of insolvency or financial distress. Unreachable career links reflect technical crawler checks only. Always verify independently before switching jobs.
+      <div>
+        <strong>Mandatory Open-Source Disclaimer:</strong> Heuristic estimates derived strictly from public ATS career pages and public startup RSS feeds — <strong>not</strong> financial, tax, or career advice. <em>"Reported Caution News"</em> points only to cited press articles (never proof of distress); unreachable links reflect technical crawler checks only. Verify independently.
+      </div>
     </div>
 
     <section class="kpi-grid" id="summary-kpis"></section>
 
-    <div class="tabs">
-      <button class="tab-btn active" data-tab="checker">1. Offer Sanity-Check &amp; Predictions</button>
-      <button class="tab-btn" data-tab="compass">2. Match My Career Track</button>
-      <button class="tab-btn" data-tab="macro">3. Sector Heatmap &amp; Role Shifts</button>
-      <button class="tab-btn" data-tab="backtest">4. Backtest Track Record</button>
-      <button class="tab-btn" data-tab="news">5. Source News &amp; Corrections</button>
-      <button class="tab-btn" data-tab="community">6. Public Hiring Polls &amp; Suggest / Remove</button>
-      <button class="tab-btn" data-tab="tools">7. Offer Compare &amp; ESOP Calculator</button>
-      <button class="tab-btn" data-tab="trends">8. Hiring History, Role &amp; Skill Demand</button>
-    </div>
+    <nav class="tabs" aria-label="Portal sections">
+      <button class="tab-btn active" data-tab="radar">1. Startup Radar</button>
+      <button class="tab-btn" data-tab="trends">2. Role &amp; Skill Trends</button>
+      <button class="tab-btn" data-tab="funding">3. Funding &amp; Role Predictor</button>
+      <button class="tab-btn" data-tab="tools">4. Offer &amp; ESOP Tools</button>
+      <button class="tab-btn" data-tab="trust">5. Backtest, News &amp; Polls</button>
+    </nav>
 
-    <section id="tab-checker" class="panel active">
+    <!-- TAB 1: STARTUP RADAR -->
+    <section id="tab-radar" class="panel active">
       <div class="search-row">
-        <input id="startup-search" type="search" placeholder="Search any startup before applying or accepting an offer (e.g., Sarvam, Zepto, Battery Smart, Snitch)..." />
+        <input id="startup-search" type="search" placeholder="Search startup, sector, city, or VC backer (e.g., Sarvam, Zepto, Bengaluru, Peak XV)..." />
         <select id="status-filter">
           <option value="ALL">All Signals</option>
           <option value="Expansion Wave">Expansion Wave</option>
@@ -238,150 +283,140 @@
         </div>
         <div class="card" id="offer-detail">
           <h3>Before You Join — Offer Sanity-Check Card</h3>
-          <p class="kpi-sub">Select a startup on the left to inspect its open-source forecast and tailored interview questions.</p>
+          <p class="kpi-sub">Select a startup on the left to inspect its signal evidence, predicted roles, and interview due diligence.</p>
         </div>
       </div>
     </section>
 
-    <section id="tab-compass" class="panel">
-      <div class="card" style="margin-bottom:16px;">
-        <h3>Find Rising Waves Matching Your Role</h3>
-        <div class="search-row" style="margin-bottom:0;">
-          <select id="role-track-select">
-            <option value="">All Roles / Skills</option>
-            <option value="AI">AI / ML &amp; Agents</option>
-            <option value="Engineer">Backend / Full-Stack / Systems</option>
-            <option value="Product">Product Management</option>
-            <option value="GTM">GTM / Growth / Sales</option>
-            <option value="Finance">Finance / Compliance / Legal</option>
-            <option value="Ops">Supply Chain / City Ops / Marketing</option>
-          </select>
-          <select id="appetite-select">
-            <option value="ALL">Any Risk / Stage Appetite</option>
-            <option value="EARLY">High-Upside Early (Seed / Pre-ATS)</option>
-            <option value="SCALE">Balanced Growth (Expansion / Series A+)</option>
-            <option value="IPO">Mature Stability (Pre-IPO / Liquidity)</option>
-          </select>
+    <!-- TAB 2: ROLE & SKILL TRENDS -->
+    <section id="tab-trends" class="panel">
+      <div class="grid-2-eq section-gap">
+        <div class="card">
+          <h2>14-Month Hiring Velocity History</h2>
+          <p class="kpi-sub" id="trends-velocity-sub">Loading...</p>
+          <svg id="history-svg" viewBox="0 0 640 240" style="width:100%; height:auto; display:block;"></svg>
+        </div>
+        <div class="card">
+          <h2>Seniority Mix &amp; Stage Role Patterns</h2>
+          <div id="seniority-bars" style="margin-bottom:14px;"></div>
+          <div id="stage-pattern-bars"></div>
+        </div>
+      </div>
+      <div class="grid-2-eq section-gap">
+        <div class="card">
+          <h2>Top Role Families in Demand</h2>
+          <div style="overflow-x:auto;"><table id="role-demand-table"></table></div>
+        </div>
+        <div class="card">
+          <h2>Top Technical &amp; Domain Skills</h2>
+          <p class="kpi-sub" style="margin-bottom:8px;">Click any skill to view matching live openings.</p>
+          <div id="skill-demand-chips" style="margin-bottom:12px;"></div>
+          <h3 id="skill-detail-title" style="margin-top:8px;">Sample Live Roles</h3>
+          <div id="skill-detail-list" class="scroll-box" style="max-height:240px;"></div>
         </div>
       </div>
       <div class="card">
-        <div style="overflow-x:auto;"><table id="compass-table"></table></div>
+        <h2>Interactive Skill-Gap &amp; Opportunity Matcher</h2>
+        <p class="kpi-sub" style="margin-bottom:10px;">Enter your skills (comma-separated) to match rising startups and highlight missing high-demand skills.</p>
+        <div class="search-row" style="margin-bottom:10px;">
+          <input id="skill-gap-input" type="search" placeholder="e.g., Python, React, LLM, Kubernetes, Product..." />
+          <button class="btn primary" onclick="runSkillGapMatch()">Match My Skills</button>
+        </div>
+        <div id="skill-gap-results"></div>
       </div>
     </section>
 
-    <section id="tab-macro" class="panel">
-      <div class="card" style="margin-bottom:14px; background:#f0f9ff; border-color:#bae6fd;">
-        <h3>Macro Workforce Context (Verify Broad Cycle vs. Company Issues)</h3>
-        <p class="kpi-sub" style="margin:0 0 8px;">Compare startup-level signals against official Indian white-collar &amp; payroll indices before judging a single hiring freeze:</p>
-        <div class="actions">
-          <a class="source-chip" href="https://www.epfindia.gov.in/site_en/Pay_roll_Data.php" target="_blank">EPFO Formal Payroll Data &rarr;</a>
-          <a class="source-chip" href="https://www.naukri.com/jobspeak" target="_blank">Naukri JobSpeak Index &rarr;</a>
-          <a class="source-chip" href="https://layoffs.fyi/" target="_blank">Layoffs.fyi Tracker &rarr;</a>
-          <a class="source-chip" href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;ssid=15&amp;smid=10" target="_blank">SEBI DRHP IPO Filings &rarr;</a>
+    <!-- TAB 3: FUNDING & ROLE PREDICTOR -->
+    <section id="tab-funding" class="panel">
+      <!-- Interactive Role Predictor Based on Funding -->
+      <div class="card section-gap" style="border-color:#bae6fd; background:linear-gradient(180deg,#f8fcff 0%,#ffffff 100%);">
+        <h2>Role Predictor Based on Funding Stage &amp; Sector</h2>
+        <p class="kpi-sub" style="margin-bottom:12px;">Select a funding stage and sector to see which roles typically open next, expected hiring lag, and tracked Indian startups currently at that stage.</p>
+        <div class="search-row">
+          <select id="fp-stage-select">
+            <option value="seed">Pre-Seed / Seed / Angel (1–4 wks lag)</option>
+            <option value="series_a" selected>Series A (3–8 wks lag)</option>
+            <option value="series_b_plus">Series B / C+ Growth (4–12 wks lag)</option>
+            <option value="pre_ipo">Pre-IPO / Public Track (Quarterly)</option>
+          </select>
+          <select id="fp-sector-select">
+            <option value="ALL">All Sectors</option>
+            <option value="AI / Agents & Infra">AI / Agents &amp; Infra</option>
+            <option value="Fintech & Payments">Fintech &amp; Payments</option>
+            <option value="D2C & Quick Commerce">D2C &amp; Quick Commerce</option>
+            <option value="B2B SaaS & DevTools">B2B SaaS &amp; DevTools</option>
+            <option value="EV, Climate & Deeptech">EV, Climate &amp; Deeptech</option>
+            <option value="Healthtech & Bio">Healthtech &amp; Bio</option>
+          </select>
+        </div>
+        <div id="fp-simulator-output"></div>
+      </div>
+
+      <!-- Live Funding News -> Role Predictor -->
+      <div class="card section-gap">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+          <div>
+            <h2 style="margin:0;">Live Funding News &rarr; Role Predictor</h2>
+            <p class="kpi-sub" style="margin:2px 0 0;">Recent funding, expansion, and IPO press headlines mapped to predicted hiring windows and roles.</p>
+          </div>
+          <select id="fp-event-filter">
+            <option value="ALL">All Funding &amp; Growth Events</option>
+            <option value="Funding Round">Funding Rounds</option>
+            <option value="Expansion / M&A">Expansion / M&amp;A</option>
+            <option value="IPO / Public Track">IPO / Public Track</option>
+            <option value="Layoff / Caution">Caution Watch</option>
+          </select>
+        </div>
+        <div id="funding-role-predictor" class="scroll-box" style="max-height:460px;"></div>
+      </div>
+
+      <!-- Master Overview + Stage Matrix + Sector Matrix -->
+      <div class="grid-2-eq section-gap">
+        <div class="card">
+          <h2>Indian Startup Master Overview</h2>
+          <div id="master-overview-box">Loading master overview...</div>
+        </div>
+        <div class="card">
+          <h2>Macro Workforce Verification Links</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Cross-check startup signals against official Indian employment and filing indices:</p>
+          <div class="actions">
+            <a class="source-chip" href="https://www.epfindia.gov.in/site_en/Pay_roll_Data.php" target="_blank">EPFO Payroll Data &rarr;</a>
+            <a class="source-chip" href="https://www.naukri.com/jobspeak" target="_blank">Naukri JobSpeak Index &rarr;</a>
+            <a class="source-chip" href="https://layoffs.fyi/" target="_blank">Layoffs.fyi Tracker &rarr;</a>
+            <a class="source-chip" href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;ssid=15&amp;smid=10" target="_blank">SEBI DRHP Filings &rarr;</a>
+          </div>
         </div>
       </div>
-      <div class="card" style="margin-bottom:14px;">
-        <h2>Indian Startup Master Overview (Maturity, Hubs &amp; Ecosystem Context)</h2>
-        <div id="master-overview-box">Loading master overview...</div>
-      </div>
-      <div class="card" style="margin-bottom:14px;">
-        <h2>Funding-to-Hiring Stage Patterns (Seed &rarr; Series A &rarr; Series B+ &rarr; Pre-IPO)</h2>
-        <p class="kpi-sub" style="margin-bottom:10px;">How capital rounds translate into hiring lags and role families across Indian startups:</p>
+
+      <div class="card section-gap">
+        <h2>Funding-to-Hiring Stage Matrix (Tracked Dataset)</h2>
         <div style="overflow-x:auto;"><table id="funding-patterns-table"></table></div>
       </div>
-      <div class="card" style="margin-bottom:14px;">
-        <h2>Funding News &rarr; Role Predictor (Live RSS Signal-to-Role Map)</h2>
-        <p class="kpi-sub" style="margin-bottom:10px;">Recent funding, expansion, and IPO press events mapped to predicted roles &amp; hiring windows:</p>
-        <div id="funding-role-predictor"></div>
-      </div>
+
       <div class="card">
         <h2>Indian Sector Expansion vs. Caution Matrix</h2>
         <div style="overflow-x:auto;"><table id="macro-table"></table></div>
       </div>
     </section>
 
-    <section id="tab-backtest" class="panel">
-      <div class="grid-2">
-        <div class="card" id="backtest-summary"></div>
-        <div class="card" id="backtest-notes"></div>
-      </div>
-    </section>
-
-    <section id="tab-news" class="panel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>Public RSS Signals Feeding This Run</h2>
-          <div class="scroll-box" id="news-list"></div>
-        </div>
-        <div class="card">
-          <h2>Transparency, Limitations &amp; Founder Corrections</h2>
-          <p>Because <strong>India-Startup-Pulse</strong> relies strictly on public RSS news feeds and public career pages, it cannot observe:</p>
-          <ul class="q-list">
-            <li>Undisclosed bridge rounds or internal investor extensions.</li>
-            <li>Profitable bootstrapped startups operating with intentionally small teams.</li>
-            <li>Private referral hiring when ATS links are temporarily paused.</li>
-          </ul>
-          <p style="margin-top:14px;">
-            <a class="btn primary" href="https://github.com/hemant2ai/India-Startup-Pulse/issues/new?template=correction.md" target="_blank">Submit Founder / Data Correction &rarr;</a>
-            <button class="btn" onclick="openCommunityTab('remove')">Request Removal (Opt-Out) &rarr;</button>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="tab-community" class="panel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>Public Hiring Polls (Serverless Issue-Ops &bull; Unscientific Community Signal)</h2>
-          <p class="kpi-sub" style="margin-bottom:12px;">Vote with 1 click via GitHub Issue-Ops (1 verified GitHub handle &ge;30 days old = 1 vote per poll). Self-selected community sample — unscientific, for directional sentiment only. Results update automatically in <code>data/polls.json</code>.</p>
-          <div id="polls-container">Loading polls...</div>
-        </div>
-        <div class="card">
-          <h2>Suggest Startup / Feature or Report &amp; Request Removal</h2>
-          <p class="kpi-sub" style="margin-bottom:12px;">Help keep signals accurate — or request immediate opt-out/removal of any listing.</p>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            <label style="font-size:0.84rem; font-weight:600;">Request Type
-              <select id="comm-action-type" style="width:100%; margin-top:4px;">
-                <option value="suggest">Suggest Missing Startup / Signal / Feature</option>
-                <option value="remove">Request Full Removal (Opt-Out)</option>
-                <option value="report">Report Inaccuracy or Dispute Caution Flag</option>
-              </select>
-            </label>
-            <label style="font-size:0.84rem; font-weight:600;">Startup Name or Feature Title
-              <input id="comm-company" type="search" placeholder="e.g., Zepto, Sarvam AI, or ESOP Calculator" style="width:100%; margin-top:4px;" />
-            </label>
-            <label style="font-size:0.84rem; font-weight:600;">Official Proof / Reference Link (Optional)
-              <input id="comm-url" type="search" placeholder="https://..." style="width:100%; margin-top:4px;" />
-            </label>
-            <label style="font-size:0.84rem; font-weight:600;">Details / Reason
-              <textarea id="comm-details" rows="3" placeholder="Share correction, reason for removal, or feature suggestion..." style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:10px; padding:9px; font-family:inherit;"></textarea>
-            </label>
-            <div class="actions" style="margin-top:4px;">
-              <button id="comm-submit-btn" class="btn primary">Open Pre-Filled GitHub Form &rarr;</button>
-            </div>
-            <div class="kpi-sub">Submitted items are tracked transparently via GitHub Issues; approved removals are placed in <code>data/suppressions.json</code>.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <!-- TAB 4: OFFER & ESOP TOOLS -->
     <section id="tab-tools" class="panel">
-      <div class="grid-2">
+      <div class="grid-2-eq">
         <div class="card">
-          <h2>Side-by-Side 2-Offer Comparison</h2>
-          <p class="kpi-sub" style="margin-bottom:10px;">Weigh two startups across runway safety, fresh vs. aging roles, and interview due diligence.</p>
+          <h2>2-Offer Startup Sanity Compare</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Compare two startups side-by-side across signal tier, fresh vs. aged openings, and caution context.</p>
           <div class="search-row">
-            <select id="cmp-a"></select>
-            <select id="cmp-b"></select>
+            <select id="cmp-a" style="flex:1;"></select>
+            <select id="cmp-b" style="flex:1;"></select>
           </div>
           <div style="overflow-x:auto;"><table id="compare-table"></table></div>
         </div>
         <div class="card">
-          <h2>ESOP Reality, Vesting &amp; Tax Estimator</h2>
-          <p class="kpi-sub" style="margin-bottom:10px;">Startup CTC letters often headline paper equity. Stress-test realistic post-tax liquidity below (illustrative only):</p>
+          <h2>2-Stage Indian ESOP Reality &amp; Tax Estimator</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Stress-test paper CTC equity across dilution, strike price, exercise window, and 2-stage Indian taxation (illustrative only):</p>
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; font-size:0.84rem;">
             <label>Total ESOP Grant (&#8377; Lakhs)
-              <input id="esop-grant" type="number" value="24" min="0" step="1" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+              <input id="esop-grant" type="number" value="24" min="0" step="1" style="width:100%; margin-top:4px;" />
             </label>
             <label>Vesting Curve
               <select id="esop-curve" style="width:100%; margin-top:4px;">
@@ -390,7 +425,7 @@
               </select>
             </label>
             <label>Strike / Exercise Cost (% of Grant)
-              <input id="esop-strike" type="number" value="25" min="0" max="100" step="5" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+              <input id="esop-strike" type="number" value="25" min="0" max="100" step="5" style="width:100%; margin-top:4px;" />
             </label>
             <label>Realistic Liquidity Scenario
               <select id="esop-mult" style="width:100%; margin-top:4px;">
@@ -401,71 +436,59 @@
               </select>
             </label>
             <label>Expected Dilution (%)
-              <input id="esop-dilution" type="number" value="20" min="0" max="80" step="5" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+              <input id="esop-dilution" type="number" value="20" min="0" max="80" step="5" style="width:100%; margin-top:4px;" />
             </label>
-            <label>Cliff (Months) &amp; Exercise Window (Days)
+            <label>Cliff (Mos) &amp; Exercise Window (Days)
               <div style="display:flex; gap:6px; margin-top:4px;">
-                <input id="esop-cliff" type="number" value="12" min="0" max="24" step="6" title="Cliff months" style="width:50%; border:1px solid var(--border); border-radius:8px; padding:7px;" />
-                <input id="esop-window" type="number" value="90" min="30" max="3650" step="30" title="Post-departure exercise window (days)" style="width:50%; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+                <input id="esop-cliff" type="number" value="12" min="0" max="24" step="6" title="Cliff months" style="width:50%;" />
+                <input id="esop-window" type="number" value="90" min="30" max="3650" step="30" title="Post-departure exercise window (days)" style="width:50%;" />
               </div>
             </label>
           </div>
           <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; margin-bottom:10px; cursor:pointer;">
             <input id="esop-80iac" type="checkbox" />
-            DPIIT Section 80-IAC eligible startup (perquisite tax deferred until sale/48 months/exit)
+            DPIIT Section 80-IAC eligible startup (perquisite tax deferred until sale / 48 months / exit)
           </label>
           <div id="esop-output" style="background:var(--soft); border-radius:10px; padding:12px; font-size:0.88rem;"></div>
         </div>
       </div>
     </section>
 
-    <section id="tab-trends" class="panel">
-      <div class="grid-2">
-        <div class="card">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
-            <h2 style="margin:0;">Monthly ATS Hiring Velocity</h2>
-            <button id="copy-digest-btn" class="btn">Copy Weekly Pulse Summary</button>
-          </div>
-          <p class="kpi-sub" id="trends-velocity-sub">Loading longitudinal hiring velocity...</p>
-          <svg id="history-svg" viewBox="0 0 640 240" style="width:100%; height:auto; display:block;"></svg>
-        </div>
-        <div class="card">
-          <h2>Seniority Mix &amp; Geographic / Work-Mode Split</h2>
-          <p class="kpi-sub">Spot realistic entry-level vs. senior ratios and remote vs. Bengaluru concentration across live openings.</p>
-          <div id="seniority-bars" style="margin-top:10px;"></div>
-          <h3 style="margin-top:16px;">Top City Hubs &amp; Work Modes</h3>
-          <div id="city-mode-bars"></div>
-        </div>
+    <!-- TAB 5: BACKTEST, NEWS & COMMUNITY -->
+    <section id="tab-trust" class="panel">
+      <div class="grid-2-eq section-gap">
+        <div class="card" id="backtest-summary"></div>
+        <div class="card" id="backtest-notes"></div>
       </div>
-
-      <div class="grid-2">
+      <div class="grid-2-eq section-gap">
         <div class="card">
-          <h2>Live Skill Demand Explorer (Click a Skill)</h2>
-          <p class="kpi-sub" style="margin-bottom:10px;">Extracted deterministically from live ATS titles across tracked startups:</p>
-          <div id="skill-bars"></div>
+          <h2>Public Hiring Polls (Unscientific Community Signal)</h2>
+          <p class="kpi-sub" style="margin-bottom:12px;">1-click vote via GitHub Issue-Ops (1 GitHub account &ge;30 days old = 1 vote). Self-selected sample for directional sentiment only.</p>
+          <div id="polls-container">Loading polls...</div>
         </div>
         <div class="card">
-          <h2 id="skill-detail-title">Matching Roles &amp; Resume Skill-Gap Check</h2>
-          <div id="skill-detail-list" class="scroll-box" style="max-height:240px; margin-bottom:14px;"></div>
-          <div style="border-top:1px solid var(--border); padding-top:12px;">
-            <h3 style="margin-bottom:6px;">Quick Resume Skill-Gap Checker</h3>
-            <p class="kpi-sub" style="margin:0 0 8px;">Check skills you already use to see what else is trending in Indian startup offers:</p>
-            <div id="my-skills-checks" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px; font-size:0.82rem;"></div>
-            <div id="skill-gap-output" class="kpi-sub" style="background:var(--soft); padding:10px; border-radius:8px;"></div>
+          <h2>Suggest Startup / Feature or Request Removal</h2>
+          <p class="kpi-sub" style="margin-bottom:10px;">Founders and candidates can suggest additions, submit official corrections, or request removal.</p>
+          <div style="display:grid; gap:10px; font-size:0.84rem;">
+            <label>Action Type
+              <select id="comm-action-type" style="width:100%; margin-top:4px;">
+                <option value="suggest">Suggest Startup / Signal / Feature</option>
+                <option value="remove">Report Error / Request Removal / Opt-Out</option>
+              </select>
+            </label>
+            <label>Startup Name or Feature Title
+              <input id="comm-company" type="search" placeholder="e.g., Zepto, Sarvam AI..." style="width:100%; margin-top:4px;" />
+            </label>
+            <label>Details &amp; Official Source URL
+              <textarea id="comm-details" rows="3" placeholder="Share official careers URL, press link, or correction reason..." style="width:100%; margin-top:4px;"></textarea>
+            </label>
+            <button id="comm-submit-btn" class="btn primary">Open Pre-Filled GitHub Form &rarr;</button>
           </div>
         </div>
       </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h2>Role Track Demand</h2>
-          <div style="overflow-x:auto;"><table id="role-demand-table"></table></div>
-        </div>
-        <div class="card">
-          <h2>Stage-to-Role Sequencing Pattern</h2>
-          <p class="kpi-sub" style="margin-bottom:10px;">Notice what startups prioritize at Seed vs. Series A/B vs. Scaleup:</p>
-          <div style="overflow-x:auto;"><table id="stage-pattern-table"></table></div>
-        </div>
+      <div class="card">
+        <h2>Public Startup News Digest</h2>
+        <div class="scroll-box" id="news-list" style="max-height:420px;"></div>
       </div>
     </section>
   </main>
@@ -483,6 +506,15 @@
     let WATCHLIST = new Set(JSON.parse(localStorage.getItem("isp_watchlist") || "[]"));
     const REPO_BASE = "https://github.com/hemant2ai/India-Startup-Pulse/issues/new";
 
+    const SECTOR_ROLE_BOOST = {
+      "AI / Agents & Infra": ["Founding AI / LLM Engineer", "MLOps / Inference Engineer"],
+      "Fintech & Payments": ["Risk & Credit Underwriting Lead", "Compliance / RBI Regulatory Lead"],
+      "D2C & Quick Commerce": ["Supply Chain & Dark Store Ops Lead", "Brand / Performance Marketer"],
+      "EV, Climate & Deeptech": ["Embedded / Firmware Engineer", "Manufacturing & Supply Ops Lead"],
+      "B2B SaaS & DevTools": ["Solutions Engineer", "Enterprise Account Executive"],
+      "Healthtech & Bio": ["Clinical / Regulatory Ops Lead", "Data & Integrations Engineer"]
+    };
+
     function toggleWatchlist(name) {
       if (WATCHLIST.has(name)) WATCHLIST.delete(name);
       else WATCHLIST.add(name);
@@ -494,47 +526,47 @@
     function copyFeedUrl(slug, btn) {
       const url = `https://hemant2ai.github.io/India-Startup-Pulse/assets/feeds/company/${slug}.xml`;
       if (navigator.clipboard) navigator.clipboard.writeText(url);
-      if (btn) { btn.textContent = "Copied RSS URL!"; setTimeout(() => { btn.textContent = "Copy Company RSS"; }, 1800); }
+      if (btn) { btn.textContent = "Copied RSS!"; setTimeout(() => { btn.textContent = "Copy RSS"; }, 1800); }
     }
 
     function openTab(tabName) {
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-      document.querySelector(`.tab-btn[data-tab="${tabName}"]`).classList.add("active");
-      document.getElementById("tab-" + tabName).classList.add("active");
+      const targetBtn = document.querySelector(`.tab-btn[data-tab="${tabName}"]`);
+      const targetPanel = document.getElementById("tab-" + tabName);
+      if (targetBtn) targetBtn.classList.add("active");
+      if (targetPanel) targetPanel.classList.add("active");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function openCommunityTab(mode="", company="") {
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-      document.querySelector('.tab-btn[data-tab="community"]').classList.add("active");
-      document.getElementById("tab-community").classList.add("active");
+      openTab("trust");
       if (mode) document.getElementById("comm-action-type").value = mode;
       if (company) document.getElementById("comm-company").value = company;
-      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function jumpToCompany(name) {
+      SELECTED_COMPANY = name;
+      openTab("radar");
+      renderList();
     }
 
     const STATUS_PILL = (s) => {
-      if (s === "Expansion Wave") return ["exp", "Expanding"];
-      if (s === "Pre-ATS Cold-Pitch Window") return ["preats", "Cold-Pitch Window"];
+      if (s === "Expansion Wave") return ["exp", "Hiring Wave"];
+      if (s === "Pre-ATS Cold-Pitch Window") return ["preats", "Recently Funded (Pitch Now)"];
       if (s === "Pre-IPO / Liquidity Track") return ["ipo", "Pre-IPO Track"];
-      if (s === "Reported Caution News") return ["caution", "Reported Caution News"];
-      return ["steady", s];
+      if (s === "Reported Caution News") return ["caution", "Caution (Cited News)"];
+      if (s === "Steady Selective Hiring") return ["steady", "Steady Hiring"];
+      return ["quiet", s];
     };
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-      });
+      btn.addEventListener("click", () => openTab(btn.dataset.tab));
     });
 
     document.getElementById("mode-toggle").addEventListener("click", () => {
       SIMPLE_MODE = !SIMPLE_MODE;
-      document.getElementById("mode-toggle").innerHTML = SIMPLE_MODE ? "&#127793; Simple Career Mode" : "&#128202; Analyst / Quant Mode";
+      document.getElementById("mode-toggle").innerHTML = SIMPLE_MODE ? "&#127793; Simple Mode" : "&#128202; Analyst Mode";
       if (SELECTED_COMPANY) showOfferCard(SELECTED_COMPANY);
       renderList();
     });
@@ -543,26 +575,24 @@
       const s = PRED.summary;
       const banner = document.getElementById("last-updated-banner");
       if (banner) {
-        const gen = PRED.generated_at || "unknown";
-        const hubGen = PRED.upstream_hub_generated_at || "unknown";
-        banner.textContent = `Last synced: ${gen} | Upstream ATS snapshot: ${hubGen} | Auto-sync every 8h`;
+        banner.textContent = `Synced ${PRED.generated_at || "recently"} • Auto 8h`;
       }
       document.getElementById("summary-kpis").innerHTML = [
-        kpi("Startups & Signals Tracked", s.total_entities_analyzed, `${s.total_live_open_roles} verified live open roles`, "var(--accent)"),
-        kpi("Expansion Waves", s.expansion_wave_count, "Fresh hiring bursts or capital inflows", "var(--good)"),
-        kpi("Pre-ATS Cold-Pitch", s.pre_ats_window_count, "Just funded, career board not filled yet", "#0369a1"),
-        kpi("Pre-IPO / Liquidity", s.pre_ipo_count, "Governance, Infra & ESOP prep track", "var(--purple)"),
-        kpi("Cited Caution News", s.caution_watchlist_count, "Press reports only — broken links excluded", "var(--bad)")
+        kpi("Startups Tracked", s.total_entities_analyzed, `${s.total_live_open_roles} live open roles`, "var(--accent)"),
+        kpi("Expansion Waves", s.expansion_wave_count, "Fresh hiring bursts or funding", "var(--good)"),
+        kpi("Pre-ATS Cold-Pitch", s.pre_ats_window_count, "Just funded, pitch founders early", "#0369a1"),
+        kpi("Pre-IPO / Liquidity", s.pre_ipo_count, "SEBI DRHP / ESOP liquidity track", "var(--purple)"),
+        kpi("Cited Caution News", s.caution_watchlist_count, "Press reports only", "var(--bad)")
       ].join("");
 
       document.getElementById("startup-search").addEventListener("input", renderList);
       document.getElementById("status-filter").addEventListener("change", renderList);
-      document.getElementById("role-track-select").addEventListener("change", renderCompass);
-      document.getElementById("appetite-select").addEventListener("change", renderCompass);
+      document.getElementById("fp-stage-select").addEventListener("change", renderFundingSimulator);
+      document.getElementById("fp-sector-select").addEventListener("change", renderFundingSimulator);
+      document.getElementById("fp-event-filter").addEventListener("change", renderFundingNewsPredictor);
 
       renderList();
-      renderCompass();
-      renderMacro();
+      renderFundingTab();
       renderBacktest();
       renderNews();
       renderPolls();
@@ -598,8 +628,8 @@
               <strong>${star}${f.company}</strong>
               <span class="pill ${cls}">${SIMPLE_MODE ? nice : f.signal_status}</span>
             </div>
-            <div class="kpi-sub" style="margin-top:4px;">${f.sector} &bull; ${f.stage} &bull; ${f.open_roles} open role(s) &bull; Confidence: ${f.confidence}</div>
-            <div style="font-size:0.84rem; margin-top:5px;">${f.layman_summary}</div>
+            <div class="kpi-sub" style="margin-top:4px;">${f.sector} &bull; ${f.stage} &bull; ${f.open_roles} open role(s)</div>
+            <div style="font-size:0.83rem; margin-top:4px;">${f.layman_summary}</div>
           </div>
         `;
       }).join("") || '<p class="kpi-sub">No startups matched that filter.</p>';
@@ -623,15 +653,14 @@
     function showOfferCard(name) {
       const f = PRED.forecasts.find(x => x.company === name);
       if (!f) return;
-      const [cls, nice] = STATUS_PILL(f.signal_status);
+      const [cls] = STATUS_PILL(f.signal_status);
       const jobsBtn = f.direct_jobs_available && f.career_url
-        ? `<a class="btn good" href="${f.career_url}" target="_blank">Apply Directly (${f.open_roles} Open) &rarr;</a>`
-        : `<a class="btn primary" href="${f.jobs_portal_url}" target="_blank">Check Live Directory &rarr;</a>`;
+        ? `<a class="btn good" href="${f.career_url}" target="_blank">Apply (${f.open_roles} Open) &rarr;</a>`
+        : `<a class="btn primary" href="${f.jobs_portal_url}" target="_blank">Jobs Directory &rarr;</a>`;
 
       const pitch = `Hi team at ${f.company} — I noticed your recent ${f.signal_status.toLowerCase()} signal in ${f.sector}. With experience aligned to ${f.predicted_next_roles[0]}, I'd love to explore how I can contribute over the next quarter.`;
       const alumniUrl = `https://www.google.com/search?q=${encodeURIComponent(`site:linkedin.com/in ("formerly at ${f.company}" OR "worked at ${f.company}" OR "ex-${f.company}")`)}`;
       const mcaUrl = `https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html`;
-      const sebiUrl = `https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10`;
       const verifiedBadge = f.founder_verified ? `<span class="pill exp" style="margin-left:6px;">&#10004; Founder Verified</span>` : "";
 
       document.getElementById("offer-detail").innerHTML = `
@@ -642,78 +671,46 @@
           </div>
           <span class="pill ${cls}">${f.signal_status}</span>
         </div>
-        <p style="margin:12px 0; font-size:0.93rem;">${f.layman_summary}</p>
+        <p style="margin:10px 0 12px; font-size:0.92rem;">${f.layman_summary}</p>
         <div class="actions" style="margin-bottom:14px;">
           ${jobsBtn}
-          <a class="btn" href="${f.jobs_portal_url}" target="_blank">Search in India-Startups-Hiring</a>
-          <button class="btn" onclick="toggleWatchlist(decodeURIComponent('${encodeURIComponent(f.company)}'))">${WATCHLIST.has(f.company) ? "&#11088; Saved" : "&#9734; Save Watchlist"}</button>
-          <button class="btn" onclick="copyFeedUrl('${f.slug || f.company.toLowerCase().replace(/[^a-z0-9]+/g,'-')}', this)">Copy Company RSS</button>
-          <button class="btn" onclick="openCompareWith(decodeURIComponent('${encodeURIComponent(f.company)}'))">Compare Offer</button>
-          <button class="btn" onclick="openCommunityTab('suggest', decodeURIComponent('${encodeURIComponent(f.company)}'))">Suggest Update</button>
-          <button class="btn" style="border-color:#fca5a5; color:#991b1b;" onclick="openCommunityTab('remove', decodeURIComponent('${encodeURIComponent(f.company)}'))">Report / Remove</button>
+          <button class="btn" onclick="toggleWatchlist(decodeURIComponent('${encodeURIComponent(f.company)}'))">${WATCHLIST.has(f.company) ? "&#11088; Saved" : "&#9734; Watchlist"}</button>
+          <button class="btn" onclick="copyFeedUrl('${f.slug || f.company.toLowerCase().replace(/[^a-z0-9]+/g,'-')}', this)">Copy RSS</button>
+          <button class="btn" onclick="openCompareWith(decodeURIComponent('${encodeURIComponent(f.company)}'))">Compare</button>
+          <button class="btn" style="color:#991b1b;" onclick="openCommunityTab('remove', decodeURIComponent('${encodeURIComponent(f.company)}'))">Report / Remove</button>
         </div>
-        <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.86rem;">
-          <strong>Signals Observed (${f.confidence} Confidence):</strong>
+        <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.85rem;">
+          <strong>Signal Evidence (${f.confidence} Confidence):</strong>
           <ul class="q-list">${f.reasons.map(r => `<li>${r}</li>`).join("")}</ul>
-          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | caution_note=${f.layoff_freeze_risk}</div>` : `<div><strong>Public Signal Context:</strong> ${f.layoff_freeze_risk}</div>`}
-          ${f.right_of_reply_url ? `<div style="margin-top:6px;"><a class="source-chip" href="${f.right_of_reply_url}" target="_blank">Company Right-of-Reply / Official Update &rarr;</a></div>` : ""}
+          ${!SIMPLE_MODE ? `<div class="mono" style="margin-top:6px;">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | caution=${f.layoff_freeze_risk}</div>` : `<div style="margin-top:6px;"><strong>Caution Note:</strong> ${f.layoff_freeze_risk}</div>`}
+          ${f.right_of_reply_url ? `<div style="margin-top:6px;"><a class="source-chip" href="${f.right_of_reply_url}" target="_blank">Company Right-of-Reply &rarr;</a></div>` : ""}
         </div>
         <div style="margin-bottom:12px;">
-          <strong style="font-size:0.88rem;">Predicted Next Roles (2–12 Week Forecast):</strong><br/>
+          <strong style="font-size:0.86rem;">Predicted Next Roles (2–12 Weeks):</strong><br/>
           ${f.predicted_next_roles.map(r => `<span class="pill preats" style="margin:4px 4px 0 0;">${r}</span>`).join("")}
         </div>
         <div style="margin-bottom:12px;">
-          <strong style="font-size:0.88rem;">Smart Questions to Ask Before Joining / Switching:</strong>
+          <strong style="font-size:0.86rem;">Interview Due-Diligence Questions:</strong>
           <ul class="q-list">${f.due_diligence_questions.map(q => `<li>${q}</li>`).join("")}</ul>
         </div>
         <div style="margin-bottom:12px;">
-          <strong style="font-size:0.86rem;">Tailored Cold-Pitch Opener (If Reaching Founders):</strong>
-          <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:9px 11px; font-size:0.84rem; margin-top:4px;">${pitch}</div>
+          <strong style="font-size:0.84rem;">Cold-Pitch Opener:</strong>
+          <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:8px 10px; font-size:0.83rem; margin-top:4px;">${pitch}</div>
         </div>
-        <div style="margin-bottom:12px;">
-          <strong style="font-size:0.84rem;">Ex-Employee Backchannel &amp; Official Compliance Verification:</strong><br/>
-          <a class="source-chip" href="${alumniUrl}" target="_blank">Find Recent Ex-Employees (LinkedIn Search) &rarr;</a>
-          <a class="source-chip" href="${mcaUrl}" target="_blank">Verify on MCA v3 Master Data &rarr;</a>
-          <a class="source-chip" href="${sebiUrl}" target="_blank">Check SEBI DRHP Filings &rarr;</a>
-        </div>
-        <div>
-          <strong style="font-size:0.82rem; color:var(--muted);">Public Sources Checked:</strong><br/>
-          ${f.sources.map(s => `<a class="source-chip" href="${s.url}" target="_blank">${s.label}</a>`).join("") || '<span class="kpi-sub">Upstream cohort snapshot</span>'}
-        </div>
-        <div class="kpi-sub" style="margin-top:12px; border-top:1px solid var(--border); padding-top:8px;">
-          <em>Note: ${f.disclaimer}</em>
+        <div style="margin-bottom:10px;">
+          <a class="source-chip" href="${alumniUrl}" target="_blank">Ex-Employees (LinkedIn) &rarr;</a>
+          <a class="source-chip" href="${mcaUrl}" target="_blank">MCA v3 Check &rarr;</a>
+          ${f.sources.map(s => `<a class="source-chip" href="${s.url}" target="_blank">${s.label}</a>`).join("")}
         </div>
       `;
     }
 
-    function renderCompass() {
-      const roleQ = document.getElementById("role-track-select").value.toLowerCase();
-      const app = document.getElementById("appetite-select").value;
-      const matches = PRED.forecasts.filter(f => {
-        if (f.signal_status === "Reported Caution News" || f.signal_status === "Quiet / Unconfirmed ATS" || f.signal_status === "ATS Link Unverified") return false;
-        if (roleQ && !f.predicted_next_roles.join(" ").toLowerCase().includes(roleQ)) return false;
-        if (app === "EARLY" && !(f.signal_status === "Pre-ATS Cold-Pitch Window" || f.stage.toLowerCase().includes("seed") || f.stage.toLowerCase().includes("early"))) return false;
-        if (app === "SCALE" && f.signal_status !== "Expansion Wave") return false;
-        if (app === "IPO" && f.signal_status !== "Pre-IPO / Liquidity Track") return false;
-        return true;
-      }).slice(0, 40);
+    /* ── TAB 3: FUNDING & ROLE PREDICTOR ── */
+    function renderFundingTab() {
+      renderFundingSimulator();
+      renderFundingNewsPredictor();
 
-      let html = `<tr><th>Startup</th><th>Signal</th><th>Predicted Roles</th><th>Predicted Hubs</th><th>Open Roles Link</th></tr>`;
-      for (const f of matches) {
-        const [cls] = STATUS_PILL(f.signal_status);
-        html += `<tr>
-          <td><strong>${f.company}</strong><div class="kpi-sub">${f.sector} (${f.stage})</div></td>
-          <td><span class="pill ${cls}">${f.signal_status}</span></td>
-          <td>${f.predicted_next_roles.slice(0,3).join(", ")}</td>
-          <td>${f.predicted_hubs.join(", ")}</td>
-          <td>${f.direct_jobs_available && f.career_url ? `<a href="${f.career_url}" target="_blank">Apply (${f.open_roles}) &rarr;</a>` : `<a href="${f.jobs_portal_url}" target="_blank">Pitch / Directory &rarr;</a>`}</td>
-        </tr>`;
-      }
-      document.getElementById("compass-table").innerHTML = html;
-    }
-
-    function renderMacro() {
-      let html = `<tr><th>Sector</th><th>Tracked Startups</th><th>Expansion Signals</th><th>Caution Flags</th><th>Live Open Roles</th><th>Predicted Demand Roles</th></tr>`;
+      let html = `<tr><th>Sector</th><th>Startups</th><th>Expansion</th><th>Caution</th><th>Open Roles</th><th>Top Predicted Roles</th></tr>`;
       for (const m of PRED.sector_macro) {
         html += `<tr><td><strong>${m.sector}</strong></td><td>${m.startups}</td><td style="color:var(--good); font-weight:700;">${m.expansion_count}</td><td style="color:var(--bad);">${m.caution_count}</td><td>${m.open_roles}</td><td>${m.top_roles.join(", ")}</td></tr>`;
       }
@@ -721,29 +718,76 @@
 
       if (!FUNDING_OV) return;
       const mo = FUNDING_OV.master_overview || {};
-      const matChips = (mo.by_maturity || []).map(x => `<span class="source-chip"><strong>${x.maturity}</strong>: ${x.startups} startups (${x.open_roles} roles)</span>`).join("");
-      const cityChips = (mo.by_city || []).slice(0, 6).map(x => `<span class="source-chip"><strong>${x.city}</strong>: ${x.startups} startups (${x.open_roles} roles)</span>`).join("");
+      const matChips = (mo.by_maturity || []).map(x => `<span class="source-chip"><strong>${x.maturity}</strong>: ${x.startups} (${x.open_roles} roles)</span>`).join("");
+      const cityChips = (mo.by_city || []).slice(0, 6).map(x => `<span class="source-chip"><strong>${x.city}</strong>: ${x.startups} (${x.open_roles} roles)</span>`).join("");
       const macroNotes = (mo.macro_context_notes || []).map(n => `<li>${n}</li>`).join("");
       document.getElementById("master-overview-box").innerHTML = `
-        <div style="margin-bottom:8px;"><strong>By Maturity Stage:</strong><br/>${matChips}</div>
-        <div style="margin-bottom:8px;"><strong>By City Hub:</strong><br/>${cityChips}</div>
+        <div style="margin-bottom:8px;"><strong>By Maturity:</strong><br/>${matChips}</div>
+        <div style="margin-bottom:8px;"><strong>Top Hubs:</strong><br/>${cityChips}</div>
         <ul class="q-list">${macroNotes}</ul>
       `;
 
-      let fpHtml = `<tr><th>Stage</th><th>Hiring Lag</th><th>Tracked / Roles</th><th>Primary Focus &amp; Mindset</th><th>Top Roles Unlocked</th></tr>`;
+      let fpHtml = `<tr><th>Funding Stage</th><th>Hiring Lag</th><th>Tracked / Roles</th><th>Primary Focus</th><th>Roles Unlocked</th></tr>`;
       for (const fp of (FUNDING_OV.funding_patterns || [])) {
         fpHtml += `<tr>
           <td><strong>${fp.label}</strong></td>
           <td>${fp.hiring_lag}</td>
-          <td>${fp.tracked_startups} startups<br/><span class="kpi-sub">${fp.live_open_roles} open roles (avg ${fp.avg_open_roles})</span></td>
+          <td>${fp.tracked_startups} startups<br/><span class="kpi-sub">${fp.live_open_roles} roles (avg ${fp.avg_open_roles})</span></td>
           <td>${fp.primary_focus}<div class="kpi-sub">${fp.mindset}</div></td>
           <td>${(fp.base_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</td>
         </tr>`;
       }
       document.getElementById("funding-patterns-table").innerHTML = fpHtml;
+    }
 
-      const preds = FUNDING_OV.funding_role_predictions || [];
-      document.getElementById("funding-role-predictor").innerHTML = preds.map(p => `
+    function renderFundingSimulator() {
+      const box = document.getElementById("fp-simulator-output");
+      if (!FUNDING_OV) { box.innerHTML = '<p class="kpi-sub">Loading funding patterns...</p>'; return; }
+      const sk = document.getElementById("fp-stage-select").value;
+      const sec = document.getElementById("fp-sector-select").value;
+      const pattern = (FUNDING_OV.funding_patterns || []).find(p => p.stage_key === sk) || FUNDING_OV.funding_patterns[0];
+      const boost = sec === "ALL" ? [] : (SECTOR_ROLE_BOOST[sec] || []);
+      const roles = [...new Set([...boost, ...(pattern.base_roles || [])])].slice(0, 5);
+
+      const matchingStartups = (PRED.forecasts || []).filter(f => {
+        const st = (f.stage || "").toLowerCase();
+        const stageOk =
+          (sk === "pre_ipo" && (st.includes("ipo") || st.includes("public"))) ||
+          (sk === "series_b_plus" && (st.includes("series b") || st.includes("series c") || st.includes("growth") || st.includes("scaleup") || st.includes("late"))) ||
+          (sk === "series_a" && st.includes("series a")) ||
+          (sk === "seed" && !st.includes("series a") && !st.includes("series b") && !st.includes("series c") && !st.includes("ipo"));
+        const secOk = sec === "ALL" || (f.sector || "").toLowerCase().includes(sec.split(" ")[0].toLowerCase());
+        return stageOk && secOk;
+      }).slice(0, 8);
+
+      box.innerHTML = `
+        <div class="grid-3">
+          <div style="background:var(--soft); border-radius:10px; padding:12px;">
+            <div class="kpi-sub">Expected Hiring Window</div>
+            <div style="font-weight:800; font-size:1.05rem; color:var(--accent); margin:2px 0;">${pattern.hiring_lag}</div>
+            <div class="kpi-sub">${pattern.primary_focus}</div>
+          </div>
+          <div style="background:var(--soft); border-radius:10px; padding:12px;">
+            <div class="kpi-sub">Predicted Roles Unlocked</div>
+            <div style="margin-top:4px;">${roles.map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
+            <div class="kpi-sub" style="margin-top:6px;">Mindset: ${pattern.mindset}</div>
+          </div>
+          <div style="background:var(--soft); border-radius:10px; padding:12px;">
+            <div class="kpi-sub">Tracked Startups at This Stage (${matchingStartups.length} shown)</div>
+            <div style="margin-top:4px;">
+              ${matchingStartups.map(m => `<button class="source-chip" style="cursor:pointer;" onclick="jumpToCompany(decodeURIComponent('${encodeURIComponent(m.company)}'))">${m.company} (${m.open_roles}) &rarr;</button>`).join("") || '<span class="kpi-sub">Try "All Sectors" to see peers.</span>'}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFundingNewsPredictor() {
+      const box = document.getElementById("funding-role-predictor");
+      if (!FUNDING_OV) return;
+      const evFilter = document.getElementById("fp-event-filter").value;
+      const preds = (FUNDING_OV.funding_role_predictions || []).filter(p => evFilter === "ALL" || p.event_type === evFilter);
+      box.innerHTML = preds.map(p => `
         <div class="entity-item" style="cursor:default;">
           <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
             <strong>${p.company} ${p.amount_label ? `(${p.amount_label})` : ""}</strong>
@@ -751,11 +795,12 @@
           </div>
           <div class="kpi-sub" style="margin:4px 0;">${p.source} (${p.published || "Recent"}) &bull; ${p.sector} &bull; <strong>Window:</strong> ${p.hiring_window}</div>
           <div style="font-size:0.86rem; margin-bottom:6px;"><a href="${p.link}" target="_blank" style="color:var(--ink); text-decoration:none; font-weight:600;">${p.title} &rarr;</a></div>
-          <div><strong>Predicted Next Roles:</strong> ${(p.predicted_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
+          <div><strong>Predicted Roles:</strong> ${(p.predicted_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
         </div>
-      `).join("") || '<p class="kpi-sub">No recent funding/expansion RSS events matched.</p>';
+      `).join("") || '<p class="kpi-sub">No recent funding/expansion events matched that filter.</p>';
     }
 
+    /* ── TAB 5: BACKTEST, NEWS & POLLS ── */
     function renderBacktest() {
       if (!BACK) return;
       let scHtml = "";
@@ -769,7 +814,7 @@
         <h3>Empirical Follow-Through Scorecard</h3>
         <div class="kpi-val" style="color:var(--good)">${(BACK.expansion_persistence_rate * 100).toFixed(1)}% Sustained Hiring</div>
         <p class="kpi-sub">Evaluated <strong>${BACK.historical_cohort_size}</strong> startups that opened 2+ ATS postings 15–75 days prior in <code>history.json</code>; <strong>${BACK.sustained_hiring_count}</strong> still maintain active hiring pipelines today.</p>
-        <p class="kpi-sub">Rolling snapshot days stored for longitudinal calibration: <strong>${BACK.snapshot_days_recorded}</strong></p>
+        <p class="kpi-sub">Rolling snapshot days stored: <strong>${BACK.snapshot_days_recorded}</strong></p>
         ${scHtml}
       `;
       document.getElementById("backtest-notes").innerHTML = `
@@ -803,61 +848,40 @@
             <div style="margin-bottom:9px;">
               <div style="display:flex; justify-content:space-between; gap:8px; font-size:0.84rem; align-items:center;">
                 <span>${opt}</span>
-                <span><strong>${cnt}</strong> (${pct}%) <a href="${voteUrl}" target="_blank" style="margin-left:6px; color:var(--accent); font-weight:700; text-decoration:none;">Vote &rarr;</a></span>
+                <span><strong>${cnt}</strong> (${pct}%) <a class="source-chip" style="margin:0 0 0 6px;" href="${voteUrl}" target="_blank">Vote</a></span>
               </div>
-              <div style="height:8px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-top:4px;">
-                <div style="height:100%; width:${pct}%; background:var(--accent); border-radius:999px;"></div>
+              <div style="height:7px; background:var(--soft); border-radius:999px; overflow:hidden; margin-top:4px;">
+                <div style="width:${pct}%; height:100%; background:var(--accent);"></div>
               </div>
             </div>
           `;
         }).join("");
-        return `
-          <div class="entity-item" style="cursor:default; margin-bottom:14px;">
-            <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:8px;">
-              <strong>${poll.question}</strong>
-              <span class="pill preats">${poll.category}</span>
-            </div>
-            ${rows}
-            <div class="kpi-sub">Total verified votes: ${total} &bull; Powered by GitHub Issue-Ops</div>
-          </div>
-        `;
+        return `<div style="border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:12px;"><strong style="display:block; margin-bottom:8px; font-size:0.9rem;">${poll.question}</strong>${rows}</div>`;
       }).join("");
     }
 
     function setupCommunityForm() {
-      const btn = document.getElementById("comm-submit-btn");
-      if (!btn || btn.dataset.bound) return;
-      btn.dataset.bound = "1";
-      btn.addEventListener("click", () => {
-        const kind = document.getElementById("comm-action-type").value;
-        const comp = document.getElementById("comm-company").value.trim();
-        const url = document.getElementById("comm-url").value.trim();
+      document.getElementById("comm-submit-btn").addEventListener("click", () => {
+        const mode = document.getElementById("comm-action-type").value;
+        const comp = document.getElementById("comm-company").value.trim() || "General Suggestion";
         const details = document.getElementById("comm-details").value.trim();
-        let targetUrl = "";
-        if (kind === "suggest") {
-          targetUrl = `${REPO_BASE}?template=suggest_signal.yml&company_or_feature=${encodeURIComponent(comp)}&source_url=${encodeURIComponent(url)}&details=${encodeURIComponent(details)}`;
-        } else {
-          const reqLabel = kind === "remove" ? "Request Full Listing Removal (Opt-Out)" : "Dispute or Correct Caution / Runway Flag";
-          targetUrl = `${REPO_BASE}?template=report_or_remove.yml&request_type=${encodeURIComponent(reqLabel)}&company=${encodeURIComponent(comp)}&verification_url=${encodeURIComponent(url)}&details=${encodeURIComponent(details)}`;
-        }
-        window.open(targetUrl, "_blank");
+        const url = mode === "remove"
+          ? `${REPO_BASE}?template=report_or_remove.yml&company=${encodeURIComponent(comp)}&details=${encodeURIComponent(details)}`
+          : `${REPO_BASE}?template=suggest_signal.yml&target_name=${encodeURIComponent(comp)}&notes=${encodeURIComponent(details)}`;
+        window.open(url, "_blank");
       });
     }
 
+    /* ── TAB 4: TOOLS ── */
     function openCompareWith(company) {
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-      document.querySelector('.tab-btn[data-tab="tools"]').classList.add("active");
-      document.getElementById("tab-tools").classList.add("active");
+      openTab("tools");
       const selA = document.getElementById("cmp-a");
       if (selA) { selA.value = company; renderOfferComparison(); }
-      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function setupTools() {
       const selA = document.getElementById("cmp-a");
       const selB = document.getElementById("cmp-b");
-      if (!selA || !selB) return;
       const opts = PRED.forecasts.map(f => `<option value="${f.company}">${f.company} (${f.signal_status})</option>`).join("");
       selA.innerHTML = opts;
       selB.innerHTML = opts;
@@ -880,7 +904,7 @@
       const rows = [
         ["Signal Tier", a.signal_status, b.signal_status],
         ["Stage & Sector", `${a.stage} (${a.sector})`, `${b.stage} (${b.sector})`],
-        ["Public Signal Context", a.layoff_freeze_risk, b.layoff_freeze_risk],
+        ["Caution Context", a.layoff_freeze_risk, b.layoff_freeze_risk],
         ["Live Open Roles", `${a.open_roles} (${a.fresh_roles_14d} fresh / ${a.stale_roles_45d} aged >=45d)`, `${b.open_roles} (${b.fresh_roles_14d} fresh / ${b.stale_roles_45d} aged >=45d)`],
         ["Confidence", a.confidence, b.confidence],
         ["Predicted Next Roles", a.predicted_next_roles.slice(0,3).join(", "), b.predicted_next_roles.slice(0,3).join(", ")],
@@ -904,8 +928,6 @@
       const yr1Share = cliff > 12 ? 0 : (curve === "back" ? 0.10 : 0.25);
       const effMult = mult * (1 - dilution);
       const grossSpread = Math.max(0, effMult - strikePct);
-      // Stage 1: Perquisite tax at exercise (~30% slab on FMV - strike)
-      // Stage 2: Capital gains at sale (~12.5% LTCG / ~20% STCG on appreciation)
       const pessimisticNet = (grant * grossSpread * 0.58).toFixed(2);
       const optimisticNet = (grant * grossSpread * 0.72).toFixed(2);
       const yr1Net = (grant * yr1Share * grossSpread * 0.65).toFixed(2);
@@ -916,15 +938,15 @@
         ? `Short ${exWindow}-day post-departure exercise window (high forfeiture risk if leaving before liquidity).`
         : `${exWindow}-day post-departure exercise window.`;
 
-      const out = document.getElementById("esop-output");
-      out.innerHTML = `
-        <div><strong>Year 1 Post-Cliff Range (Est. Post-Tax):</strong> <span style="color:var(--accent); font-size:1.05rem;">&#8377;${yr1Net} Lakhs</span></div>
+      document.getElementById("esop-output").innerHTML = `
+        <div><strong>Year 1 Post-Cliff (Est. Post-Tax):</strong> <span style="color:var(--accent); font-size:1.05rem;">&#8377;${yr1Net} Lakhs</span></div>
         <div style="margin-top:4px;"><strong>4-Year Full Vesting Net Range (after ${Math.round(dilution*100)}% dilution &amp; 2-stage tax):</strong> <span style="color:var(--good); font-size:1.05rem;">&#8377;${pessimisticNet}L &ndash; &#8377;${optimisticNet}L</span> (vs. &#8377;${grant}L headline)</div>
         <div class="kpi-sub" style="margin-top:8px;">${taxNote} ${windowWarn}</div>
         <div class="kpi-sub" style="margin-top:4px;"><strong>Disclaimer:</strong> Not tax advice. Verify with a Chartered Accountant (CA) against current Indian tax law.</div>
       `;
     }
 
+    /* ── TAB 2: TRENDS & SKILL-GAP ── */
     function renderTrends() {
       if (!TRENDS) return;
       const hist = TRENDS.monthly_history || [];
@@ -948,71 +970,25 @@
 
       document.getElementById("seniority-bars").innerHTML = (TRENDS.seniority_mix || []).map(x => `
         <div style="margin-bottom:8px;">
-          <div style="display:flex; justify-content:space-between; font-size:0.84rem;"><span>${x.tier}</span><strong>${x.count} (${x.share_pct}%)</strong></div>
-          <div style="height:8px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-top:3px;">
-            <div style="height:100%; width:${x.share_pct}%; background:var(--purple); border-radius:999px;"></div>
-          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.83rem;"><span>${x.tier}</span><strong>${x.count} (${x.share_pct}%)</strong></div>
+          <div style="height:7px; background:var(--soft); border-radius:999px; overflow:hidden;"><div style="width:${x.share_pct}%; height:100%; background:#7c3aed;"></div></div>
         </div>
       `).join("");
 
-      const modesStr = Object.entries(TRENDS.work_mode_mix || {}).map(([k, v]) => `${k}: ${v}`).join(" | ");
-      document.getElementById("city-mode-bars").innerHTML =
-        `<div class="kpi-sub" style="margin-bottom:8px;">Work Modes: <strong>${modesStr}</strong></div>` +
-        (TRENDS.city_mix || []).slice(0, 5).map(c => `<span class="pill steady" style="margin:3px 5px 0 0;">${c.city}: ${c.count} (${c.share_pct}%)</span>`).join("");
-
-      const skills = TRENDS.skill_demand || [];
-      document.getElementById("skill-bars").innerHTML = skills.map((sk, idx) => `
-        <div class="entity-item" style="padding:10px 12px; margin-bottom:8px;" onclick="showSkillDetail(${idx})">
-          <div style="display:flex; justify-content:space-between; gap:8px; font-size:0.86rem;">
-            <strong>${sk.skill}</strong>
-            <span><strong>${sk.role_count}</strong> roles (${sk.share_pct}%)</span>
-          </div>
-          <div style="height:7px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin:5px 0;">
-            <div style="height:100%; width:${Math.min(100, sk.share_pct * 2)}%; background:var(--good); border-radius:999px;"></div>
-          </div>
-          <div class="kpi-sub">Peak Stage: ${sk.dominant_stage} &bull; Hiring: ${sk.companies.slice(0, 3).join(", ") || "Multiple"}</div>
+      document.getElementById("stage-pattern-bars").innerHTML = (TRENDS.stage_patterns || []).map(st => `
+        <div style="border-top:1px solid var(--border); padding-top:8px; margin-top:8px; font-size:0.82rem;">
+          <strong>${st.stage}</strong> (${st.total_roles} roles): ${st.top_tracks.map(t => `${t.track} (${t.count})`).join(", ") || "N/A"}
         </div>
       `).join("");
-      if (skills.length) showSkillDetail(0);
-
-      // Skill-Gap Checker
-      const checksBox = document.getElementById("my-skills-checks");
-      checksBox.innerHTML = skills.slice(0, 8).map((sk, i) => `
-        <label style="display:inline-flex; align-items:center; gap:4px; background:var(--soft); padding:4px 8px; border-radius:8px; border:1px solid var(--border); cursor:pointer;">
-          <input type="checkbox" class="my-skill-cb" value="${sk.skill}" ${i < 2 ? "checked" : ""} /> ${sk.short_tag}
-        </label>
-      `).join("");
-      const updateGap = () => {
-        const have = new Set([...document.querySelectorAll(".my-skill-cb:checked")].map(el => el.value));
-        const missing = skills.filter(s => !have.has(s.skill) && s.role_count > 0).slice(0, 3);
-        document.getElementById("skill-gap-output").innerHTML = missing.length
-          ? `<strong>Top Missing High-Demand Skills to Add Next:</strong> ${missing.map(m => `${m.short_tag} (${m.role_count} roles)`).join(", ")}`
-          : `Strong coverage! You already match the top demanded live skill families.`;
-      };
-      checksBox.querySelectorAll(".my-skill-cb").forEach(cb => cb.addEventListener("change", updateGap));
-      updateGap();
 
       document.getElementById("role-demand-table").innerHTML =
-        `<tr><th>Role Track</th><th>Open Roles</th><th>Share</th><th>Example Companies</th></tr>` +
-        (TRENDS.role_demand || []).map(r => `<tr><td><strong>${r.role_track}</strong></td><td>${r.count}</td><td>${r.share_pct}%</td><td>${r.sample_companies.join(", ") || "-"}</td></tr>`).join("");
+        `<tr><th>Role Track</th><th>Live Roles</th><th>Share</th><th>30d New</th></tr>` +
+        (TRENDS.role_demand || []).map(r => `<tr><td><strong>${r.track}</strong></td><td>${r.open_roles}</td><td>${r.share_pct}%</td><td style="color:var(--good); font-weight:700;">+${r.recent_30d}</td></tr>`).join("");
 
-      document.getElementById("stage-pattern-table").innerHTML =
-        `<tr><th>Company Stage</th><th>Total Open Roles</th><th>Most Demanded Role Tracks</th></tr>` +
-        (TRENDS.stage_patterns || []).map(sp => `<tr><td><strong>${sp.stage}</strong></td><td>${sp.total_roles}</td><td>${sp.top_tracks.map(t => `${t.track} (${t.count})`).join(", ") || "-"}</td></tr>`).join("");
-
-      const copyBtn = document.getElementById("copy-digest-btn");
-      if (copyBtn && !copyBtn.dataset.bound) {
-        copyBtn.dataset.bound = "1";
-        copyBtn.addEventListener("click", () => {
-          const topRole = TRENDS.role_demand?.[0];
-          const topSkill = TRENDS.skill_demand?.[0];
-          const latestM = hist[hist.length - 1];
-          const txt = `India Startup Pulse Weekly Snapshot (${TRENDS.total_live_jobs} live roles):\n• Latest Month Velocity (${latestM?.month}): ${latestM?.new_jobs} new ATS postings\n• Top Role Track: ${topRole?.role_track} (${topRole?.share_pct}%)\n• Top Skill Demand: ${topSkill?.skill} (${topSkill?.role_count} roles)\n• Explore live + Offer Check + ESOP Calc: https://hemant2ai.github.io/India-Startup-Pulse/\n(Open-source heuristic signals; verify independently.)`;
-          navigator.clipboard?.writeText(txt);
-          copyBtn.textContent = "Copied!";
-          setTimeout(() => { copyBtn.textContent = "Copy Weekly Pulse Summary"; }, 2000);
-        });
-      }
+      document.getElementById("skill-demand-chips").innerHTML = (TRENDS.skill_demand || []).map((s, idx) =>
+        `<button class="source-chip" style="cursor:pointer;" onclick="showSkillDetail(${idx})">${s.skill} (${s.role_count})</button>`
+      ).join("");
+      if (TRENDS.skill_demand && TRENDS.skill_demand.length) showSkillDetail(0);
     }
 
     function showSkillDetail(idx) {
@@ -1028,6 +1004,27 @@
           <div class="kpi-sub">${r.title} &bull; ${r.city}</div>
         </div>
       `).join("") || '<p class="kpi-sub">No active sample roles matched.</p>';
+    }
+
+    function runSkillGapMatch() {
+      const raw = document.getElementById("skill-gap-input").value.trim().toLowerCase();
+      const userSkills = raw.split(",").map(s => s.trim()).filter(Boolean);
+      const out = document.getElementById("skill-gap-results");
+      if (!userSkills.length) {
+        out.innerHTML = '<p class="kpi-sub">Enter 1 or more skills above (e.g., Python, React, LLM).</p>';
+        return;
+      }
+      const matches = (PRED.forecasts || []).filter(f => {
+        const blob = `${f.predicted_next_roles.join(" ")} ${f.sector} ${(f.sample_open_jobs || []).map(j => j.title).join(" ")}`.toLowerCase();
+        return userSkills.some(us => blob.includes(us));
+      }).slice(0, 6);
+
+      const topMarketSkills = (TRENDS?.skill_demand || []).slice(0, 8).map(s => s.skill);
+      const missing = topMarketSkills.filter(ms => !userSkills.some(us => ms.toLowerCase().includes(us)));
+      out.innerHTML = `
+        <div style="margin-bottom:8px; font-size:0.86rem;"><strong>High-Demand Adjacent Skills to Consider:</strong> ${missing.slice(0,4).map(m => `<span class="pill quiet" style="margin:2px 4px 2px 0;">+ ${m}</span>`).join("") || "Strong overlap!"}</div>
+        <div>${matches.map(m => `<button class="source-chip" style="cursor:pointer;" onclick="jumpToCompany(decodeURIComponent('${encodeURIComponent(m.company)}'))"><strong>${m.company}</strong> (${m.signal_status}) &rarr;</button>`).join("") || '<p class="kpi-sub">No direct startup matches — try broader keywords.</p>'}</div>
+      `;
     }
 
     Promise.all([
