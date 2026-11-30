@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:12:33Z",
+  "generated_at": "2026-11-30T04:38:21Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 148,
@@ -548,20 +548,20 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
+      "event_type": "Expansion / M&A",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
-      "sector": "Indian Tech Startup",
+      "sector": "EV, Climate & Deeptech",
       "source": "YourStory",
-      "published": "Fri, 27 Nov 2026 13:40:22",
-      "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
-      "link": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-21-27-vc-inflow-dips-on-modest-deal-activity",
+      "published": "Sun, 29 Nov 2026 14:07:51",
+      "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
+      "link": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
+        "Embedded / Firmware Engineer",
+        "Manufacturing & Supply Ops Lead",
         "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue",
-        "Financial Controller / Compliance Lead",
-        "City / Category Operations Lead"
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -573,9 +573,9 @@
       "amount_label": "",
       "sector": "EV, Climate & Deeptech",
       "source": "YourStory",
-      "published": "Sun, 29 Nov 2026 14:07:51",
-      "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
-      "link": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
+      "published": "Sun, 29 Nov 2026 13:57:56",
+      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
+      "link": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Embedded / Firmware Engineer",
@@ -607,20 +607,20 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
+      "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
-      "sector": "EV, Climate & Deeptech",
+      "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Sun, 29 Nov 2026 13:57:56",
-      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
-      "link": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise",
+      "published": "Fri, 27 Nov 2026 13:40:22",
+      "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
+      "link": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-21-27-vc-inflow-dips-on-modest-deal-activity",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Embedded / Firmware Engineer",
-        "Manufacturing & Supply Ops Lead",
         "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
       ],
       "tracked_in_ats": false,
       "career_url": ""
