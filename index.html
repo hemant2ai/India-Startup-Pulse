@@ -237,6 +237,7 @@
     </div>
     <div class="actions">
       <button id="mode-toggle" class="btn">&#127793; Simple Mode</button>
+      <button class="btn" onclick="openCommunityTab('suggest')">Suggest / Report</button>
       <a class="btn" href="assets/alerts.xml" target="_blank">RSS</a>
       <a class="btn" href="assets/feed.json" target="_blank">JSON Feed</a>
       <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Live Jobs Board &rarr;</a>
@@ -257,7 +258,7 @@
       <button class="tab-btn" data-tab="trends">2. Role &amp; Skill Trends</button>
       <button class="tab-btn" data-tab="funding">3. Funding &amp; Role Predictor</button>
       <button class="tab-btn" data-tab="tools">4. Offer &amp; ESOP Tools</button>
-      <button class="tab-btn" data-tab="trust">5. Backtest, News &amp; Polls</button>
+      <button class="tab-btn" data-tab="trust">5. Backtest, Polls &amp; Suggest/Remove</button>
     </nav>
 
     <!-- TAB 1: STARTUP RADAR -->
@@ -507,6 +508,15 @@
         <div class="scroll-box" id="news-list" style="max-height:420px;"></div>
       </div>
     </section>
+
+    <footer style="margin-top:24px; padding-top:14px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:0.8rem; color:var(--muted);">
+      <div>India-Startup-Pulse &bull; Open-Source Heuristic Signals</div>
+      <div class="actions">
+        <button class="btn" onclick="openCommunityTab('suggest')">Suggest Startup / Feature</button>
+        <button class="btn" style="color:#991b1b;" onclick="openCommunityTab('remove')">Report Error / Request Removal</button>
+        <a class="btn" href="https://github.com/hemant2ai/India-Startup-Pulse/blob/main/data/caution_changelog.md" target="_blank">Caution Changelog</a>
+      </div>
+    </footer>
   </main>
 
   <script>
