@@ -1,19 +1,24 @@
 {
-  "generated_at": "2026-11-30T04:38:21Z",
+  "generated_at": "2026-11-30T20:33:45Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 148,
-    "total_open_roles": 390,
+    "total_open_roles": 398,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 76,
-        "open_roles": 176
+        "open_roles": 183
       },
       {
         "maturity": "growth",
         "startups": 64,
-        "open_roles": 204
+        "open_roles": 205
+      },
+      {
+        "maturity": "series_a",
+        "startups": 3,
+        "open_roles": 0
       },
       {
         "maturity": "seed",
@@ -21,17 +26,7 @@
         "open_roles": 0
       },
       {
-        "maturity": "series_a",
-        "startups": 2,
-        "open_roles": 0
-      },
-      {
         "maturity": "pre_ipo",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "maturity": "series_b_plus",
         "startups": 1,
         "open_roles": 0
       },
@@ -45,12 +40,12 @@
       {
         "city": "Bengaluru",
         "startups": 107,
-        "open_roles": 369
+        "open_roles": 378
       },
       {
         "city": "Delhi NCR",
         "startups": 26,
-        "open_roles": 21
+        "open_roles": 20
       },
       {
         "city": "Mumbai",
@@ -92,7 +87,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 18,
-        "open_roles": 320
+        "open_roles": 328
       },
       {
         "sector": "Fintech",
@@ -110,11 +105,6 @@
         "open_roles": 0
       },
       {
-        "sector": "Aero / EV / Hardware",
-        "startups": 3,
-        "open_roles": 0
-      },
-      {
         "sector": "Healthcare, Consumer Health and Wellness",
         "startups": 3,
         "open_roles": 2
@@ -122,6 +112,21 @@
       {
         "sector": "Education",
         "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "sector": "Aero / EV / Hardware",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / Agents & Infra",
+        "startups": 2,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C / Retail",
+        "startups": 2,
         "open_roles": 0
       },
       {
@@ -150,19 +155,19 @@
         "open_roles": 0
       },
       {
+        "sector": "D2C Fashion Tech",
+        "startups": 1,
+        "open_roles": 37
+      },
+      {
         "sector": "D2C Nutrition",
         "startups": 1,
         "open_roles": 15
       },
       {
-        "sector": "Fintech / Lending",
+        "sector": "Payroll & Consent APIs",
         "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "D2C / Retail",
-        "startups": 1,
-        "open_roles": 0
+        "open_roles": 5
       },
       {
         "sector": "Mobility / Logistics",
@@ -170,32 +175,12 @@
         "open_roles": 0
       },
       {
-        "sector": "HealthTech / MedTech",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "D2C Fashion Tech",
-        "startups": 1,
-        "open_roles": 36
-      },
-      {
         "sector": "B2B, Marketing",
         "startups": 1,
         "open_roles": 11
       },
       {
-        "sector": "Payroll & Consent APIs",
-        "startups": 1,
-        "open_roles": 6
-      },
-      {
         "sector": "HealthTech",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "D2C Clean Snacks",
         "startups": 1,
         "open_roles": 0
       },
@@ -301,6 +286,11 @@
       },
       {
         "sector": "AutoTech & Fintech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Clean Snacks",
         "startups": 1,
         "open_roles": 0
       },
@@ -474,7 +464,7 @@
         "Founder's Office (Generalist)"
       ],
       "tracked_startups": 63,
-      "live_open_roles": 61,
+      "live_open_roles": 60,
       "avg_open_roles": 1.0
     },
     {
@@ -489,9 +479,9 @@
         "Enterprise AE / Performance Marketing",
         "DevOps / Security Engineer"
       ],
-      "tracked_startups": 16,
-      "live_open_roles": 163,
-      "avg_open_roles": 10.2
+      "tracked_startups": 17,
+      "live_open_roles": 164,
+      "avg_open_roles": 9.6
     },
     {
       "stage_key": "series_b_plus",
@@ -505,9 +495,9 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 68,
-      "live_open_roles": 166,
-      "avg_open_roles": 2.4
+      "tracked_startups": 67,
+      "live_open_roles": 174,
+      "avg_open_roles": 2.6
     },
     {
       "stage_key": "pre_ipo",
@@ -527,25 +517,6 @@
     }
   ],
   "funding_role_predictions": [
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Layoff / Caution",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "Indian Tech Startup",
-      "source": "YourStory",
-      "published": "Fri, 27 Nov 2026 11:37:36",
-      "title": "Masters’ Union hit by widespread job cuts, employees say",
-      "link": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
-      "hiring_window": "Verify Team Scope / Freeze Watch",
-      "predicted_roles": [
-        "Revenue-Critical AE / Retention Lead",
-        "Core Systems Generalist (Verify Budget)",
-        "Finance / Restructuring Ops"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Expansion / M&A",
@@ -587,6 +558,26 @@
       "career_url": ""
     },
     {
+      "company": "Ripik.ai",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "$14M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Mon, 30 Nov 2026 07:09:46",
+      "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+      "link": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Layoff / Caution",
       "round_stage": "Growth / Unspecified",
@@ -607,26 +598,6 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "Indian Tech Startup",
-      "source": "YourStory",
-      "published": "Fri, 27 Nov 2026 13:40:22",
-      "title": "[Weekly funding roundup Nov 21-27] VC inflow dips on modest deal activity",
-      "link": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-21-27-vc-inflow-dips-on-modest-deal-activity",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue",
-        "Financial Controller / Compliance Lead",
-        "City / Category Operations Lead"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
       "event_type": "Layoff / Caution",
       "round_stage": "Growth / Unspecified",
       "amount_label": "$25.2 million",
@@ -640,6 +611,106 @@
         "Revenue-Critical AE / Retention Lead",
         "Core Systems Generalist (Verify Budget)",
         "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Astrobase Space Technologies",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "$75M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Mon, 30 Nov 2026 05:06:28",
+      "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+      "link": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Marico",
+      "event_type": "Acquisition",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs113.65Cr",
+      "sector": "D2C / Retail",
+      "source": "Entrackr",
+      "published": "Mon, 30 Nov 2026 11:40",
+      "title": "Marico acquires additional 20% stake in Cosmix Wellness for Rs 113.65 Cr",
+      "link": "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ripik.ai",
+      "event_type": "Funding Round",
+      "round_stage": "Series B",
+      "amount_label": "$14Mn",
+      "sector": "Aero / EV / Hardware",
+      "source": "Entrackr",
+      "published": "Mon, 30 Nov 2026 11:35",
+      "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+      "link": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Astrobase",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "$75Mn",
+      "sector": "Aero / EV / Hardware",
+      "source": "Entrackr",
+      "published": "Mon, 30 Nov 2026 11:04",
+      "title": "Astrobase raises $75 Mn in Series A led by Peak XV",
+      "link": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "Rs700Cr",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Mon, 30 Nov 2026 10:59",
+      "title": "Decoding: PowerUp Money founder retains 19.25% stake after Series A at Rs 700 Cr valuation",
+      "link": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)",
+        "Enterprise AE / Performance Marketing",
+        "DevOps / Security Engineer"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -773,106 +844,6 @@
       "published": "Thu, 26 Nov 2026 11:09",
       "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
       "link": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Finnable",
-      "event_type": "Funding Round",
-      "round_stage": "Series C",
-      "amount_label": "Rs405Cr",
-      "sector": "Fintech / Lending",
-      "source": "Entrackr",
-      "published": "Thu, 26 Nov 2026 11:07",
-      "title": "Finnable raises Rs 405 Cr from Bharat Value Fund, Kamath brothers, others",
-      "link": "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Green Aero",
-      "event_type": "Funding Round",
-      "round_stage": "Series A",
-      "amount_label": "$14Mn",
-      "sector": "Aero / EV / Hardware",
-      "source": "Entrackr",
-      "published": "Thu, 26 Nov 2026 10:54",
-      "title": "Green Aero raises $14 Mn led by Crane Ventures",
-      "link": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Acquisition",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs105Cr",
-      "sector": "Fintech / Lending",
-      "source": "Entrackr",
-      "published": "Thu, 26 Nov 2026 10:34",
-      "title": "Kiwi spends Rs 105 Cr on ads; earns Rs 16 Cr revenue in FY26",
-      "link": "https://entrackr.com/fintrackr/kiwi-spends-rs-105-cr-on-ads-earns-rs-16-cr-revenue-in-fy26-12842213",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue",
-        "Financial Controller / Compliance Lead",
-        "City / Category Operations Lead"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "",
-      "sector": "Indian Tech Startup",
-      "source": "Entrackr",
-      "published": "Thu, 26 Nov 2026 00:15",
-      "title": "Zostel moves Delhi HC to revive 7% stake claim in OYO parent",
-      "link": "https://entrackr.com/snippets/zostel-moves-delhi-hc-to-revive-7-stake-claim-in-oyo-parent-12841558",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager",
-        "FP&A / Investor Relations Lead",
-        "Corporate Legal Counsel"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "OSSO",
-      "event_type": "Funding Round",
-      "round_stage": "Extended Seed",
-      "amount_label": "Rs2.5Cr",
-      "sector": "HealthTech / MedTech",
-      "source": "Entrackr",
-      "published": "Wed, 25 Nov 2026 17:24",
-      "title": "Orthopaedic healthcare startup OSSO raises Rs 2.5 Cr in extended seed round",
-      "link": "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding Full-Stack Engineer",

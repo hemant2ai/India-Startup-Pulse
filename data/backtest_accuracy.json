@@ -1,10 +1,16 @@
 {
-  "evaluated_at": "2026-11-30T04:38:21Z",
+  "evaluated_at": "2026-11-30T20:33:45Z",
   "historical_cohort_size": 19,
-  "sustained_hiring_count": 17,
-  "expansion_persistence_rate": 0.8947,
-  "snapshot_days_recorded": 1,
-  "longitudinal_snapshot_eval": null,
+  "sustained_hiring_count": 18,
+  "expansion_persistence_rate": 0.9474,
+  "snapshot_days_recorded": 2,
+  "longitudinal_snapshot_eval": {
+    "baseline_date": "2026-11-29",
+    "latest_date": "2026-11-30",
+    "tracked_expansion_cohort": 15,
+    "still_actively_hiring": 9,
+    "retention_rate": 0.6
+  },
   "honest_methodology_notes": [
     "Cohort accuracy measures whether startups showing >=2 ATS openings 15–75 days ago still maintain active pipelines today.",
     "Public news RSS & ATS snapshots miss private Stealth hires, undisclosed internal funding bridges, and offline referrals.",
