@@ -305,6 +305,7 @@
       <div class="grid-2-eq section-gap">
         <div class="card">
           <h2>Top Role Families in Demand</h2>
+          <p class="kpi-sub" style="margin-bottom:8px;">Live distribution of open roles across job families — see where Indian startups are hiring most and jump straight to hiring companies.</p>
           <div style="overflow-x:auto;"><table id="role-demand-table"></table></div>
         </div>
         <div class="card">
@@ -354,20 +355,35 @@
 
       <!-- Live Funding News -> Role Predictor -->
       <div class="card section-gap">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-          <div>
-            <h2 style="margin:0;">Live Funding News &rarr; Role Predictor</h2>
-            <p class="kpi-sub" style="margin:2px 0 0;">Recent funding, expansion, and IPO press headlines mapped to predicted hiring windows and roles.</p>
-          </div>
+        <div style="margin-bottom:10px;">
+          <h2 style="margin:0;">Live Funding News &rarr; Role Predictor</h2>
+          <p class="kpi-sub" style="margin:2px 0 0;">Search and filter recent funding, expansion, and IPO press headlines mapped to predicted hiring windows and roles.</p>
+        </div>
+        <div class="search-row">
+          <input id="fp-news-search" type="search" placeholder="Search company, role, sector, or headline (e.g., AI, Series A, Engineer)..." />
           <select id="fp-event-filter">
-            <option value="ALL">All Funding &amp; Growth Events</option>
+            <option value="ALL">All Events</option>
             <option value="Funding Round">Funding Rounds</option>
             <option value="Expansion / M&A">Expansion / M&amp;A</option>
             <option value="IPO / Public Track">IPO / Public Track</option>
             <option value="Layoff / Caution">Caution Watch</option>
           </select>
+          <select id="fp-news-sector-filter">
+            <option value="ALL">All Sectors</option>
+            <option value="AI / Agents & Infra">AI / Agents &amp; Infra</option>
+            <option value="Fintech & Payments">Fintech &amp; Payments</option>
+            <option value="D2C & Quick Commerce">D2C &amp; Quick Commerce</option>
+            <option value="B2B SaaS & DevTools">B2B SaaS &amp; DevTools</option>
+            <option value="EV, Climate & Deeptech">EV, Climate &amp; Deeptech</option>
+            <option value="Healthtech & Bio">Healthtech &amp; Bio</option>
+          </select>
+          <select id="fp-window-filter">
+            <option value="ALL">All Hiring Windows</option>
+            <option value="PRE_ATS">Pre-ATS Window (2–6 wks)</option>
+            <option value="ACTIVE">Active Now (Live ATS Roles)</option>
+          </select>
         </div>
-        <div id="funding-role-predictor" class="scroll-box" style="max-height:460px;"></div>
+        <div id="funding-role-predictor" class="scroll-box" style="max-height:480px;"></div>
       </div>
 
       <!-- Master Overview + Stage Matrix + Sector Matrix -->
@@ -590,6 +606,9 @@
       document.getElementById("fp-stage-select").addEventListener("change", renderFundingSimulator);
       document.getElementById("fp-sector-select").addEventListener("change", renderFundingSimulator);
       document.getElementById("fp-event-filter").addEventListener("change", renderFundingNewsPredictor);
+      document.getElementById("fp-news-search").addEventListener("input", renderFundingNewsPredictor);
+      document.getElementById("fp-news-sector-filter").addEventListener("change", renderFundingNewsPredictor);
+      document.getElementById("fp-window-filter").addEventListener("change", renderFundingNewsPredictor);
 
       renderList();
       renderFundingTab();
@@ -785,8 +804,21 @@
     function renderFundingNewsPredictor() {
       const box = document.getElementById("funding-role-predictor");
       if (!FUNDING_OV) return;
+      const q = document.getElementById("fp-news-search").value.trim().toLowerCase();
       const evFilter = document.getElementById("fp-event-filter").value;
-      const preds = (FUNDING_OV.funding_role_predictions || []).filter(p => evFilter === "ALL" || p.event_type === evFilter);
+      const secFilter = document.getElementById("fp-news-sector-filter").value;
+      const winFilter = document.getElementById("fp-window-filter").value;
+      const preds = (FUNDING_OV.funding_role_predictions || []).filter(p => {
+        if (evFilter !== "ALL" && p.event_type !== evFilter) return false;
+        if (secFilter !== "ALL" && !(p.sector || "").toLowerCase().includes(secFilter.split(" ")[0].toLowerCase())) return false;
+        if (winFilter === "PRE_ATS" && !String(p.hiring_window || "").includes("Pre-ATS")) return false;
+        if (winFilter === "ACTIVE" && !String(p.hiring_window || "").includes("Active Now")) return false;
+        if (q) {
+          const blob = `${p.company} ${p.title} ${p.sector} ${p.round_stage} ${(p.predicted_roles || []).join(" ")}`.toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
       box.innerHTML = preds.map(p => `
         <div class="entity-item" style="cursor:default;">
           <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
@@ -795,9 +827,12 @@
           </div>
           <div class="kpi-sub" style="margin:4px 0;">${p.source} (${p.published || "Recent"}) &bull; ${p.sector} &bull; <strong>Window:</strong> ${p.hiring_window}</div>
           <div style="font-size:0.86rem; margin-bottom:6px;"><a href="${p.link}" target="_blank" style="color:var(--ink); text-decoration:none; font-weight:600;">${p.title} &rarr;</a></div>
-          <div><strong>Predicted Roles:</strong> ${(p.predicted_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <div><strong>Predicted Roles:</strong> ${(p.predicted_roles || []).map(r => `<span class="pill preats" style="margin:2px 4px 2px 0;">${r}</span>`).join("")}</div>
+            ${p.tracked_in_ats ? `<button class="source-chip" style="cursor:pointer;" onclick="jumpToCompany(decodeURIComponent('${encodeURIComponent(p.company)}'))">View in Radar &rarr;</button>` : ""}
+          </div>
         </div>
-      `).join("") || '<p class="kpi-sub">No recent funding/expansion events matched that filter.</p>';
+      `).join("") || '<p class="kpi-sub">No recent funding/expansion events matched your search &amp; filters.</p>';
     }
 
     /* ── TAB 5: BACKTEST, NEWS & POLLS ── */
@@ -982,8 +1017,13 @@
       `).join("");
 
       document.getElementById("role-demand-table").innerHTML =
-        `<tr><th>Role Track</th><th>Live Roles</th><th>Share</th><th>30d New</th></tr>` +
-        (TRENDS.role_demand || []).map(r => `<tr><td><strong>${r.track}</strong></td><td>${r.open_roles}</td><td>${r.share_pct}%</td><td style="color:var(--good); font-weight:700;">+${r.recent_30d}</td></tr>`).join("");
+        `<tr><th>Role Family</th><th>Live Roles</th><th>Share</th><th>Sample Hiring Startups</th></tr>` +
+        (TRENDS.role_demand || []).map(r => `<tr>
+          <td><strong>${r.role_track || "Other"}</strong></td>
+          <td>${r.count ?? 0}</td>
+          <td>${r.share_pct ?? 0}%</td>
+          <td>${(r.sample_companies || []).map(c => `<button class="source-chip" style="cursor:pointer;" onclick="jumpToCompany(decodeURIComponent('${encodeURIComponent(c)}'))">${c} &rarr;</button>`).join("") || "—"}</td>
+        </tr>`).join("");
 
       document.getElementById("skill-demand-chips").innerHTML = (TRENDS.skill_demand || []).map((s, idx) =>
         `<button class="source-chip" style="cursor:pointer;" onclick="showSkillDetail(${idx})">${s.skill} (${s.role_count})</button>`
