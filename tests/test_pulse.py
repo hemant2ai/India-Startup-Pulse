@@ -198,6 +198,51 @@ class IndiaStartupPulseTests(unittest.TestCase):
         self.assertGreaterEqual(len(tr["skill_demand"]), 5)
         self.assertGreaterEqual(len(tr["seniority_mix"]), 1)
 
+    def test_06_snapshot_cold_start_scorer_and_feeds(self) -> None:
+        from pulse_engine.snapshot_store import SnapshotStore
+        from pulse_engine.scorer import PredictionLog
+        from pulse_engine.validate import run_all_validations
+
+        cfg, hub, hist, rss = self._sample_inputs()
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            store = SnapshotStore(tmp_path / "snaps.db")
+            # First crawl (cold-start) -> should NOT trigger expansion
+            store.record_snapshot("2026-11-01", "sarvam-ai", [
+                {"Application Link": "https://jobs.ashbyhq.com/sarvam/1", "Role/Title": "SWE", "Role Track": "Systems & Infra"}
+            ])
+            d0 = store.compute_delta("sarvam-ai", as_of_date="2026-11-01")
+            self.assertFalse(d0["is_expansion_eligible"])
+            self.assertEqual(d0["snapshot_days"], 0)
+
+            # Append-only prediction log + scorecard
+            plog = PredictionLog(tmp_path / "preds.jsonl")
+            plog.append(
+                signal_id="sarvam-ai:expansion_wave:2026-11-24",
+                company_slug="sarvam-ai",
+                signal_type="expansion_wave",
+                rules_version="2.1",
+                predicted_families=["Systems & Infra", "AI / ML"],
+                issued_at="2026-11-24",
+            )
+            sc = plog.scorecard()
+            self.assertEqual(sc["total_predictions"], 1)
+            self.assertEqual(sc["note"], "not_enough_data")
+
+            payload = build_predictions_payload(hub_data=hub, history_data=hist, live_rss=rss, sources_cfg=cfg, snapshot_store=store)
+            val = run_all_validations(predictions=payload, scorecard=sc)
+            self.assertEqual(val["predictions"], [])
+            self.assertEqual(val["scorecard"], [])
+
+            # Check RSS + JSON feed + per-company + per-sector feeds
+            rss_file = write_alerts_rss(payload, tmp_path / "alerts.xml")
+            self.assertTrue((tmp_path / "feed.json").exists())
+            self.assertTrue((tmp_path / "feeds" / "company").exists())
+            self.assertTrue((tmp_path / "feeds" / "sector").exists())
+            jf = json.loads((tmp_path / "feed.json").read_text(encoding="utf-8"))
+            self.assertEqual(jf["version"], "https://jsonfeed.org/version/1.1")
+            self.assertGreaterEqual(len(jf["items"]), 3)
+
 
 if __name__ == "__main__":
     unittest.main()

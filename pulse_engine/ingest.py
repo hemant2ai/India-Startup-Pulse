@@ -5,19 +5,63 @@ from __future__ import annotations
 import html
 import json
 import re
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
-USER_AGENT = "India-Startup-Pulse/1.0 (+https://github.com/hemant2ai/India-Startup-Pulse)"
+USER_AGENT = "India-Startup-Pulse/2.1 (+https://github.com/hemant2ai/India-Startup-Pulse)"
 DEFAULT_TIMEOUT = 10
+MIN_HOST_INTERVAL_SEC = 1.5
+
+_LAST_HOST_FETCH: dict[str, float] = {}
+_ETAG_CACHE: dict[str, str] = {}
+_ROBOTS_CACHE: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+
+
+def _respect_rate_limit(host: str) -> None:
+    now = time.monotonic()
+    last = _LAST_HOST_FETCH.get(host, 0.0)
+    wait = MIN_HOST_INTERVAL_SEC - (now - last)
+    if wait > 0:
+        time.sleep(wait)
+    _LAST_HOST_FETCH[host] = time.monotonic()
+
+
+def _allowed_by_robots(url: str) -> bool:
+    parsed = urllib.parse.urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}"
+    if origin not in _ROBOTS_CACHE:
+        rp = urllib.robotparser.RobotFileParser()
+        rp.set_url(f"{origin}/robots.txt")
+        try:
+            rp.read()
+            _ROBOTS_CACHE[origin] = rp
+        except Exception:
+            _ROBOTS_CACHE[origin] = None
+    rp = _ROBOTS_CACHE[origin]
+    if rp is None:
+        return True
+    return rp.can_fetch(USER_AGENT, url)
 
 
 def _fetch_text(url: str, timeout: int = DEFAULT_TIMEOUT) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    parsed = urllib.parse.urlparse(url)
+    if not _allowed_by_robots(url):
+        raise urllib.error.URLError(f"Disallowed by robots.txt: {url}")
+    _respect_rate_limit(parsed.netloc)
+    headers = {"User-Agent": USER_AGENT}
+    if url in _ETAG_CACHE:
+        headers["If-None-Match"] = _ETAG_CACHE[url]
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
+        etag = resp.headers.get("ETag")
+        if etag:
+            _ETAG_CACHE[url] = etag
         return resp.read().decode("utf-8", errors="replace")
 
 

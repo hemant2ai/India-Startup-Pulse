@@ -3,9 +3,17 @@
 from __future__ import annotations
 
 import re
+import yaml
+from pathlib import Path
+from pulse_engine.signal_model import Signal, EvidenceItem, STATUS_TO_TYPE, RULES_VERSION
+from pulse_engine.snapshot_store import SnapshotStore
+from pulse_engine.scorer import PredictionLog
+from pulse_engine.peer_roles import get_peer_role_predictions
 from collections import Counter
 from datetime import datetime, timezone
 from typing import Any
+
+from pulse_engine.signal_model import Signal, EvidenceItem, STATUS_TO_TYPE, RULES_VERSION
 
 _FUNDING_WORDS = re.compile(
     r"\b(raises?|raised|secures?|secured|closes?|lands?|nabs?|bags?|seed|series\s+[a-e]|pre-series|funding|grant)\b",
@@ -144,6 +152,8 @@ def build_predictions_payload(
     sources_cfg: dict[str, Any],
     suppressions: dict[str, Any] | None = None,
     warnings: list[str] | None = None,
+    snapshot_store: SnapshotStore | None = None,
+    companies_registry: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Combine ATS longitudinal state + funding/regulatory/caution RSS into forecasts."""
     supp = suppressions or {}
@@ -183,6 +193,13 @@ def build_predictions_payload(
     forecasts: list[dict[str, Any]] = []
     tracked_names: set[str] = set()
 
+    def _slug(name: str) -> str:
+        return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+    reg_by_slug: dict[str, dict[str, Any]] = {
+        str(c.get("slug") or ""): c for c in (companies_registry or []) if c.get("slug")
+    }
+
     def _evaluate_entity(
         *,
         company: str,
@@ -197,7 +214,11 @@ def build_predictions_payload(
         hiring_delta: int,
         link_status: str,
         matched_news: list[dict[str, Any]],
+        ats_source: str = "",
     ) -> dict[str, Any]:
+        from datetime import timedelta
+        c_slug = _slug(company)
+        reg_entry = reg_by_slug.get(c_slug, {})
         c_low = company.lower()
         c_jobs = jobs_by_comp.get(c_low, [])
         open_roles = len(c_jobs) if c_jobs else open_roles_hint
@@ -207,58 +228,102 @@ def build_predictions_payload(
 
         fresh_14d = 0
         stale_45d = 0
+        earliest_job_seen = ""
         for j in c_jobs:
             link = str(j.get("Application Link") or "")
             seen_iso = str(j.get("first_seen") or job_first_seen.get(link) or "")
             if seen_iso:
+                if not earliest_job_seen or seen_iso < earliest_job_seen:
+                    earliest_job_seen = seen_iso
                 age_days = max(0, (now - _parse_date(seen_iso, now)).days)
                 if age_days <= 14:
                     fresh_14d += 1
                 elif age_days >= 45:
                     stale_45d += 1
 
-        has_caution_news = any(n["event_type"] == "Layoff / Caution" for n in matched_news)
+        snap_delta: dict[str, Any] = {}
+        if snapshot_store is not None:
+            snap_delta = snapshot_store.compute_delta(c_slug, as_of_date=now.strftime("%Y-%m-%d"))
+
+        # Filter caution news for 90-day expiry
+        active_caution_news = []
+        for n in matched_news:
+            if n["event_type"] == "Layoff / Caution":
+                pub_dt = _parse_date(str(n.get("published") or ""), now)
+                if (now - pub_dt).days <= 90:
+                    active_caution_news.append(n)
+
+        has_caution_news = len(active_caution_news) > 0
+        caution_sources = {str(n.get("source") or "").strip().lower() for n in active_caution_news if n.get("source")}
         has_ipo_news = any(n["event_type"] == "IPO / Public Track" for n in matched_news) or "ipo" in stage.lower()
         has_funding_news = any(n["event_type"] == "Funding Round" for n in matched_news)
         has_exp_news = any(n["event_type"] == "Expansion / M&A" for n in matched_news)
 
         # Determine primary signal status safely: Caution applies ONLY to cited restructuring/layoff press reports
         reasons: list[str] = []
-        risk = "Low (Public Open-Source Signal)"
+        caveats: list[str] = []
+        if reg_entry.get("maturity") in ("late_stage", "public"):
+            caveats.append(f"{reg_entry['maturity']}_company")
+        if snap_delta and snap_delta.get("evergreen_job_ids"):
+            caveats.append("evergreen_role")
+
+        risk = "No cited caution news found (coverage is limited)"
+        rule_id = "steady_v2"
+        expires_at: str | None = None
+
         if has_caution_news:
             status = "Reported Caution News"
             risk = "Check Cited Press Report"
+            rule_id = "caution_press_v2"
+            latest_caution_dt = max(_parse_date(str(n.get("published") or ""), now) for n in active_caution_news)
+            expires_at = (latest_caution_dt + timedelta(days=90)).strftime("%Y-%m-%d")
+            if len(caution_sources) < 2:
+                caveats.append("single_source_press_report")
             reasons.append("Matched layoff/restructuring news coverage in public RSS feeds (see clickable source below).")
         elif has_ipo_news:
             status = "Pre-IPO / Liquidity Track"
-            risk = "Low"
+            risk = "No cited caution news found (coverage is limited)"
+            rule_id = "pre_ipo_v2"
             reasons.append("Public conversion / SEBI DRHP / ESOP liquidity track detected in open filings & press.")
         elif has_funding_news and open_roles == 0:
             status = "Pre-ATS Cold-Pitch Window"
-            risk = "Low"
+            risk = "No cited caution news found (coverage is limited)"
+            rule_id = "pre_ats_v2"
             reasons.append("Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window).")
-        elif has_funding_news or has_exp_news or hiring_delta > 0 or fresh_14d >= 3:
+        elif (
+            (snap_delta and snap_delta.get("is_expansion_eligible"))
+            or has_funding_news
+            or has_exp_news
+            or hiring_delta > 0
+            or fresh_14d >= 3
+        ):
             status = "Expansion Wave"
-            risk = "Low"
+            risk = "No cited caution news found (coverage is limited)"
+            rule_id = "expansion_v2"
             if fresh_14d > 0:
                 reasons.append(f"{fresh_14d} fresh role(s) added in last 14 days across {len(cities_active)} hub(s).")
             if has_funding_news or has_exp_news:
                 reasons.append("Backed by recent capital inflow or market expansion coverage.")
         elif open_roles > 0 and stale_45d == open_roles and fresh_14d == 0:
             status = "Steady / Evergreen Reqs"
-            risk = "Unknown (Check Req Freshness)"
+            risk = "Insufficient data"
+            rule_id = "evergreen_v2"
+            caveats.append("evergreen_role")
             reasons.append(f"{open_roles} open role(s) have stayed posted >=45 days (common for ongoing talent pipelines; verify timeline with HR).")
         elif open_roles > 0:
             status = "Steady Selective Hiring"
-            risk = "Low"
+            risk = "No cited caution news found (coverage is limited)"
+            rule_id = "steady_v2"
             reasons.append(f"{open_roles} active ATS posting(s) sustained cleanly.")
         elif link_status in ("broken", "unreachable"):
             status = "ATS Link Unverified"
-            risk = "Unknown (Technical Fetch Status)"
+            risk = "Insufficient data"
+            rule_id = "link_unverified_v2"
             reasons.append(f"Automated link check returned '{link_status}' (sites often block bots or host jobs elsewhere; check official website directly).")
         else:
             status = "Quiet / Unconfirmed ATS"
-            risk = "Unknown (No Public ATS Data)"
+            risk = "Insufficient data"
+            rule_id = "quiet_v2"
             reasons.append("No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach).")
 
         # Confidence reflects evidence corroboration across independent layers
@@ -329,25 +394,67 @@ def build_predictions_payload(
 
         override = verified_map.get(c_low)
         founder_verified = bool(override)
+        right_of_reply_url = ""
         if override:
             status = str(override.get("signal_status") or ("Steady Selective Hiring" if open_roles > 0 else "Bootstrapped / Profitable Verified"))
-            risk = str(override.get("layoff_freeze_risk") or "Low (Founder Verified)")
+            risk = str(override.get("layoff_freeze_risk") or "No cited caution news found (Founder Verified)")
             layman_summary = str(override.get("note") or layman_summary)
+            right_of_reply_url = str(override.get("reply_url") or override.get("proof_url") or "")
             reasons.insert(0, f"Founder / official correction recorded: {override.get('note', 'Verified status')}")
             if override.get("proof_url"):
                 source_links.insert(0, {"label": "Official Founder Verification", "url": override["proof_url"], "headline": status})
 
+        first_seen_date = (earliest_job_seen[:10] if earliest_job_seen else now.strftime("%Y-%m-%d"))
+        ev_items: list[EvidenceItem] = []
+        if open_roles > 0 or hiring_delta != 0:
+            ev_items.append(
+                EvidenceItem(
+                    kind="ats_diff",
+                    net_new_30d=fresh_14d,
+                    baseline_open=max(0, open_roles - fresh_14d),
+                    source=ats_source or reg_entry.get("ats_type") or ecosystem,
+                )
+            )
+        for n in matched_news[:3]:
+            ev_items.append(
+                EvidenceItem(
+                    kind="news",
+                    url=n.get("link"),
+                    title=n.get("title"),
+                    published_at=n.get("published"),
+                    outlet=n.get("source"),
+                )
+            )
+
+        sig_obj = Signal(
+            company=c_slug,
+            type=STATUS_TO_TYPE.get(status, "quiet"),
+            state="active",
+            first_seen=first_seen_date,
+            rule_id=rule_id,
+            rules_version=RULES_VERSION,
+            evidence=ev_items,
+            confidence=confidence.lower(),
+            caveats=list(dict.fromkeys(caveats)),
+            expires_at=expires_at,
+        )
+
         return {
             "company": company,
+            "slug": c_slug,
             "ecosystem": ecosystem,
             "stage": stage,
+            "maturity": reg_entry.get("maturity", ""),
+            "sectors": reg_entry.get("sectors", []),
             "sector": industry,
             "vc_backers": vc_backers,
             "city_hub": city_hub,
             "signal_status": status,
+            "first_seen": first_seen_date,
             "confidence": confidence,
             "layoff_freeze_risk": risk,
             "founder_verified": founder_verified,
+            "right_of_reply_url": right_of_reply_url,
             "layman_summary": layman_summary,
             "reasons": reasons,
             "open_roles": open_roles,
@@ -362,6 +469,7 @@ def build_predictions_payload(
             "jobs_portal_url": jobs_portal_url,
             "sample_open_jobs": sample_jobs,
             "sources": source_links,
+            "signal": sig_obj.to_dict(),
             "disclaimer": sources_cfg.get("disclaimer", ""),
         }
 
@@ -391,6 +499,7 @@ def build_predictions_payload(
                 hiring_delta=int(st.get("hiring_delta") or 0),
                 link_status=str(st.get("link_status") or "unknown"),
                 matched_news=matched,
+                ats_source=str(st.get("ATS Source") or ""),
             )
         )
 
@@ -430,6 +539,17 @@ def build_predictions_payload(
         "ATS Link Unverified": 6,
         "Quiet / Unconfirmed ATS": 7,
     }
+    if companies_registry:
+        for f in forecasts:
+            peer_pred = get_peer_role_predictions(
+                company_slug=f["slug"],
+                companies_registry=companies_registry,
+                forecasts=forecasts,
+            )
+            f["peer_role_prediction"] = peer_pred
+            if peer_pred.get("source") == "peer_group" and peer_pred.get("predicted_roles"):
+                f["predicted_next_roles"] = peer_pred["predicted_roles"]
+
     forecasts.sort(key=lambda f: (priority.get(f["signal_status"], 9), -f["open_roles"], f["company"].lower()))
 
     status_counts = dict(Counter(f["signal_status"] for f in forecasts))

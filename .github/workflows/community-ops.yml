@@ -17,6 +17,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check GitHub Account Age (>= 30 days)
+        env:
+          VOTER_CREATED_AT: ${{ github.event.issue.user.created_at }}
+          VOTER: ${{ github.event.issue.user.login }}
+        run: |
+          python - << 'PY'
+          import os
+          from datetime import datetime, timezone
+          created = os.environ.get("VOTER_CREATED_AT", "")
+          if not created:
+              raise SystemExit("Missing user.created_at; skipping vote")
+          dt = datetime.fromisoformat(created.replace("Z", "+00:00"))
+          age_days = (datetime.now(timezone.utc) - dt).days
+          if age_days < 30:
+              raise SystemExit(f"Account @{os.environ.get('VOTER')} is {age_days} days old (< 30 days minimum)")
+          print(f"Account age verified: {age_days} days")
+          PY
       - name: Record Valid Poll Vote (1 vote per GitHub user per poll)
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}

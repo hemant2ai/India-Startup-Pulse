@@ -1,0 +1,43 @@
+name: CI Quality Gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+      - name: Run Unit & Golden-File Tests
+        run: python -m unittest discover -s tests -v
+      - name: Run Offline Sync & Schema Validation
+        run: |
+          python run_pulse.py --offline
+          python - << 'PY'
+          import json
+          from pathlib import Path
+          from pulse_engine.validate import run_all_validations
+
+          preds = json.loads(Path("data/predictions.json").read_text(encoding="utf-8"))
+          trends = json.loads(Path("data/trends.json").read_text(encoding="utf-8"))
+          polls = json.loads(Path("data/polls.json").read_text(encoding="utf-8"))
+          scorecard = json.loads(Path("data/scorecard.json").read_text(encoding="utf-8"))
+
+          errs = {k: v for k, v in run_all_validations(predictions=preds, trends=trends, polls=polls, scorecard=scorecard).items() if v}
+          if errs:
+              raise SystemExit(f"Schema validation failed: {errs}")
+
+          # Guard: layoff_freeze_risk must not collapse to a single value across all companies
+          risk_vals = {f.get("layoff_freeze_risk") for f in preds.get("forecasts", [])}
+          if len(preds.get("forecasts", [])) > 1 and len(risk_vals) < 2:
+              raise SystemExit(f"Guard failed: layoff_freeze_risk collapsed to single value: {risk_vals}")
+          print(f"CI checks passed. Distinct risk labels: {sorted(risk_vals)}")
+          PY

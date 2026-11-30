@@ -217,6 +217,7 @@ def build_trends_payload(
 
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "disclaimer": predictions_payload.get("disclaimer") or "Open-Source Heuristic Signal Estimate Only — Verify independently.",
         "total_live_jobs": len(jobs) or sum(track_counts.values()),
         "history_events_tracked": len(job_first_seen),
         "monthly_history": monthly_history,

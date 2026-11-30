@@ -176,12 +176,14 @@
     <div class="brand">
       <h1>India-Startup-Pulse</h1>
       <p>Predictive Hiring Waves, Expansion Hubs, Layoff/Runway Watch &amp; Offer Sanity-Check Engine</p>
+      <p id="last-updated-banner" style="font-size:0.78rem; color:var(--muted); margin-top:4px;">Loading sync timestamp...</p>
     </div>
     <div class="actions">
       <button id="mode-toggle" class="btn">&#127793; Simple Career Mode</button>
       <button class="btn" onclick="openTab('trends')">History &amp; Skill Demand</button>
       <button class="btn" onclick="openCommunityTab()">Polls &amp; Suggest / Remove</button>
       <a class="btn" href="assets/alerts.xml" target="_blank">RSS Alerts</a>
+      <a class="btn" href="assets/feed.json" target="_blank">JSON Feed</a>
       <a class="btn primary" href="https://hemant2ai.github.io/India-Startups-Hiring/" target="_blank">Open Live Jobs Board &rarr;</a>
     </div>
   </header>
@@ -305,8 +307,8 @@
     <section id="tab-community" class="panel">
       <div class="grid-2">
         <div class="card">
-          <h2>Public Hiring Polls (Serverless Issue-Ops)</h2>
-          <p class="kpi-sub" style="margin-bottom:12px;">Vote with 1 click via GitHub Issue-Ops (1 verified GitHub handle = 1 vote per poll). Results update automatically in <code>data/polls.json</code>.</p>
+          <h2>Public Hiring Polls (Serverless Issue-Ops &bull; Unscientific Community Signal)</h2>
+          <p class="kpi-sub" style="margin-bottom:12px;">Vote with 1 click via GitHub Issue-Ops (1 verified GitHub handle &ge;30 days old = 1 vote per poll). Self-selected community sample — unscientific, for directional sentiment only. Results update automatically in <code>data/polls.json</code>.</p>
           <div id="polls-container">Loading polls...</div>
         </div>
         <div class="card">
@@ -373,7 +375,20 @@
                 <option value="2.5">2.5x — Pre-IPO Appreciation</option>
               </select>
             </label>
+            <label>Expected Dilution (%)
+              <input id="esop-dilution" type="number" value="20" min="0" max="80" step="5" style="width:100%; margin-top:4px; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+            </label>
+            <label>Cliff (Months) &amp; Exercise Window (Days)
+              <div style="display:flex; gap:6px; margin-top:4px;">
+                <input id="esop-cliff" type="number" value="12" min="0" max="24" step="6" title="Cliff months" style="width:50%; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+                <input id="esop-window" type="number" value="90" min="30" max="3650" step="30" title="Post-departure exercise window (days)" style="width:50%; border:1px solid var(--border); border-radius:8px; padding:7px;" />
+              </div>
+            </label>
           </div>
+          <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; margin-bottom:10px; cursor:pointer;">
+            <input id="esop-80iac" type="checkbox" />
+            DPIIT Section 80-IAC eligible startup (perquisite tax deferred until sale/48 months/exit)
+          </label>
           <div id="esop-output" style="background:var(--soft); border-radius:10px; padding:12px; font-size:0.88rem;"></div>
         </div>
       </div>
@@ -433,6 +448,7 @@
   <script>
     let PRED = null;
     let BACK = null;
+    let SCORECARD = null;
     let POLLS = null;
     let TRENDS = null;
     let SIMPLE_MODE = true;
@@ -483,6 +499,12 @@
 
     function renderAll() {
       const s = PRED.summary;
+      const banner = document.getElementById("last-updated-banner");
+      if (banner) {
+        const gen = PRED.generated_at || "unknown";
+        const hubGen = PRED.upstream_hub_generated_at || "unknown";
+        banner.textContent = `Last synced: ${gen} | Upstream ATS snapshot: ${hubGen} | Auto-sync every 8h`;
+      }
       document.getElementById("summary-kpis").innerHTML = [
         kpi("Startups & Signals Tracked", s.total_entities_analyzed, `${s.total_live_open_roles} verified live open roles`, "var(--accent)"),
         kpi("Expansion Waves", s.expansion_wave_count, "Fresh hiring bursts or capital inflows", "var(--good)"),
@@ -581,7 +603,8 @@
         <div style="background:var(--soft); border-radius:10px; padding:12px; margin-bottom:12px; font-size:0.86rem;">
           <strong>Signals Observed (${f.confidence} Confidence):</strong>
           <ul class="q-list">${f.reasons.map(r => `<li>${r}</li>`).join("")}</ul>
-          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | press_check=${f.layoff_freeze_risk}</div>` : `<div><strong>Public Signal Context:</strong> ${f.layoff_freeze_risk}</div>`}
+          ${!SIMPLE_MODE ? `<div class="mono">fresh_14d=${f.fresh_roles_14d} | stale_45d=${f.stale_roles_45d} | caution_note=${f.layoff_freeze_risk}</div>` : `<div><strong>Public Signal Context:</strong> ${f.layoff_freeze_risk}</div>`}
+          ${f.right_of_reply_url ? `<div style="margin-top:6px;"><a class="source-chip" href="${f.right_of_reply_url}" target="_blank">Company Right-of-Reply / Official Update &rarr;</a></div>` : ""}
         </div>
         <div style="margin-bottom:12px;">
           <strong style="font-size:0.88rem;">Predicted Next Roles (2–12 Week Forecast):</strong><br/>
@@ -647,11 +670,19 @@
 
     function renderBacktest() {
       if (!BACK) return;
+      let scHtml = "";
+      if (SCORECARD) {
+        const scNote = SCORECARD.note === "not_enough_data"
+          ? `Not enough resolved predictions yet (${SCORECARD.total_resolved}/${SCORECARD.min_n_for_scorecard} required; ${SCORECARD.total_pending} active predictions logged).`
+          : `Resolved ${SCORECARD.total_resolved} predictions (hit rate: ${(SCORECARD.overall_hit_rate * 100).toFixed(1)}%).`;
+        scHtml = `<p class="kpi-sub" style="margin-top:8px;"><strong>Append-Only Prediction Log:</strong> ${SCORECARD.total_predictions} logged &bull; ${scNote}</p>`;
+      }
       document.getElementById("backtest-summary").innerHTML = `
         <h3>Empirical Follow-Through Scorecard</h3>
         <div class="kpi-val" style="color:var(--good)">${(BACK.expansion_persistence_rate * 100).toFixed(1)}% Sustained Hiring</div>
         <p class="kpi-sub">Evaluated <strong>${BACK.historical_cohort_size}</strong> startups that opened 2+ ATS postings 15–75 days prior in <code>history.json</code>; <strong>${BACK.sustained_hiring_count}</strong> still maintain active hiring pipelines today.</p>
         <p class="kpi-sub">Rolling snapshot days stored for longitudinal calibration: <strong>${BACK.snapshot_days_recorded}</strong></p>
+        ${scHtml}
       `;
       document.getElementById("backtest-notes").innerHTML = `
         <h3>Honest Methodology &amp; Blind Spots</h3>
@@ -747,7 +778,7 @@
       selB.addEventListener("change", renderOfferComparison);
       renderOfferComparison();
 
-      ["esop-grant", "esop-curve", "esop-strike", "esop-mult"].forEach(id => {
+      ["esop-grant", "esop-curve", "esop-strike", "esop-mult", "esop-dilution", "esop-cliff", "esop-window", "esop-80iac"].forEach(id => {
         document.getElementById(id).addEventListener("input", computeEsopReality);
         document.getElementById(id).addEventListener("change", computeEsopReality);
       });
@@ -777,16 +808,32 @@
       const curve = document.getElementById("esop-curve").value;
       const strikePct = Math.max(0, Math.min(100, Number(document.getElementById("esop-strike").value || 0))) / 100;
       const mult = Number(document.getElementById("esop-mult").value || 0);
-      const yr1Share = curve === "back" ? 0.10 : 0.25;
-      const netSpread = Math.max(0, mult - strikePct);
-      // Simplified illustrative Indian perquisite/capital gains tax ~30% haircut on liquid gain
-      const yr1Net = (grant * yr1Share * netSpread * 0.70).toFixed(2);
-      const yr4Net = (grant * netSpread * 0.70).toFixed(2);
+      const dilution = Math.max(0, Math.min(80, Number(document.getElementById("esop-dilution").value || 0))) / 100;
+      const cliff = Math.max(0, Number(document.getElementById("esop-cliff").value || 12));
+      const exWindow = Math.max(30, Number(document.getElementById("esop-window").value || 90));
+      const is80iac = document.getElementById("esop-80iac").checked;
+
+      const yr1Share = cliff > 12 ? 0 : (curve === "back" ? 0.10 : 0.25);
+      const effMult = mult * (1 - dilution);
+      const grossSpread = Math.max(0, effMult - strikePct);
+      // Stage 1: Perquisite tax at exercise (~30% slab on FMV - strike)
+      // Stage 2: Capital gains at sale (~12.5% LTCG / ~20% STCG on appreciation)
+      const pessimisticNet = (grant * grossSpread * 0.58).toFixed(2);
+      const optimisticNet = (grant * grossSpread * 0.72).toFixed(2);
+      const yr1Net = (grant * yr1Share * grossSpread * 0.65).toFixed(2);
+      const taxNote = is80iac
+        ? "Sec 80-IAC deferral active: perquisite tax deferred until sale / 48 months / exit."
+        : "Standard 2-stage tax: perquisite tax (~30% slab) due at exercise even before cash liquidity + capital gains at sale.";
+      const windowWarn = exWindow <= 90
+        ? `Short ${exWindow}-day post-departure exercise window (high forfeiture risk if leaving before liquidity).`
+        : `${exWindow}-day post-departure exercise window.`;
+
       const out = document.getElementById("esop-output");
       out.innerHTML = `
-        <div><strong>Year 1 Post-Cliff Realistic Post-Tax Cash:</strong> <span style="color:var(--accent); font-size:1.05rem;">&#8377;${yr1Net} Lakhs</span></div>
-        <div style="margin-top:4px;"><strong>4-Year Full Vesting Realistic Post-Tax Cash:</strong> <span style="color:var(--good); font-size:1.05rem;">&#8377;${yr4Net} Lakhs</span> (vs. &#8377;${grant}L headline CTC grant)</div>
-        <div class="kpi-sub" style="margin-top:8px;">Tip: In early startups without secondary buybacks or an active SEBI DRHP track, treat illiquid ESOP value at &#8377;0 for monthly cash planning and treat exit proceeds as upside only.</div>
+        <div><strong>Year 1 Post-Cliff Range (Est. Post-Tax):</strong> <span style="color:var(--accent); font-size:1.05rem;">&#8377;${yr1Net} Lakhs</span></div>
+        <div style="margin-top:4px;"><strong>4-Year Full Vesting Net Range (after ${Math.round(dilution*100)}% dilution &amp; 2-stage tax):</strong> <span style="color:var(--good); font-size:1.05rem;">&#8377;${pessimisticNet}L &ndash; &#8377;${optimisticNet}L</span> (vs. &#8377;${grant}L headline)</div>
+        <div class="kpi-sub" style="margin-top:8px;">${taxNote} ${windowWarn}</div>
+        <div class="kpi-sub" style="margin-top:4px;"><strong>Disclaimer:</strong> Not tax advice. Verify with a Chartered Accountant (CA) against current Indian tax law.</div>
       `;
     }
 
@@ -899,12 +946,14 @@
       fetch("data/predictions.json").then(r => r.json()),
       fetch("data/backtest_accuracy.json").then(r => r.json()),
       fetch("data/polls.json").then(r => r.json()).catch(() => null),
-      fetch("data/trends.json").then(r => r.json()).catch(() => null)
-    ]).then(([p, b, polls, tr]) => {
+      fetch("data/trends.json").then(r => r.json()).catch(() => null),
+      fetch("data/scorecard.json").then(r => r.json()).catch(() => null)
+    ]).then(([p, b, polls, tr, sc]) => {
       PRED = p;
       BACK = b;
       POLLS = polls;
       TRENDS = tr;
+      SCORECARD = sc;
       renderAll();
     }).catch(err => {
       document.getElementById("summary-kpis").innerHTML = `<div class="card">Failed loading prediction data (${err}). Run <code>python run_pulse.py</code> cleanly.</div>`;

@@ -1,0 +1,2562 @@
+version: '1'
+generated_note: Auto-generated — edit to add/correct entries
+companies:
+- slug: snitch-shark-tank-s2
+  name: Snitch (Shark Tank S2)
+  aliases:
+  - Snitch (Shark Tank S2)
+  domain: www.snitch.co.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://snitch.keka.com/careers/
+  website: https://www.snitch.co.in
+  founded_year: null
+  headcount_band: '180'
+  last_funding_stage: Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Bengaluru
+  vc_backers: All Sharks + SWC Global
+- slug: meesho
+  name: Meesho
+  aliases:
+  - Meesho
+  domain: www.meesho.io
+  ats_type: lever
+  ats_board_id: meesho
+  career_url: https://jobs.lever.co/meesho
+  website: https://www.meesho.io
+  founded_year: null
+  headcount_band: '2000'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Elevation / Peak XV / SoftBank
+- slug: sarvam-ai
+  name: Sarvam AI
+  aliases:
+  - Sarvam AI
+  domain: www.sarvam.ai
+  ats_type: ashby
+  ats_board_id: sarvam
+  career_url: https://jobs.ashbyhq.com/sarvam
+  website: https://www.sarvam.ai
+  founded_year: null
+  headcount_band: '65'
+  last_funding_stage: Series A
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Peak XV / Lightspeed
+- slug: plane
+  name: Plane
+  aliases:
+  - Plane
+  domain: plane.so
+  ats_type: ashby
+  ats_board_id: plane
+  career_url: https://jobs.ashbyhq.com/plane
+  website: https://plane.so
+  founded_year: null
+  headcount_band: '75'
+  last_funding_stage: Series A
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Peak XV Surge / OSS
+- slug: composio
+  name: Composio
+  aliases:
+  - Composio
+  domain: composio.dev
+  ats_type: ashby
+  ats_board_id: composio
+  career_url: https://jobs.ashbyhq.com/composio
+  website: https://composio.dev
+  founded_year: null
+  headcount_band: '28'
+  last_funding_stage: Seed
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Elevation / Lightspeed
+- slug: razorpay
+  name: Razorpay
+  aliases:
+  - Razorpay
+  domain: razorpay.com
+  ats_type: greenhouse
+  ats_board_id: razorpaysoftwareprivatelimited
+  career_url: https://boards.greenhouse.io/razorpaysoftwareprivatelimited
+  website: https://razorpay.com/jobs/
+  founded_year: null
+  headcount_band: '2500'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: YC / Peak XV / Tiger
+- slug: truefoundry
+  name: TrueFoundry
+  aliases:
+  - TrueFoundry
+  domain: www.truefoundry.com
+  ats_type: greenhouse
+  ats_board_id: truefoundry
+  career_url: https://boards.greenhouse.io/truefoundry
+  website: https://www.truefoundry.com
+  founded_year: null
+  headcount_band: '55'
+  last_funding_stage: Series A
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Peak XV Surge / Eniac
+- slug: slice
+  name: Slice
+  aliases:
+  - Slice
+  domain: www.sliceit.com
+  ats_type: greenhouse
+  ats_board_id: slice
+  career_url: https://boards.greenhouse.io/slice
+  website: https://www.sliceit.com
+  founded_year: null
+  headcount_band: '450'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Tiger Global / Blume
+- slug: bureau
+  name: Bureau
+  aliases:
+  - Bureau
+  domain: bureau.id
+  ats_type: ashby
+  ats_board_id: bureau
+  career_url: https://jobs.ashbyhq.com/bureau
+  website: https://bureau.id
+  founded_year: null
+  headcount_band: '95'
+  last_funding_stage: Series B
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Sorenson / Quona / Blume
+- slug: signoz
+  name: SigNoz
+  aliases:
+  - SigNoz
+  domain: signoz.io
+  ats_type: ashby
+  ats_board_id: signoz
+  career_url: https://jobs.ashbyhq.com/signoz
+  website: https://signoz.io
+  founded_year: null
+  headcount_band: '45'
+  last_funding_stage: Series A
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Y Combinator / Nexus
+- slug: slurrp-farm
+  name: Slurrp Farm
+  aliases:
+  - Slurrp Farm
+  domain: slurrpfarm.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://slurrp.keka.com/careers/
+  website: https://slurrpfarm.com
+  founded_year: null
+  headcount_band: '120'
+  last_funding_stage: Series B
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: Fireside Ventures / Peak XV
+- slug: fampay
+  name: FamPay
+  aliases:
+  - FamPay
+  domain: fampay.in
+  ats_type: lever
+  ats_board_id: fampay
+  career_url: https://jobs.lever.co/fampay
+  website: https://fampay.in
+  founded_year: null
+  headcount_band: '85'
+  last_funding_stage: Series A
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Y Combinator / Peak XV / Elevation
+- slug: rivia-ai
+  name: Rivia.AI
+  aliases:
+  - Rivia.AI
+  domain: rivia.ai
+  ats_type: ashby
+  ats_board_id: rivia
+  career_url: https://jobs.ashbyhq.com/rivia
+  website: https://rivia.ai
+  founded_year: null
+  headcount_band: '5'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: observe-ai
+  name: Observe.AI
+  aliases:
+  - Observe.AI
+  domain: www.observe.ai
+  ats_type: greenhouse
+  ats_board_id: observeai
+  career_url: https://boards.greenhouse.io/observeai
+  website: https://www.observe.ai
+  founded_year: null
+  headcount_band: '350'
+  last_funding_stage: Series C
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: late_stage
+  city: Bengaluru
+  vc_backers: SoftBank / Nexus / Scale
+- slug: cred
+  name: CRED
+  aliases:
+  - CRED
+  domain: cred.club
+  ats_type: lever
+  ats_board_id: cred
+  career_url: https://jobs.lever.co/cred
+  website: https://cred.club
+  founded_year: null
+  headcount_band: '1200'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Peak XV / Ribbit / Tiger
+- slug: bolna-ai
+  name: Bolna AI
+  aliases:
+  - Bolna AI
+  domain: www.bolna.ai
+  ats_type: ashby
+  ats_board_id: bolna
+  career_url: https://jobs.ashbyhq.com/bolna
+  website: https://www.bolna.ai
+  founded_year: null
+  headcount_band: '21'
+  last_funding_stage: Seed
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: groww
+  name: Groww
+  aliases:
+  - Groww
+  domain: groww.in
+  ats_type: greenhouse
+  ats_board_id: groww
+  career_url: https://boards.greenhouse.io/groww
+  website: https://groww.in
+  founded_year: null
+  headcount_band: '1200'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: YC / Peak XV / Tiger
+- slug: fi-money
+  name: Fi Money
+  aliases:
+  - Fi Money
+  domain: fi.money
+  ats_type: lever
+  ats_board_id: fi
+  career_url: https://jobs.lever.co/fi
+  website: https://fi.money
+  founded_year: null
+  headcount_band: '220'
+  last_funding_stage: Series B/C
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Peak XV / Ribbit
+- slug: cardboard
+  name: Cardboard
+  aliases:
+  - Cardboard
+  domain: www.ycombinator.com
+  ats_type: ashby
+  ats_board_id: cardboard
+  career_url: https://jobs.ashbyhq.com/cardboard
+  website: https://www.ycombinator.com/companies/cardboard
+  founded_year: null
+  headcount_band: '8'
+  last_funding_stage: Seed
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: tartanhq
+  name: TartanHQ
+  aliases:
+  - TartanHQ
+  domain: www.tartanhq.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://tartanhq.keka.com/careers/
+  website: https://www.tartanhq.com
+  founded_year: null
+  headcount_band: '45'
+  last_funding_stage: Seed / Pre-Series A
+  sectors:
+  - fintech
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: 500 Global / InfoEdge
+- slug: smallest-ai
+  name: Smallest.ai
+  aliases:
+  - Smallest.ai
+  domain: smallest.ai
+  ats_type: ashby
+  ats_board_id: smallest
+  career_url: https://jobs.ashbyhq.com/smallest
+  website: https://smallest.ai
+  founded_year: null
+  headcount_band: '18'
+  last_funding_stage: Seed
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: 3One4 / Peak XV Surge
+- slug: devrev
+  name: DevRev
+  aliases:
+  - DevRev
+  domain: devrev.ai
+  ats_type: greenhouse
+  ats_board_id: devrev
+  career_url: https://boards.greenhouse.io/devrev
+  website: https://devrev.ai
+  founded_year: null
+  headcount_band: '95'
+  last_funding_stage: Series A/B
+  sectors:
+  - ai_ml
+  - fintech
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Khosla / Lightspeed
+- slug: imt-care
+  name: IMT Care
+  aliases:
+  - IMT Care
+  domain: www.imt.care
+  ats_type: greenhouse
+  ats_board_id: imt
+  career_url: https://boards.greenhouse.io/imt
+  website: https://www.imt.care
+  founded_year: null
+  headcount_band: '23'
+  last_funding_stage: Early
+  sectors:
+  - healthtech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: stage-shark-tank-s2
+  name: STAGE (Shark Tank S2)
+  aliases:
+  - STAGE (Shark Tank S2)
+  domain: www.stage.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.stage.in
+  website: https://www.stage.in
+  founded_year: null
+  headcount_band: '85'
+  last_funding_stage: Series A/B
+  sectors:
+  - indian_tech
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: Peyush / Aman / Namita + Blume
+- slug: perfora-shark-tank-s2
+  name: Perfora (Shark Tank S2)
+  aliases:
+  - Perfora (Shark Tank S2)
+  domain: perforacare.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://perforacare.com
+  website: https://perforacare.com
+  founded_year: null
+  headcount_band: '45'
+  last_funding_stage: Seed / Pre-Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: Vineeta / Peyush / Namita + Sauce.vc
+- slug: bummer-shark-tank-s1
+  name: Bummer (Shark Tank S1)
+  aliases:
+  - Bummer (Shark Tank S1)
+  domain: bummer.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://bummer.in
+  website: https://bummer.in
+  founded_year: null
+  headcount_band: '40'
+  last_funding_stage: Seed
+  sectors:
+  - d2c_commerce
+  maturity: early
+  city: Gujarat
+  vc_backers: Aman Gupta / Namita Thapar + Fluid Ventures
+- slug: hammer-lifestyle-shark-tank-s1
+  name: Hammer Lifestyle (Shark Tank S1)
+  aliases:
+  - Hammer Lifestyle (Shark Tank S1)
+  domain: hammeronline.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://hammeronline.in
+  website: https://hammeronline.in
+  founded_year: null
+  headcount_band: '50'
+  last_funding_stage: Seed / Growth
+  sectors:
+  - indian_tech
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: Aman Gupta (boAt)
+- slug: skippi-ice-pops-shark-tank-s1
+  name: Skippi Ice Pops (Shark Tank S1)
+  aliases:
+  - Skippi Ice Pops (Shark Tank S1)
+  domain: skippi.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://skippi.in
+  website: https://skippi.in
+  founded_year: null
+  headcount_band: '65'
+  last_funding_stage: Seed / Pre-Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Hyderabad
+  vc_backers: All Sharks (S1) + Hysea
+- slug: beyond-snack-shark-tank-s1
+  name: Beyond Snack (Shark Tank S1)
+  aliases:
+  - Beyond Snack (Shark Tank S1)
+  domain: www.beyondsnack.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.beyondsnack.in
+  website: https://www.beyondsnack.in
+  founded_year: null
+  headcount_band: '75'
+  last_funding_stage: Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Mumbai
+  vc_backers: Aman Gupta / Ashneer + Nabventures
+- slug: get-a-whey-shark-tank-s1
+  name: Get-A-Whey (Shark Tank S1)
+  aliases:
+  - Get-A-Whey (Shark Tank S1)
+  domain: getawhey.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://getawhey.in
+  website: https://getawhey.in
+  founded_year: null
+  headcount_band: '55'
+  last_funding_stage: Seed / Growth
+  sectors:
+  - d2c_commerce
+  - food_agri
+  maturity: growth
+  city: Mumbai
+  vc_backers: Aman / Vineeta / Ashneer
+- slug: conscious-chemist-shark-tank
+  name: Conscious Chemist (Shark Tank)
+  aliases:
+  - Conscious Chemist (Shark Tank)
+  domain: consciouschemist.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://consciouschemist.com
+  website: https://consciouschemist.com
+  founded_year: null
+  headcount_band: '40'
+  last_funding_stage: Seed / Pre-Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: D2C Beauty Skincare
+- slug: cinnamon-kitchen-shark-tank-s3
+  name: Cinnamon Kitchen (Shark Tank S3)
+  aliases:
+  - Cinnamon Kitchen (Shark Tank S3)
+  domain: www.cinnamonkitchen.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.cinnamonkitchen.in
+  website: https://www.cinnamonkitchen.in
+  founded_year: null
+  headcount_band: '30'
+  last_funding_stage: Seed
+  sectors:
+  - d2c_commerce
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Aman Gupta
+- slug: adilqadri-fragrances-shark-tank-s3
+  name: AdilQadri Fragrances (Shark Tank S3)
+  aliases:
+  - AdilQadri Fragrances (Shark Tank S3)
+  domain: www.adilqadri.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.adilqadri.com
+  website: https://www.adilqadri.com
+  founded_year: null
+  headcount_band: '80'
+  last_funding_stage: Series A
+  sectors:
+  - d2c_commerce
+  maturity: growth
+  city: Gujarat
+  vc_backers: Vineeta Singh
+- slug: blix-shark-tank-s3
+  name: Blix (Shark Tank S3)
+  aliases:
+  - Blix (Shark Tank S3)
+  domain: blix.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://blix.in
+  website: https://blix.in
+  founded_year: null
+  headcount_band: '35'
+  last_funding_stage: Seed
+  sectors:
+  - deeptech
+  - edtech
+  maturity: early
+  city: Mumbai
+  vc_backers: Aman / Ritesh Agarwal
+- slug: rodbez-shark-tank-s3
+  name: RodBez (Shark Tank S3)
+  aliases:
+  - RodBez (Shark Tank S3)
+  domain: www.rodbez.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.rodbez.com
+  website: https://www.rodbez.com
+  founded_year: null
+  headcount_band: '30'
+  last_funding_stage: Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Ritesh Agarwal / Vineeta
+- slug: cardekho-group-amit-jain
+  name: CarDekho Group (Amit Jain)
+  aliases:
+  - CarDekho Group (Amit Jain)
+  domain: www.cardekho.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.cardekho.com
+  website: https://www.cardekho.com
+  founded_year: null
+  headcount_band: '1500'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - fintech
+  maturity: early
+  city: Jaipur
+  vc_backers: Peak XV / Hillhouse / Amit Jain
+- slug: lenskart-peyush-bansal
+  name: Lenskart (Peyush Bansal)
+  aliases:
+  - Lenskart (Peyush Bansal)
+  domain: www.lenskart.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.lenskart.com/careers
+  website: https://www.lenskart.com
+  founded_year: null
+  headcount_band: '2500'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ai_ml
+  - d2c_commerce
+  maturity: early
+  city: Delhi NCR
+  vc_backers: SoftBank / Alpha Wave / Peyush Bansal
+- slug: o3-security-wtfund
+  name: O3 Security (WTFund)
+  aliases:
+  - O3 Security (WTFund)
+  domain: wtfund.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://wtfund.in
+  website: https://wtfund.in
+  founded_year: null
+  headcount_band: '6'
+  last_funding_stage: Pre-Seed
+  sectors:
+  - cybersecurity
+  maturity: early
+  city: Bengaluru
+  vc_backers: WTFund ₹20L Non-Dilutive Grant
+- slug: turocrates-ai-wtfund
+  name: Turocrates AI (WTFund)
+  aliases:
+  - Turocrates AI (WTFund)
+  domain: wtfund.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://wtfund.in
+  website: https://wtfund.in
+  founded_year: null
+  headcount_band: '6'
+  last_funding_stage: Pre-Seed
+  sectors:
+  - ai_ml
+  maturity: early
+  city: Bengaluru
+  vc_backers: WTFund ₹20L Non-Dilutive Grant
+- slug: bloom-rehab-wtfund
+  name: Bloom Rehab (WTFund)
+  aliases:
+  - Bloom Rehab (WTFund)
+  domain: wtfund.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://wtfund.in
+  website: https://wtfund.in
+  founded_year: null
+  headcount_band: '8'
+  last_funding_stage: Pre-Seed
+  sectors:
+  - healthtech
+  maturity: early
+  city: Bengaluru
+  vc_backers: WTFund ₹20L Non-Dilutive Grant
+- slug: prava-wtfund
+  name: Prava (WTFund)
+  aliases:
+  - Prava (WTFund)
+  domain: wtfund.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://wtfund.in
+  website: https://wtfund.in
+  founded_year: null
+  headcount_band: '6'
+  last_funding_stage: Pre-Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: WTFund ₹20L Non-Dilutive Grant
+- slug: innergize-wtfund
+  name: InnerGize (WTFund)
+  aliases:
+  - InnerGize (WTFund)
+  domain: wtfund.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://wtfund.in
+  website: https://wtfund.in
+  founded_year: null
+  headcount_band: '8'
+  last_funding_stage: Pre-Seed
+  sectors:
+  - healthtech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: WTFund ₹20L Non-Dilutive Grant
+- slug: aloe-ecell
+  name: Aloe Ecell
+  aliases:
+  - Aloe Ecell
+  domain: bharatkesuperfounders.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://bharatkesuperfounders.com
+  website: https://bharatkesuperfounders.com
+  founded_year: null
+  headcount_band: '20'
+  last_funding_stage: Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Bharat Ke Super Founders (MX Player)
+- slug: craste
+  name: CRASTE
+  aliases:
+  - CRASTE
+  domain: bharatkesuperfounders.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://bharatkesuperfounders.com
+  website: https://bharatkesuperfounders.com
+  founded_year: null
+  headcount_band: '25'
+  last_funding_stage: Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Bharat Ke Super Founders (MX Player)
+- slug: digital-labour-chowk
+  name: Digital Labour Chowk
+  aliases:
+  - Digital Labour Chowk
+  domain: bharatkesuperfounders.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://bharatkesuperfounders.com
+  website: https://bharatkesuperfounders.com
+  founded_year: null
+  headcount_band: '20'
+  last_funding_stage: Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Bharat Ke Super Founders (MX Player)
+- slug: cloudtailor
+  name: CloudTailor
+  aliases:
+  - CloudTailor
+  domain: www.cloudtailor.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.cloudtailor.com
+  website: https://www.cloudtailor.com
+  founded_year: null
+  headcount_band: '45'
+  last_funding_stage: Seed
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Hyderabad
+  vc_backers: Fashion Entrepreneur Fund (FEF)
+- slug: philocaly
+  name: Philocaly
+  aliases:
+  - Philocaly
+  domain: philocaly.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://philocaly.in
+  website: https://philocaly.in
+  founded_year: null
+  headcount_band: '25'
+  last_funding_stage: Seed
+  sectors:
+  - d2c_commerce
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Fashion Entrepreneur Fund (FEF)
+- slug: dmodot
+  name: Dmodot
+  aliases:
+  - Dmodot
+  domain: dmodot.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://dmodot.in
+  website: https://dmodot.in
+  founded_year: null
+  headcount_band: '30'
+  last_funding_stage: Seed
+  sectors:
+  - d2c_commerce
+  maturity: early
+  city: Mumbai
+  vc_backers: Fashion Entrepreneur Fund (FEF)
+- slug: rocketlane
+  name: Rocketlane
+  aliases:
+  - Rocketlane
+  domain: www.rocketlane.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.rocketlane.com
+  website: https://www.rocketlane.com
+  founded_year: null
+  headcount_band: '90'
+  last_funding_stage: Growth
+  sectors:
+  - ai_ml
+  - b2b_saas
+  maturity: growth
+  city: Chennai
+  vc_backers: Matrix / 8VC / Nexus
+- slug: sprinto
+  name: Sprinto
+  aliases:
+  - Sprinto
+  domain: sprinto.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://sprinto.com
+  website: https://sprinto.com
+  founded_year: null
+  headcount_band: '95'
+  last_funding_stage: Growth
+  sectors:
+  - b2b_saas
+  - cybersecurity
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Accel / Elevation / Blume
+- slug: blue-tokai-coffee
+  name: Blue Tokai Coffee
+  aliases:
+  - Blue Tokai Coffee
+  domain: bluetokaicoffee.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://bluetokaicoffee.com
+  website: https://bluetokaicoffee.com
+  founded_year: null
+  headcount_band: '300'
+  last_funding_stage: Growth
+  sectors:
+  - ai_ml
+  - d2c_commerce
+  maturity: growth
+  city: Delhi NCR
+  vc_backers: A91 Partners / Anicut / Peak XV
+- slug: browserstack
+  name: BrowserStack
+  aliases:
+  - BrowserStack
+  domain: www.browserstack.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.browserstack.com/careers
+  website: https://www.browserstack.com
+  founded_year: null
+  headcount_band: '1200'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - ev_climate
+  - b2b_saas
+  maturity: early
+  city: Mumbai
+  vc_backers: Accel / BOND
+- slug: atomicwork
+  name: Atomicwork
+  aliases:
+  - Atomicwork
+  domain: www.atomicwork.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.atomicwork.com/
+  website: https://www.atomicwork.com
+  founded_year: null
+  headcount_band: '55'
+  last_funding_stage: Growth
+  sectors:
+  - ai_ml
+  - b2b_saas
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Accel / Peak XV / Storm
+- slug: setu-pine-labs
+  name: Setu (Pine Labs)
+  aliases:
+  - Setu (Pine Labs)
+  domain: setu.co
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://setu.co/careers/
+  website: https://setu.co
+  founded_year: null
+  headcount_band: '90'
+  last_funding_stage: Growth
+  sectors:
+  - indian_tech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Lightspeed / Falcon Edge
+- slug: jupiter-money
+  name: Jupiter Money
+  aliases:
+  - Jupiter Money
+  domain: jupiter.money
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://jupiter.money/careers/
+  website: https://jupiter.money
+  founded_year: null
+  headcount_band: '300'
+  last_funding_stage: Growth
+  sectors:
+  - fintech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Peak XV / Tiger / QED
+- slug: neysa-ai
+  name: Neysa AI
+  aliases:
+  - Neysa AI
+  domain: neysa.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://neysa.ai/
+  website: https://neysa.ai
+  founded_year: null
+  headcount_band: '60'
+  last_funding_stage: Growth
+  sectors:
+  - ai_ml
+  - b2b_saas
+  maturity: growth
+  city: Mumbai
+  vc_backers: Z47 (Matrix) / Nexus / NTT
+- slug: adalat-ai
+  name: Adalat AI
+  aliases:
+  - Adalat AI
+  domain: adalat.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/adalat-ai#jobs
+  website: https://adalat.ai/
+  founded_year: null
+  headcount_band: '80'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: lab0
+  name: Lab0
+  aliases:
+  - Lab0
+  domain: lab0.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/lab0#jobs
+  website: https://lab0.ai
+  founded_year: null
+  headcount_band: '10'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: aravolta
+  name: Aravolta
+  aliases:
+  - Aravolta
+  domain: www.aravolta.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/aravolta#jobs
+  website: https://www.aravolta.com/
+  founded_year: null
+  headcount_band: '4'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: optifye-ai
+  name: Optifye.ai
+  aliases:
+  - Optifye.ai
+  domain: www.optifye.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/optifye-ai#jobs
+  website: https://www.optifye.ai
+  founded_year: null
+  headcount_band: '12'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: surebright
+  name: SureBright
+  aliases:
+  - SureBright
+  domain: surebright.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/surebright#jobs
+  website: https://surebright.com/
+  founded_year: null
+  headcount_band: '35'
+  last_funding_stage: Early
+  sectors:
+  - ai_ml
+  - d2c_commerce
+  - b2b_saas
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: xpay
+  name: xPay
+  aliases:
+  - xPay
+  domain: www.xpaycheckout.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/xpay#jobs
+  website: https://www.xpaycheckout.com/
+  founded_year: null
+  headcount_band: '3'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: infinity
+  name: Infinity
+  aliases:
+  - Infinity
+  domain: www.infinityapp.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/infinity#jobs
+  website: https://www.infinityapp.in/
+  founded_year: null
+  headcount_band: '15'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: clickpe
+  name: ClickPe
+  aliases:
+  - ClickPe
+  domain: clickpe.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/clickpe#jobs
+  website: https://clickpe.ai/
+  founded_year: null
+  headcount_band: '2'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Gujarat
+  vc_backers: Y Combinator
+- slug: shortloop
+  name: ShortLoop
+  aliases:
+  - ShortLoop
+  domain: shortloop.dev
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/shortloop#jobs
+  website: https://shortloop.dev/
+  founded_year: null
+  headcount_band: '8'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: superkalam
+  name: SuperKalam
+  aliases:
+  - SuperKalam
+  domain: superkalam.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/superkalam#jobs
+  website: https://superkalam.com
+  founded_year: null
+  headcount_band: '20'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: primevault
+  name: PrimeVault
+  aliases:
+  - PrimeVault
+  domain: www.primevault.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/primevault#jobs
+  website: https://www.primevault.com
+  founded_year: null
+  headcount_band: '11'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: algotest
+  name: AlgoTest
+  aliases:
+  - AlgoTest
+  domain: algotest.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/algotest#jobs
+  website: https://algotest.in
+  founded_year: null
+  headcount_band: '40'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: landeed
+  name: Landeed
+  aliases:
+  - Landeed
+  domain: www.landeed.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/landeed#jobs
+  website: https://www.landeed.com/
+  founded_year: null
+  headcount_band: '35'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Hyderabad
+  vc_backers: Y Combinator
+- slug: clinikally
+  name: Clinikally
+  aliases:
+  - Clinikally
+  domain: www.clinikally.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/clinikally#jobs
+  website: https://www.clinikally.com/
+  founded_year: null
+  headcount_band: '125'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - healthtech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: apollo
+  name: Apollo
+  aliases:
+  - Apollo
+  domain: www.apollofirst.xyz
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/apollo-3#jobs
+  website: https://www.apollofirst.xyz/
+  founded_year: null
+  headcount_band: '11'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: material-depot
+  name: Material Depot
+  aliases:
+  - Material Depot
+  domain: materialdepot.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/material-depot#jobs
+  website: https://materialdepot.com
+  founded_year: null
+  headcount_band: '50'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: inferedge
+  name: InferEdge
+  aliases:
+  - InferEdge
+  domain: www.inferedge.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/inferedge#jobs
+  website: https://www.inferedge.com
+  founded_year: null
+  headcount_band: '20'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: gosats
+  name: GoSats
+  aliases:
+  - GoSats
+  domain: gosats.io
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/gosats#jobs
+  website: https://gosats.io
+  founded_year: null
+  headcount_band: '26'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: neodocs
+  name: Neodocs
+  aliases:
+  - Neodocs
+  domain: www.neodocs.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/neodocs#jobs
+  website: https://www.neodocs.in
+  founded_year: null
+  headcount_band: '20'
+  last_funding_stage: Early
+  sectors:
+  - healthtech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: coulomb-ai
+  name: Coulomb AI
+  aliases:
+  - Coulomb AI
+  domain: coulomb.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/coulomb-ai#jobs
+  website: https://coulomb.ai/
+  founded_year: null
+  headcount_band: '10'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: enerjazz
+  name: Enerjazz
+  aliases:
+  - Enerjazz
+  domain: www.enerjazz.tech
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/enerjazz#jobs
+  website: https://www.enerjazz.tech/
+  founded_year: null
+  headcount_band: '9'
+  last_funding_stage: Early
+  sectors:
+  - ev_climate
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: infer
+  name: Infer
+  aliases:
+  - Infer
+  domain: www.infer.so
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/infer#jobs
+  website: https://www.infer.so/
+  founded_year: null
+  headcount_band: '9'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: frontpage
+  name: FrontPage
+  aliases:
+  - FrontPage
+  domain: front.page
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/frontpage#jobs
+  website: https://front.page
+  founded_year: null
+  headcount_band: '5'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: kalam-labs
+  name: Kalam Labs
+  aliases:
+  - Kalam Labs
+  domain: www.kalamlabs.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/kalam-labs#jobs
+  website: http://www.kalamlabs.in
+  founded_year: null
+  headcount_band: '10'
+  last_funding_stage: Early
+  sectors:
+  - deeptech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: algouniversity
+  name: AlgoUniversity
+  aliases:
+  - AlgoUniversity
+  domain: algouniversity.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/algouniversity#jobs
+  website: http://algouniversity.com/
+  founded_year: null
+  headcount_band: '40'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: codingal
+  name: Codingal
+  aliases:
+  - Codingal
+  domain: www.codingal.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/codingal#jobs
+  website: https://www.codingal.com/?utm_source=yc
+  founded_year: null
+  headcount_band: '100'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: rocketsdr
+  name: RocketSDR
+  aliases:
+  - RocketSDR
+  domain: rocketsdr.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/rocketsdr#jobs
+  website: https://rocketsdr.ai
+  founded_year: null
+  headcount_band: '30'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: gromo
+  name: GroMo
+  aliases:
+  - GroMo
+  domain: www.gromo.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/gromo#jobs
+  website: https://www.gromo.in
+  founded_year: null
+  headcount_band: '100'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: weekday
+  name: Weekday
+  aliases:
+  - Weekday
+  domain: weekday.works
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/weekday#jobs
+  website: https://weekday.works
+  founded_year: null
+  headcount_band: '38'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: kodo
+  name: Kodo
+  aliases:
+  - Kodo
+  domain: www.kodo.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/kodo#jobs
+  website: https://www.kodo.com
+  founded_year: null
+  headcount_band: '45'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: businessonbot
+  name: BusinessOnBot
+  aliases:
+  - BusinessOnBot
+  domain: www.businessonbot.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/businessonbot#jobs
+  website: https://www.businessonbot.com/
+  founded_year: null
+  headcount_band: '25'
+  last_funding_stage: Early
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: betterhalf
+  name: Betterhalf
+  aliases:
+  - Betterhalf
+  domain: betterhalf.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/betterhalf#jobs
+  website: https://betterhalf.ai
+  founded_year: null
+  headcount_band: '25'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: zuddl
+  name: Zuddl
+  aliases:
+  - Zuddl
+  domain: www.zuddl.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/zuddl#jobs
+  website: http://www.zuddl.com
+  founded_year: null
+  headcount_band: '120'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Remote India
+  vc_backers: Y Combinator
+- slug: explorex
+  name: Explorex
+  aliases:
+  - Explorex
+  domain: explorex.co
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/explorex#jobs
+  website: https://explorex.co
+  founded_year: null
+  headcount_band: '25'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: morphle-labs
+  name: Morphle Labs
+  aliases:
+  - Morphle Labs
+  domain: morphlelabs.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/morphle-labs#jobs
+  website: https://morphlelabs.com
+  founded_year: null
+  headcount_band: '65'
+  last_funding_stage: Early
+  sectors:
+  - ev_climate
+  - healthtech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: vahan
+  name: Vahan
+  aliases:
+  - Vahan
+  domain: vahan.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/vahan#jobs
+  website: https://vahan.ai
+  founded_year: null
+  headcount_band: '85'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: binks
+  name: Binks
+  aliases:
+  - Binks
+  domain: getbinks.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/binks#jobs
+  website: https://getbinks.com/
+  founded_year: null
+  headcount_band: '70'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: inito
+  name: Inito
+  aliases:
+  - Inito
+  domain: www.inito.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/inito#jobs
+  website: https://www.inito.com/
+  founded_year: null
+  headcount_band: '100'
+  last_funding_stage: Early
+  sectors:
+  - healthtech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: cityfurnish
+  name: Cityfurnish
+  aliases:
+  - Cityfurnish
+  domain: cityfurnish.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/cityfurnish#jobs
+  website: https://cityfurnish.com/
+  founded_year: null
+  headcount_band: '90'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: swadesh
+  name: Swadesh
+  aliases:
+  - Swadesh
+  domain: www.swadesh.co
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/swadesh#jobs
+  website: http://www.swadesh.co
+  founded_year: null
+  headcount_band: '10'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: leena-ai
+  name: Leena AI
+  aliases:
+  - Leena AI
+  domain: www.leena.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/leena-ai#jobs
+  website: https://www.leena.ai
+  founded_year: null
+  headcount_band: '500'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: ziffyhomes
+  name: ZiffyHomes
+  aliases:
+  - ZiffyHomes
+  domain: www.ziffyhomes.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/ziffyhomes#jobs
+  website: https://www.ziffyhomes.com/
+  founded_year: null
+  headcount_band: '57'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: helloverify
+  name: Helloverify
+  aliases:
+  - Helloverify
+  domain: www.helloverify.ae
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/helloverify#jobs
+  website: https://www.helloverify.ae
+  founded_year: null
+  headcount_band: '600'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - b2b_saas
+  maturity: early
+  city: Delhi NCR
+  vc_backers: Y Combinator
+- slug: cashfree-payments
+  name: Cashfree Payments
+  aliases:
+  - Cashfree Payments
+  domain: www.cashfree.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/cashfree-payments#jobs
+  website: https://www.cashfree.com/
+  founded_year: null
+  headcount_band: '200'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: onefin
+  name: OneFin
+  aliases:
+  - OneFin
+  domain: www.onefin.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/onefin#jobs
+  website: https://www.onefin.in
+  founded_year: null
+  headcount_band: '50'
+  last_funding_stage: Early
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: wifi-dabba-inc
+  name: Wifi Dabba, Inc.
+  aliases:
+  - Wifi Dabba, Inc.
+  domain: dabba.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/wifi-dabba-inc#jobs
+  website: https://dabba.com
+  founded_year: null
+  headcount_band: '21'
+  last_funding_stage: Early
+  sectors:
+  - indian_tech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: drip-capital
+  name: Drip Capital
+  aliases:
+  - Drip Capital
+  domain: dripcapital.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.ycombinator.com/companies/drip-capital#jobs
+  website: http://dripcapital.com
+  founded_year: null
+  headcount_band: '280'
+  last_funding_stage: Unicorn / Scaleup
+  sectors:
+  - fintech
+  maturity: early
+  city: Bengaluru
+  vc_backers: Y Combinator
+- slug: actlogica
+  name: Actlogica
+  aliases:
+  - Actlogica
+  domain: actlogica.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://actlogica.com/
+  website: https://actlogica.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: assetplus
+  name: AssetPlus
+  aliases:
+  - AssetPlus
+  domain: www.assetplus.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.assetplus.in/
+  website: https://www.assetplus.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: beyondirr
+  name: BeyondIRR
+  aliases:
+  - BeyondIRR
+  domain: www.beyondirr.tech
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.beyondirr.tech/
+  website: https://www.beyondirr.tech/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: blostem
+  name: Blostem
+  aliases:
+  - Blostem
+  domain: blostem.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://blostem.com/
+  website: https://blostem.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: capitalmind
+  name: Capitalmind
+  aliases:
+  - Capitalmind
+  domain: capitalmind.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://capitalmind.in
+  website: https://capitalmind.in
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: card91
+  name: Card91
+  aliases:
+  - Card91
+  domain: www.card91.io
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.card91.io/
+  website: https://www.card91.io/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: castler
+  name: Castler
+  aliases:
+  - Castler
+  domain: castler.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://castler.com/
+  website: https://castler.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: digio
+  name: Digio
+  aliases:
+  - Digio
+  domain: www.digio.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.digio.in/
+  website: https://www.digio.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: ditto
+  name: Ditto
+  aliases:
+  - Ditto
+  domain: joinditto.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://joinditto.in/
+  website: https://joinditto.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: epifi
+  name: Epifi
+  aliases:
+  - Epifi
+  domain: fi.money
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://fi.money/
+  website: https://fi.money/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: fold
+  name: Fold
+  aliases:
+  - Fold
+  domain: fold.money
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://fold.money/
+  website: https://fold.money/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: goalteller
+  name: Goalteller
+  aliases:
+  - Goalteller
+  domain: goalteller.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://goalteller.com/
+  website: https://goalteller.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: goldenpi
+  name: GoldenPi
+  aliases:
+  - GoldenPi
+  domain: goldenpi.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://goldenpi.com/
+  website: https://goldenpi.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: hissa
+  name: Hissa
+  aliases:
+  - Hissa
+  domain: www.hissa.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.hissa.com/
+  website: https://www.hissa.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: indiadatahub
+  name: Indiadatahub
+  aliases:
+  - Indiadatahub
+  domain: indiadatahub.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://indiadatahub.com/
+  website: https://indiadatahub.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: indiagold
+  name: IndiaGold
+  aliases:
+  - IndiaGold
+  domain: indiagold.co
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://indiagold.co/gold-loan
+  website: https://indiagold.co/gold-loan
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: indus
+  name: Indus
+  aliases:
+  - Indus
+  domain: investindus.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://investindus.com/nz
+  website: https://investindus.com/nz
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: jodo
+  name: Jodo
+  aliases:
+  - Jodo
+  domain: www.jodo.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.jodo.in/
+  website: https://www.jodo.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: jupiter
+  name: Jupiter
+  aliases:
+  - Jupiter
+  domain: jupiter.money
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://jupiter.money/
+  website: https://jupiter.money/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: kalpi
+  name: Kalpi
+  aliases:
+  - Kalpi
+  domain: kalpi.ai
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://kalpi.ai/
+  website: https://kalpi.ai/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: kambala
+  name: Kambala
+  aliases:
+  - Kambala
+  domain: www.kambala.co.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.kambala.co.in/
+  website: https://www.kambala.co.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: m2p-fintech
+  name: M2P Fintech
+  aliases:
+  - M2P Fintech
+  domain: m2pfintech.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://m2pfintech.com/
+  website: https://m2pfintech.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: mprofit
+  name: Mprofit
+  aliases:
+  - Mprofit
+  domain: www.mprofit.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.mprofit.in/
+  website: https://www.mprofit.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: nullpointer
+  name: NullPointer
+  aliases:
+  - NullPointer
+  domain: www.nullpointer.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.nullpointer.in/
+  website: https://www.nullpointer.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: oneassure
+  name: OneAssure
+  aliases:
+  - OneAssure
+  domain: oneassure.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://oneassure.in
+  website: https://oneassure.in
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: pensionbox
+  name: PensionBox
+  aliases:
+  - PensionBox
+  domain: pensionbox.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://pensionbox.in/
+  website: https://pensionbox.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: prime-investor
+  name: Prime Investor
+  aliases:
+  - Prime Investor
+  domain: primeinvestor.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://primeinvestor.in
+  website: https://primeinvestor.in
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: procol
+  name: Procol
+  aliases:
+  - Procol
+  domain: www.procol.io
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.procol.io/
+  website: https://www.procol.io/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: quicko
+  name: Quicko
+  aliases:
+  - Quicko
+  domain: quicko.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://quicko.com/
+  website: https://quicko.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: ria
+  name: RIA
+  aliases:
+  - RIA
+  domain: riainsurance.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://riainsurance.com/
+  website: https://riainsurance.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: rupeeflo
+  name: Rupeeflo
+  aliases:
+  - Rupeeflo
+  domain: rupeeflo.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://rupeeflo.com
+  website: https://rupeeflo.com
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: sensibull
+  name: Sensibull
+  aliases:
+  - Sensibull
+  domain: sensibull.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://sensibull.com/
+  website: https://sensibull.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: smallcase
+  name: smallcase
+  aliases:
+  - smallcase
+  domain: www.smallcase.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.smallcase.com/
+  website: https://www.smallcase.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: streak
+  name: Streak
+  aliases:
+  - Streak
+  domain: www.streak.tech
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.streak.tech/
+  website: https://www.streak.tech/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: the-financialist
+  name: The Financialist
+  aliases:
+  - The Financialist
+  domain: thefinancialist.co.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://thefinancialist.co.in/
+  website: https://thefinancialist.co.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: tijori
+  name: Tijori
+  aliases:
+  - Tijori
+  domain: www.tijorifinance.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.tijorifinance.com/
+  website: https://www.tijorifinance.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: valuenable
+  name: ValuEnable
+  aliases:
+  - ValuEnable
+  domain: valuenable.in
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://valuenable.in/
+  website: https://valuenable.in/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
+- slug: wint-wealth
+  name: Wint wealth
+  aliases:
+  - Wint wealth
+  domain: www.wintwealth.com
+  ats_type: other
+  ats_board_id: ''
+  career_url: https://www.wintwealth.com/
+  website: https://www.wintwealth.com/
+  founded_year: null
+  headcount_band: N/A
+  last_funding_stage: Seed / Growth
+  sectors:
+  - ai_ml
+  - fintech
+  - ev_climate
+  - healthtech
+  maturity: growth
+  city: Bengaluru
+  vc_backers: Zerodha Rainmatter
