@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T20:33:45Z",
+  "generated_at": "2026-12-01T12:28:15Z",
   "upstream_hub_generated_at": "2026-11-30T18:05:22Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 148,
+    "total_entities_analyzed": 152,
     "total_live_open_roles": 398,
-    "expansion_wave_count": 13,
-    "pre_ats_window_count": 5,
+    "expansion_wave_count": 14,
+    "pre_ats_window_count": 8,
     "pre_ipo_count": 1,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 13,
+      "Expansion Wave": 14,
       "Pre-IPO / Liquidity Track": 1,
-      "Pre-ATS Cold-Pitch Window": 5,
+      "Pre-ATS Cold-Pitch Window": 8,
       "Steady Selective Hiring": 9,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
@@ -37,9 +37,9 @@
     },
     {
       "sector": "Aero / EV / Hardware",
-      "startups": 2,
+      "startups": 4,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 4,
       "caution_count": 0,
       "top_roles": [
         "Staff Platform / SRE Engineer",
@@ -50,9 +50,9 @@
     },
     {
       "sector": "AI / Agents & Infra",
-      "startups": 2,
+      "startups": 3,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 3,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
@@ -101,8 +101,8 @@
       ]
     },
     {
-      "sector": "D2C / Retail",
-      "startups": 2,
+      "sector": "EV, Climate & Deeptech",
+      "startups": 1,
       "open_roles": 0,
       "expansion_count": 1,
       "caution_count": 0,
@@ -114,8 +114,8 @@
       ]
     },
     {
-      "sector": "Mobility / Logistics",
-      "startups": 1,
+      "sector": "D2C / Retail",
+      "startups": 2,
       "open_roles": 0,
       "expansion_count": 1,
       "caution_count": 0,
@@ -1714,6 +1714,82 @@
       }
     },
     {
+      "company": "Exovolt Energy",
+      "slug": "exovolt-energy",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "EV, Climate & Deeptech",
+      "vc_backers": "Reported Signal",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-11-30",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Actively expanding (0 recent roles). Good window to apply or pitch directly.",
+      "reasons": [
+        "Backed by recent capital inflow or market expansion coverage."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 01 Dec 2026 09:10:01)",
+          "url": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+          "headline": "Exovolt Energy acquires majority stake in Austrian-based my-PV"
+        }
+      ],
+      "signal": {
+        "company": "exovolt-energy",
+        "type": "expansion_wave",
+        "state": "active",
+        "first_seen": "2026-11-30",
+        "rule_id": "expansion_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+            "title": "Exovolt Energy acquires majority stake in Austrian-based my-PV",
+            "published_at": "Tue, 01 Dec 2026 09:10:01",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
       "company": "Battery Smart",
       "slug": "battery-smart",
       "ecosystem": "News Radar (Entrackr)",
@@ -1775,6 +1851,82 @@
             "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
             "published_at": "Sun, 29 Nov 2026 13:40",
             "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Ambak",
+      "slug": "ambak",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Series A",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "$15M",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-11-30",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 01 Dec 2026 04:42:23)",
+          "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
+          "headline": "Ambak raises $15M in Series A led by Z47 and Quona Capital"
+        }
+      ],
+      "signal": {
+        "company": "ambak",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-11-30",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
+            "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+            "published_at": "Tue, 01 Dec 2026 04:42:23",
+            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -1872,7 +2024,7 @@
       "stage": "Series A",
       "maturity": "",
       "sectors": [],
-      "sector": "AI / Agents & Infra",
+      "sector": "Aero / EV / Hardware",
       "vc_backers": "$75M",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
@@ -1890,10 +2042,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -1908,7 +2060,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Mon, 30 Nov 2026 05:06:28)",
+          "label": "YourStory (Mon, 30 Nov 2026 05:06)",
           "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
           "headline": "Astrobase Space Technologies raises $75M in Series A led by Peak XV"
         }
@@ -1925,7 +2077,7 @@
             "kind": "news",
             "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
             "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-            "published_at": "Mon, 30 Nov 2026 05:06:28",
+            "published_at": "Mon, 30 Nov 2026 05:06",
             "outlet": "YourStory"
           }
         ],
@@ -2003,6 +2155,82 @@
             "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
             "published_at": "Thu, 26 Nov 2026 11:09",
             "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Ixana",
+      "slug": "ixana",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "$16M",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-11-30",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 01 Dec 2026 11:33:13)",
+          "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+          "headline": "Ixana raises $16M to power the next generation of AI wearables"
+        }
+      ],
+      "signal": {
+        "company": "ixana",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-11-30",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+            "title": "Ixana raises $16M to power the next generation of AI wearables",
+            "published_at": "Tue, 01 Dec 2026 11:33:13",
+            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -2096,12 +2324,100 @@
     {
       "company": "Ripik.ai",
       "slug": "ripik-ai",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Series B",
+      "maturity": "",
+      "sectors": [],
+      "sector": "Aero / EV / Hardware",
+      "vc_backers": "$14Mn",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-11-30",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Mon, 30 Nov 2026 11:35)",
+          "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "headline": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital"
+        },
+        {
+          "label": "YourStory (Mon, 30 Nov 2026 07:09)",
+          "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
+          "headline": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital"
+        }
+      ],
+      "signal": {
+        "company": "ripik-ai",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-11-30",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+            "published_at": "Mon, 30 Nov 2026 11:35",
+            "outlet": "Entrackr"
+          },
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
+            "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+            "published_at": "Mon, 30 Nov 2026 07:09",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "SoketAI",
+      "slug": "soketai",
       "ecosystem": "News Radar (YourStory)",
-      "stage": "Reported in News",
+      "stage": "seed",
       "maturity": "",
       "sectors": [],
       "sector": "AI / Agents & Infra",
-      "vc_backers": "$14M",
+      "vc_backers": "$27M",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-11-30",
@@ -2136,18 +2452,13 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Mon, 30 Nov 2026 07:09:46)",
-          "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
-          "headline": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital"
-        },
-        {
-          "label": "Entrackr (Mon, 30 Nov 2026 11:35)",
-          "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
-          "headline": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital"
+          "label": "YourStory (Tue, 01 Dec 2026 09:41:45)",
+          "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+          "headline": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission"
         }
       ],
       "signal": {
-        "company": "ripik-ai",
+        "company": "soketai",
         "type": "pre_ats_window",
         "state": "active",
         "first_seen": "2026-11-30",
@@ -2156,17 +2467,10 @@
         "evidence": [
           {
             "kind": "news",
-            "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
-            "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
-            "published_at": "Mon, 30 Nov 2026 07:09:46",
+            "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+            "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+            "published_at": "Tue, 01 Dec 2026 09:41:45",
             "outlet": "YourStory"
-          },
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
-            "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
-            "published_at": "Mon, 30 Nov 2026 11:35",
-            "outlet": "Entrackr"
           }
         ],
         "confidence": "low",
@@ -12384,10 +12688,10 @@
     },
     {
       "source": "YourStory",
-      "title": "Building trust in every connection: How AI is making real-time digital interactions safer in India",
-      "link": "https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india",
-      "published": "Mon, 30 Nov 2026 10:44:22",
-      "summary": "Building trust in every connection: How AI is making real-time digital interactions safer in India As scams become harder to recognise, technology platforms are combining automated detection, human review, and user awareness to make digital interactions safer.",
+      "title": "When should startups buy health insurance for employees? A founder's guide",
+      "link": "https://yourstory.com/2026/11/when-should-startups-buy-health-insurance-employees-founders-guide",
+      "published": "Tue, 01 Dec 2026 09:52:43",
+      "summary": "From minimum team size and family coverage to waiting periods and onboarding new hires, here's what founders should check before choosing a group health insurance plan. A startup can buy health cover for its team once it meets the insurer's minimum group size,",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -12397,10 +12701,49 @@
     },
     {
       "source": "YourStory",
-      "title": "7 Ways to save money without giving up your favourite things",
-      "link": "https://yourstory.com/2026/11/7-ways-to-save-money-without-giving-up-your-favourite-things",
-      "published": "Mon, 30 Nov 2026 13:22:25",
-      "summary": "Discover seven practical ways to save money while enjoying your favourite things, from setting spending limits to cutting hidden expenses.",
+      "title": "From analytics to autonomy: How enterprises can let AI act without losing control",
+      "link": "https://yourstory.com/2026/12/from-analytics-autonomy-how-enterprises-can-let-ai-act-without-losing-control",
+      "published": "Tue, 01 Dec 2026 04:46:23",
+      "summary": "At TechSparks 2026, EY GDS’ Rajeshwari Sinha explained where autonomy is gaining ground, when humans must stay in the loop, and what founders should build for. Gayatri Guha - YourStory Enterprise analytics historically focused on explaining past events and for",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Startup news and updates: daily roundup (December 01, 2026)",
+      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-01-2026",
+      "published": "Tue, 01 Dec 2026 08:08:28",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 01, 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "HireForCare: How two fathers built a special-needs care startup",
+      "link": "https://yourstory.com/2026/12/hireforcare-how-two-fathers-built-a-special-needs-care-startup",
+      "published": "Tue, 01 Dec 2026 11:08:29",
+      "summary": "Founded by Rajat Vij and Ram Niwas, HireForCare connects families with specialised caregivers and therapists. After appearing on Shark Tank India Season 4, the startup expanded its services with physical therapy centres in Noida and Gurugram.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "Shark Tank",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Why December makes people rethink their lives and priorities",
+      "link": "https://yourstory.com/2026/11/why-december-makes-people-rethink-their-lives-and-priorities",
+      "published": "Tue, 01 Dec 2026 11:30:00",
+      "summary": "Discover why December encourages people to reflect on their lives, reassess priorities, revisit goals and think about the changes they want.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -12410,10 +12753,10 @@
     },
     {
       "source": "YourStory",
-      "title": "Why people are choosing simple lives over constant consumption",
-      "link": "https://yourstory.com/2026/11/why-people-are-choosing-simple-lives-over-constant-consumption",
-      "published": "Mon, 30 Nov 2026 13:34:19",
-      "summary": "Explore why more people are embracing simpler lifestyles, mindful spending and intentional choices over constant shopping and material possessions.",
+      "title": "5 Books you must add to your December reading list",
+      "link": "https://yourstory.com/2026/11/5-books-you-must-add-to-your-december-reading-list",
+      "published": "Tue, 01 Dec 2026 12:00:00",
+      "summary": "Looking for your next December read? Explore five memorable books across fiction, non-fiction and personal growth to add to your reading list.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -12423,49 +12766,10 @@
     },
     {
       "source": "YourStory",
-      "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
-      "link": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
-      "published": "Sun, 29 Nov 2026 14:07:51",
-      "summary": "India's device market is seeing a price divide, with memory-intensive products such as smartphones, laptops and tablets becoming costlier amid a global memory shortage, while earbuds, wearables and home appliances continue to get cheaper, a Techarc report find",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "US medtech major Intuitive picks TN for first India manufacturing unit, to invest over Rs 820 cr",
-      "link": "https://yourstory.com/2026/11/us-medtech-major-intuitive-picks-tn-first-india-manufacturing-unit",
-      "published": "Mon, 30 Nov 2026 12:39:41",
-      "summary": "The project is expected to generate high-value employment opportunities in specialised fields such as robotics, precision engineering and advanced medical device manufacturing.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 820 cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (November 30, 2026)",
-      "link": "https://yourstory.com/2026/11/startup-news-and-updates-daily-roundup-november-30-2026",
-      "published": "Mon, 30 Nov 2026 08:20:44",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Monday, November 30, 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
-      "link": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-",
-      "published": "Sun, 29 Nov 2026 12:17:12",
-      "summary": "BII evaluates around 1,000 startups a year and invests in a select few. It writes initial cheques of $5-15 million in early-growth businesses whose product and model are established.",
+      "title": "Legal developments in 2026 that improve women’s lives; Tata vs Tata: Who’s winning?",
+      "link": "https://yourstory.com/2026/11/legal-developments-in-2026-that-improve-womens-lives-tata-vs-tata-whos-winning",
+      "published": "Tue, 01 Dec 2026 02:00:00",
+      "summary": "On January 30, the Supreme Court directed the Union government, states and union territories to ensure girls have access to free sanitary napkins and adequate menstrual hygiene facilities in schools.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -12475,119 +12779,80 @@
     },
     {
       "source": "YourStory",
-      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
-      "link": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise",
-      "published": "Sun, 29 Nov 2026 13:57:56",
-      "summary": "Greaves Electric Mobility is exploring additional manufacturing capacity for its Ampere electric two-wheeler business as it targets higher sales and a double-digit market share over the next two years.",
+      "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+      "link": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
+      "published": "Tue, 01 Dec 2026 04:42:23",
+      "summary": "The Gurugram-based startup said it will use the fresh capital to expand into construction finance and business loans, develop affordable loan products with lenders, strengthen its AI-led operations and enter five new cities by FY28.",
+      "categories": [],
+      "company_hint": "Ambak",
+      "amount_label": "$15M",
+      "round_stage": "Series A",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Zero21 seeks to scale from auto-rickshaw retrofits to electric bus conversions",
+      "link": "https://yourstory.com/2026/11/zero21-scale-from-auto-rickshaw-retrofits-electric-bus-conversions",
+      "published": "Tue, 01 Dec 2026 01:45:00",
+      "summary": "From converting existing auto-rickshaws to expanding into electric bus and truck retrofits, Hyderabad-based Zero21 wants to build a broader presence in the evolving electric mobility sector.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Expansion / M&A",
+      "event_type": "Ecosystem Signal",
       "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
-      "title": "Villgro, Cisco join hands to deploy climate-tech solutions in Maharasthra",
-      "link": "https://yourstory.com/2026/11/villgro-cisco-join-hands-deploy-climate-tech-solutions-maharasthra",
-      "published": "Mon, 30 Nov 2026 09:38:19",
-      "summary": "Villgro and Cisco's 40 Communities initiative have launched the third edition of TVARAN 3.0 to help climate-tech startups validate and deploy solutions for urban waste and water management across Mumbai, Thane and Mira-Bhayandar.",
+      "title": "Startup India Fund of Funds 2.0 to be anchor investor in Capria Ventures Rs 800 Cr Fund III",
+      "link": "https://yourstory.com/2026/12/startup-india-fund-of-funds-20-to-be-anchor-investor-in-capria-ventures-rs-800-cr-fund-iii",
+      "published": "Tue, 01 Dec 2026 08:00:20",
+      "summary": "Capria Ventures has already invested in 9 AI led deeptech startups as it aims to back companies that have an impact on core sectors of the economy.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs 800 Cr",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Kolkata records 50% rise in data centre pipeline",
-      "link": "https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-",
-      "published": "Sun, 29 Nov 2026 12:13:02",
-      "summary": "The number of proposed data centre facilities in Kolkata increased to three in Q3 2026 from two in 2025.",
+      "title": "Ixana raises $16M to power the next generation of AI wearables",
+      "link": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+      "published": "Tue, 01 Dec 2026 11:33:13",
+      "summary": "The semiconductor startup is developing low-energy wireless chips that enable continuous data transfer between AI wearables and smartphones.",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "IKEA aims to double production in India in next 5 years; increase furniture manufacturing",
-      "link": "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing",
-      "published": "Sun, 29 Nov 2026 12:10:41",
-      "summary": "IKEA, which works with around 70 production partners in India, currently sources products worth about 400 million euros annually from the country.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Two directors resign from Meesho board",
-      "link": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board",
-      "published": "Mon, 30 Nov 2026 11:15:47",
-      "summary": "The reasons for the resignation of two directors - Rohit Bhagat and Mohit Bhatnagar, are personal in nature and to avoid any conflict of interest.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Tata Sons board backs listing amid Tata Trusts opposition",
-      "link": "https://yourstory.com/2026/11/tata-sons-board-backs-listing-amid-tata-trusts-opposition",
-      "published": "Mon, 30 Nov 2026 12:53:20",
-      "summary": "A majority of the Tata Sons board voted in favour of a public listing, despite opposition from Noel Tata, chairman of Tata Trusts.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
-      "link": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
-      "published": "Mon, 30 Nov 2026 07:09:46",
-      "summary": "Ripik.ai will use the fresh capital to strengthen its proprietary Vision AI models, extend the platform beyond vision into a comprehensive Asset Command Center spanning digital twins and robotics, and expand its customer base across India and international mar",
-      "categories": [],
-      "company_hint": "Ripik.ai",
-      "amount_label": "$14M",
+      "company_hint": "Ixana",
+      "amount_label": "$16M",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "AI app builder Rocket.new to shut down on December 31",
-      "link": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
-      "published": "Sun, 29 Nov 2026 12:05:29",
-      "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platform closes.",
+      "title": "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh",
+      "link": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
+      "published": "Tue, 01 Dec 2026 12:03:38",
+      "summary": "The hardware facility will specialise in integrating complete AI computing systems, including advanced processors, cooling and networking technologies.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "$25.2 million",
+      "amount_label": "",
       "round_stage": "",
-      "event_type": "Layoff / Caution",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years",
-      "link": "https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production",
-      "published": "Mon, 30 Nov 2026 03:22:56",
-      "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the platform closes.",
+      "title": "Pakistan asks Netflix to suspend Indian content after New Delhi's streaming curbs",
+      "link": "https://yourstory.com/2026/12/pakistan-asks-netflix-suspend-indian-content-new-delhi-streaming-curbs",
+      "published": "Tue, 01 Dec 2026 12:08:29",
+      "summary": "Pakistan's telecom regulator has given Netflix three working days to explain restrictions on Pakistani titles in India and outline its next steps.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "$25.2 million",
+      "amount_label": "",
       "round_stage": "",
-      "event_type": "Layoff / Caution",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -12605,29 +12870,68 @@
     },
     {
       "source": "YourStory",
-      "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-      "link": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
-      "published": "Mon, 30 Nov 2026 05:06:28",
-      "summary": "Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities.",
+      "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+      "link": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+      "published": "Tue, 01 Dec 2026 09:41:45",
+      "summary": "SoketAI launched its open weight model EKA-1, a 26 billion parameter foundation model that has the ability to understand over 100 languages, including Indian, global and programming languages.",
       "categories": [],
-      "company_hint": "Astrobase Space Technologies",
-      "amount_label": "$75M",
-      "round_stage": "Series A",
+      "company_hint": "SoketAI",
+      "amount_label": "$27M",
+      "round_stage": "seed",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Cars24 unveils 32 AI systems as it pushes to become AI-native",
-      "link": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native",
-      "published": "Mon, 30 Nov 2026 12:36:25",
-      "summary": "At its Frontier ‘26 summit, Cars24 unveiled 32 AI systems spanning customer-facing agents, enterprise software and specialised models, as it accelerates its push to become an AI-native enterprise.",
+      "title": "BlackRock buys 0.67% stake in Shadowfax for Rs 123 crore",
+      "link": "https://yourstory.com/2026/12/-blackrock-buys-067-stake-in-shadowfax-for-rs-123-crore",
+      "published": "Tue, 01 Dec 2026 12:06:22",
+      "summary": "The transaction was executed at an average price of Rs 311.58 per share, taking the deal size to Rs 123.38 crore, according to bulk deal data.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "rs24",
+      "amount_label": "Rs 123 crore",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Exovolt Energy acquires majority stake in Austrian-based my-PV",
+      "link": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+      "published": "Tue, 01 Dec 2026 09:10:01",
+      "summary": "Through its European operations, Exovolt will be able to offer the market additional products and services, such as energy management and battery energy solutions.",
+      "categories": [],
+      "company_hint": "Exovolt Energy",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "EV, Climate & Deeptech"
+    },
+    {
+      "source": "YourStory",
+      "title": "Amazon to shut down India Kindle Store; Indian buyers to use Amazon.com without UPI support",
+      "link": "https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support",
+      "published": "Tue, 01 Dec 2026 11:59:57",
+      "summary": "Customers will be able to pay on Amazon.com or directly on their Kindle device using a credit or debit card enabled for international payments, or an Amazon.com gift card.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Layoff / Caution",
+      "sector": "Fintech & Payments"
+    },
+    {
+      "source": "YourStory",
+      "title": "Ola Electric slips out of top 5 in November EV sales; Greaves grabs its spot",
+      "link": "https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november",
+      "published": "Tue, 01 Dec 2026 07:35:58",
+      "summary": "Ola Electric fell to the sixth place in electric two-wheeler registrations in November. Greaves Electric Mobility entered the top five, while Bajaj Auto narrowed the gap with market leader TVS Motor.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "Entrackr",

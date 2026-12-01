@@ -625,17 +625,17 @@
   {
     "date": "2026-11-30",
     "summary": {
-      "total_entities_analyzed": 148,
+      "total_entities_analyzed": 152,
       "total_live_open_roles": 398,
-      "expansion_wave_count": 13,
-      "pre_ats_window_count": 5,
+      "expansion_wave_count": 14,
+      "pre_ats_window_count": 8,
       "pre_ipo_count": 1,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 13,
+        "Expansion Wave": 14,
         "Pre-IPO / Liquidity Track": 1,
-        "Pre-ATS Cold-Pitch Window": 5,
+        "Pre-ATS Cold-Pitch Window": 8,
         "Steady Selective Hiring": 9,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
@@ -708,8 +708,18 @@
         "open_roles": 5,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Exovolt Energy": {
+        "status": "Expansion Wave",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Battery Smart": {
         "status": "Pre-IPO / Liquidity Track",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Ambak": {
+        "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
@@ -728,12 +738,22 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Ixana": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Namma Yatri": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Ripik.ai": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "SoketAI": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -1219,26 +1239,6 @@
         "risk": "Insufficient data"
       },
       "PensionBox": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Perfora (Shark Tank S2)": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Philocaly": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Prime Investor": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "PrimeVault": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

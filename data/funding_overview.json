@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T20:33:45Z",
+  "generated_at": "2026-12-01T12:28:15Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 148,
+    "total_startups": 152,
     "total_open_roles": 398,
     "by_maturity": [
       {
@@ -16,17 +16,22 @@
         "open_roles": 205
       },
       {
-        "maturity": "series_a",
-        "startups": 3,
+        "maturity": "seed",
+        "startups": 5,
         "open_roles": 0
       },
       {
-        "maturity": "seed",
-        "startups": 3,
+        "maturity": "series_a",
+        "startups": 4,
         "open_roles": 0
       },
       {
         "maturity": "pre_ipo",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "maturity": "series_b_plus",
         "startups": 1,
         "open_roles": 0
       },
@@ -39,7 +44,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 107,
+        "startups": 111,
         "open_roles": 378
       },
       {
@@ -100,8 +105,18 @@
         "open_roles": 0
       },
       {
+        "sector": "Aero / EV / Hardware",
+        "startups": 4,
+        "open_roles": 0
+      },
+      {
         "sector": "Fintech, Payments",
         "startups": 4,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / Agents & Infra",
+        "startups": 3,
         "open_roles": 0
       },
       {
@@ -112,16 +127,6 @@
       {
         "sector": "Education",
         "startups": 3,
-        "open_roles": 0
-      },
-      {
-        "sector": "Aero / EV / Hardware",
-        "startups": 2,
-        "open_roles": 0
-      },
-      {
-        "sector": "AI / Agents & Infra",
-        "startups": 2,
         "open_roles": 0
       },
       {
@@ -168,6 +173,11 @@
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 5
+      },
+      {
+        "sector": "EV, Climate & Deeptech",
+        "startups": 1,
+        "open_roles": 0
       },
       {
         "sector": "Mobility / Logistics",
@@ -463,9 +473,9 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 63,
+      "tracked_startups": 65,
       "live_open_roles": 60,
-      "avg_open_roles": 1.0
+      "avg_open_roles": 0.9
     },
     {
       "stage_key": "series_a",
@@ -479,9 +489,9 @@
         "Enterprise AE / Performance Marketing",
         "DevOps / Security Engineer"
       ],
-      "tracked_startups": 17,
+      "tracked_startups": 18,
       "live_open_roles": 164,
-      "avg_open_roles": 9.6
+      "avg_open_roles": 9.1
     },
     {
       "stage_key": "series_b_plus",
@@ -495,7 +505,7 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 67,
+      "tracked_startups": 68,
       "live_open_roles": 174,
       "avg_open_roles": 2.6
     },
@@ -518,113 +528,15 @@
   ],
   "funding_role_predictions": [
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "EV, Climate & Deeptech",
-      "source": "YourStory",
-      "published": "Sun, 29 Nov 2026 14:07:51",
-      "title": "Memory crunch pushes up phone, laptop prices; earbuds, appliances cheaper: Report",
-      "link": "https://yourstory.com/2026/11/memory-crunch-pushes-up-phone-laptop-prices-earbuds-appliances-cheaper-report",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Embedded / Firmware Engineer",
-        "Manufacturing & Supply Ops Lead",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "EV, Climate & Deeptech",
-      "source": "YourStory",
-      "published": "Sun, 29 Nov 2026 13:57:56",
-      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
-      "link": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Embedded / Firmware Engineer",
-        "Manufacturing & Supply Ops Lead",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ripik.ai",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "$14M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 30 Nov 2026 07:09:46",
-      "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
-      "link": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Layoff / Caution",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$25.2 million",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Sun, 29 Nov 2026 12:05:29",
-      "title": "AI app builder Rocket.new to shut down on December 31",
-      "link": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
-      "hiring_window": "Verify Team Scope / Freeze Watch",
-      "predicted_roles": [
-        "Revenue-Critical AE / Retention Lead",
-        "Core Systems Generalist (Verify Budget)",
-        "Finance / Restructuring Ops"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Layoff / Caution",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$25.2 million",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 30 Nov 2026 03:22:56",
-      "title": "Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years",
-      "link": "https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production",
-      "hiring_window": "Verify Team Scope / Freeze Watch",
-      "predicted_roles": [
-        "Revenue-Critical AE / Retention Lead",
-        "Core Systems Generalist (Verify Budget)",
-        "Finance / Restructuring Ops"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Astrobase Space Technologies",
+      "company": "Ambak",
       "event_type": "Funding Round",
       "round_stage": "Series A",
-      "amount_label": "$75M",
+      "amount_label": "$15M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Mon, 30 Nov 2026 05:06:28",
-      "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-      "link": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+      "published": "Tue, 01 Dec 2026 04:42:23",
+      "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+      "link": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
@@ -633,6 +545,85 @@
         "First GTM / Founder's Office"
       ],
       "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ixana",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "$16M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 01 Dec 2026 11:33:13",
+      "title": "Ixana raises $16M to power the next generation of AI wearables",
+      "link": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "SoketAI",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$27M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 01 Dec 2026 09:41:45",
+      "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+      "link": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Exovolt Energy",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Reported in News",
+      "amount_label": "",
+      "sector": "EV, Climate & Deeptech",
+      "source": "YourStory",
+      "published": "Tue, 01 Dec 2026 09:10:01",
+      "title": "Exovolt Energy acquires majority stake in Austrian-based my-PV",
+      "link": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "Fintech & Payments",
+      "source": "YourStory",
+      "published": "Tue, 01 Dec 2026 11:59:57",
+      "title": "Amazon to shut down India Kindle Store; Indian buyers to use Amazon.com without UPI support",
+      "link": "https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -667,10 +658,10 @@
       "link": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "tracked_in_ats": true,
       "career_url": ""
