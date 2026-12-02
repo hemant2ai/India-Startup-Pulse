@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-01T12:28:15Z",
+  "generated_at": "2026-12-02T13:19:56Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 398,
-  "history_events_tracked": 406,
+  "total_live_jobs": 402,
+  "history_events_tracked": 415,
   "monthly_history": [
-    {
-      "month": "2025-10",
-      "new_jobs": 1,
-      "mom_pct": null
-    },
     {
       "month": "2025-11",
       "new_jobs": 4,
-      "mom_pct": 300.0
+      "mom_pct": null
     },
     {
       "month": "2025-12",
@@ -46,13 +41,13 @@
     },
     {
       "month": "2026-06",
-      "new_jobs": 21,
-      "mom_pct": 5.0
+      "new_jobs": 20,
+      "mom_pct": 0.0
     },
     {
       "month": "2026-07",
       "new_jobs": 13,
-      "mom_pct": -38.1
+      "mom_pct": -35.0
     },
     {
       "month": "2026-08",
@@ -73,25 +68,30 @@
       "month": "2026-11",
       "new_jobs": 147,
       "mom_pct": 122.7
+    },
+    {
+      "month": "2026-12",
+      "new_jobs": 10,
+      "mom_pct": -93.2
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
-      "count": 119,
+      "count": 120,
       "share_pct": 29.9,
       "sample_companies": [
+        "Bureau",
         "Sarvam AI",
         "DevRev",
         "TrueFoundry",
-        "Plane",
-        "Bolna AI"
+        "Plane"
       ]
     },
     {
       "role_track": "GTM & Growth",
       "count": 92,
-      "share_pct": 23.1,
+      "share_pct": 22.9,
       "sample_companies": [
         "Sarvam AI",
         "Bureau",
@@ -102,8 +102,8 @@
     },
     {
       "role_track": "Systems & Infra",
-      "count": 54,
-      "share_pct": 13.6,
+      "count": 55,
+      "share_pct": 13.7,
       "sample_companies": [
         "Rivia.AI",
         "Cardboard",
@@ -114,8 +114,8 @@
     },
     {
       "role_track": "Operations & People",
-      "count": 43,
-      "share_pct": 10.8,
+      "count": 45,
+      "share_pct": 11.2,
       "sample_companies": [
         "Bolna AI",
         "Composio",
@@ -126,8 +126,8 @@
     },
     {
       "role_track": "Product Management",
-      "count": 25,
-      "share_pct": 6.3,
+      "count": 24,
+      "share_pct": 6.0,
       "sample_companies": [
         "Sarvam AI",
         "Bolna AI",
@@ -139,7 +139,7 @@
     {
       "role_track": "AI / ML & Agents",
       "count": 23,
-      "share_pct": 5.8,
+      "share_pct": 5.7,
       "sample_companies": [
         "Rivia.AI",
         "Cardboard",
@@ -151,7 +151,7 @@
     {
       "role_track": "Product & Full-Stack",
       "count": 19,
-      "share_pct": 4.8,
+      "share_pct": 4.7,
       "sample_companies": [
         "Cardboard",
         "Rivia.AI",
@@ -163,7 +163,7 @@
     {
       "role_track": "D2C & Marketplace Ops",
       "count": 13,
-      "share_pct": 3.3,
+      "share_pct": 3.2,
       "sample_companies": [
         "Slice",
         "Snitch (Shark Tank S2)",
@@ -174,8 +174,8 @@
     },
     {
       "role_track": "Design & UX",
-      "count": 9,
-      "share_pct": 2.3,
+      "count": 10,
+      "share_pct": 2.5,
       "sample_companies": [
         "TartanHQ",
         "Plane",
@@ -187,7 +187,7 @@
     {
       "role_track": "Founding Engineer",
       "count": 1,
-      "share_pct": 0.3,
+      "share_pct": 0.2,
       "sample_companies": [
         "Cardboard"
       ]
@@ -197,18 +197,24 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 179,
-      "share_pct": 45.0,
+      "role_count": 182,
+      "share_pct": 45.3,
       "dominant_stage": "Series A / B",
       "companies": [
+        "Bureau",
         "Sarvam AI",
         "Bolna AI",
         "DevRev",
         "TrueFoundry",
-        "Plane",
-        "Composio"
+        "Plane"
       ],
       "sample_roles": [
+        {
+          "company": "Bureau",
+          "title": "Lead",
+          "url": "https://jobs.ashbyhq.com/bureau/43aa2243-f8b5-4c0f-8d02-07b2b0e8bfea",
+          "city": "Bengaluru"
+        },
         {
           "company": "Sarvam AI",
           "title": "Client Representative - BFSI",
@@ -238,12 +244,6 @@
           "title": "Deployment Strategist I (DS-1)",
           "url": "https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863",
           "city": "Mumbai"
-        },
-        {
-          "company": "Sarvam AI",
-          "title": "Deployment Strategist II (DS-2)",
-          "url": "https://jobs.ashbyhq.com/sarvam/0e02db36-768a-4d16-9a54-a8eee10eb2c1",
-          "city": "Mumbai"
         }
       ]
     },
@@ -251,7 +251,7 @@
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
       "role_count": 98,
-      "share_pct": 24.6,
+      "share_pct": 24.4,
       "dominant_stage": "Series A / B",
       "companies": [
         "Sarvam AI",
@@ -262,6 +262,12 @@
         "Rivia.AI"
       ],
       "sample_roles": [
+        {
+          "company": "Sarvam AI",
+          "title": "Agent Solutions Lead",
+          "url": "https://jobs.ashbyhq.com/sarvam/de6cc1ef-2adb-4629-b100-1a78cdf4e6ea",
+          "city": "Bengaluru"
+        },
         {
           "company": "Sarvam AI",
           "title": "Product Marketing Manager (Health & Education)",
@@ -291,20 +297,14 @@
           "title": "Enterprise Sales Manager",
           "url": "https://tartanhq.keka.com/careers/jobdetails/98484",
           "city": "Delhi NCR"
-        },
-        {
-          "company": "SigNoz",
-          "title": "Product Manager, Open Source Growth",
-          "url": "https://jobs.ashbyhq.com/SigNoz/aa9c8222-2660-4318-9940-d0b9823d8d91",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 57,
-      "share_pct": 14.3,
+      "role_count": 58,
+      "share_pct": 14.4,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rivia.AI",
@@ -354,10 +354,63 @@
       ]
     },
     {
+      "skill": "Finance, Legal, People & Hiring",
+      "short_tag": "G&A / Legal",
+      "role_count": 47,
+      "share_pct": 11.7,
+      "dominant_stage": "Growth / Scaleup / Late",
+      "companies": [
+        "Bolna AI",
+        "Composio",
+        "Sarvam AI",
+        "FamPay",
+        "Bureau",
+        "Smallest.ai"
+      ],
+      "sample_roles": [
+        {
+          "company": "Bolna AI",
+          "title": "IT & Compliance  Operations",
+          "url": "https://jobs.ashbyhq.com/bolna/2ceb7349-ccd0-46b8-957c-03321846cf59",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Composio",
+          "title": "Recruiting Coordinator",
+          "url": "https://jobs.ashbyhq.com/composio/d8a65f6f-9efa-484b-9c53-a338d9dced6a",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Sarvam AI",
+          "title": "People Partner",
+          "url": "https://jobs.ashbyhq.com/sarvam/12fddb90-b98a-44bd-b9a0-76d679391618",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "FamPay",
+          "title": "People Operations Associate",
+          "url": "https://jobs.lever.co/fampay/a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "FamPay",
+          "title": "People Operations Intern",
+          "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bureau",
+          "title": "Finance Associate",
+          "url": "https://jobs.ashbyhq.com/bureau/a2b4133f-6974-4353-9fcd-476c8734dc48",
+          "city": "Bengaluru"
+        }
+      ]
+    },
+    {
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
-      "role_count": 48,
-      "share_pct": 12.1,
+      "role_count": 46,
+      "share_pct": 11.4,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Cardboard",
@@ -407,71 +460,18 @@
       ]
     },
     {
-      "skill": "Finance, Legal, People & Hiring",
-      "short_tag": "G&A / Legal",
-      "role_count": 45,
-      "share_pct": 11.3,
-      "dominant_stage": "Series A / B",
-      "companies": [
-        "Bolna AI",
-        "Composio",
-        "Sarvam AI",
-        "FamPay",
-        "Bureau",
-        "Smallest.ai"
-      ],
-      "sample_roles": [
-        {
-          "company": "Bolna AI",
-          "title": "IT & Compliance  Operations",
-          "url": "https://jobs.ashbyhq.com/bolna/2ceb7349-ccd0-46b8-957c-03321846cf59",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Composio",
-          "title": "Recruiting Coordinator",
-          "url": "https://jobs.ashbyhq.com/composio/d8a65f6f-9efa-484b-9c53-a338d9dced6a",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Sarvam AI",
-          "title": "People Partner",
-          "url": "https://jobs.ashbyhq.com/sarvam/12fddb90-b98a-44bd-b9a0-76d679391618",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "FamPay",
-          "title": "People Operations Associate",
-          "url": "https://jobs.lever.co/fampay/a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "FamPay",
-          "title": "People Operations Intern",
-          "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bureau",
-          "title": "Finance Associate",
-          "url": "https://jobs.ashbyhq.com/bureau/a2b4133f-6974-4353-9fcd-476c8734dc48",
-          "city": "Bengaluru"
-        }
-      ]
-    },
-    {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 31,
-      "share_pct": 7.8,
+      "role_count": 32,
+      "share_pct": 8.0,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rivia.AI",
         "Cardboard",
+        "Sarvam AI",
         "Bolna AI",
         "TrueFoundry",
-        "Bureau",
-        "Composio"
+        "Bureau"
       ],
       "sample_roles": [
         {
@@ -484,6 +484,12 @@
           "company": "Cardboard",
           "title": "Senior Applied ML Engineer, Evals & Data",
           "url": "https://jobs.ashbyhq.com/cardboard/2aa3c489-f09e-4b92-b338-67dc86feec7d",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Sarvam AI",
+          "title": "Agent Solutions Lead",
+          "url": "https://jobs.ashbyhq.com/sarvam/de6cc1ef-2adb-4629-b100-1a78cdf4e6ea",
           "city": "Bengaluru"
         },
         {
@@ -503,20 +509,14 @@
           "title": "Senior AI/ML Engineer — LLM & Agent Stack (Customer Facing)",
           "url": "https://app.careerpuck.com/job-board/truefoundry/job/4884548008?gh_jid=4884548008",
           "city": "US / Global Hub"
-        },
-        {
-          "company": "Bureau",
-          "title": "Senior Data Scientist",
-          "url": "https://jobs.ashbyhq.com/bureau/0740872c-d308-4691-aaff-0c0d01cba7be",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
-      "role_count": 22,
-      "share_pct": 5.5,
+      "role_count": 23,
+      "share_pct": 5.7,
       "dominant_stage": "Series A / B",
       "companies": [
         "Cardboard",
@@ -647,33 +647,33 @@
   "seniority_mix": [
     {
       "tier": "Mid-Level / Core IC",
-      "count": 154,
-      "share_pct": 38.7
+      "count": 153,
+      "share_pct": 38.1
     },
     {
       "tier": "Senior / Manager",
-      "count": 139,
-      "share_pct": 34.9
+      "count": 142,
+      "share_pct": 35.3
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 70,
-      "share_pct": 17.6
+      "count": 72,
+      "share_pct": 17.9
     },
     {
       "tier": "Entry / Associate / Intern",
       "count": 35,
-      "share_pct": 8.8
+      "share_pct": 8.7
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 65,
+      "total_roles": 64,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 18
+          "count": 17
         },
         {
           "track": "Systems & Infra",
@@ -691,11 +691,11 @@
     },
     {
       "stage": "Series A / B",
-      "total_roles": 200,
+      "total_roles": 201,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 56
+          "count": 57
         },
         {
           "track": "Generalist / Ops",
@@ -713,22 +713,22 @@
     },
     {
       "stage": "Growth / Scaleup / Late",
-      "total_roles": 133,
+      "total_roles": 137,
       "top_tracks": [
         {
           "track": "Generalist / Ops",
-          "count": 57
+          "count": 58
         },
         {
           "track": "Operations & People",
-          "count": 19
+          "count": 21
         },
         {
           "track": "GTM & Growth",
           "count": 18
         },
         {
-          "track": "Product Management",
+          "track": "Systems & Infra",
           "count": 14
         }
       ]
@@ -737,23 +737,23 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 301,
-      "share_pct": 75.6
+      "count": 309,
+      "share_pct": 76.9
     },
     {
       "city": "Delhi NCR",
-      "count": 35,
-      "share_pct": 8.8
+      "count": 34,
+      "share_pct": 8.5
     },
     {
       "city": "US / Global Hub",
-      "count": 33,
-      "share_pct": 8.3
+      "count": 32,
+      "share_pct": 8.0
     },
     {
       "city": "Mumbai",
-      "count": 14,
-      "share_pct": 3.5
+      "count": 13,
+      "share_pct": 3.2
     },
     {
       "city": "Remote India",
@@ -763,21 +763,16 @@
     {
       "city": "Hyderabad",
       "count": 5,
-      "share_pct": 1.3
-    },
-    {
-      "city": "Chennai",
-      "count": 1,
-      "share_pct": 0.3
+      "share_pct": 1.2
     },
     {
       "city": "Gujarat",
       "count": 1,
-      "share_pct": 0.3
+      "share_pct": 0.2
     }
   ],
   "work_mode_mix": {
-    "Onsite": 377,
+    "Onsite": 381,
     "Remote": 19,
     "Hybrid": 2
   }
