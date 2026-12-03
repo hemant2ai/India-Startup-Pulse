@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T13:19:56Z",
+  "generated_at": "2026-12-03T17:35:00Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 154,
-    "total_open_roles": 402,
+    "total_startups": 164,
+    "total_open_roles": 512,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 76,
-        "open_roles": 187
+        "open_roles": 95
       },
       {
         "maturity": "growth",
@@ -16,8 +16,13 @@
         "open_roles": 205
       },
       {
+        "maturity": "series_b_plus",
+        "startups": 11,
+        "open_roles": 207
+      },
+      {
         "maturity": "seed",
-        "startups": 10,
+        "startups": 11,
         "open_roles": 0
       },
       {
@@ -26,31 +31,26 @@
         "open_roles": 0
       },
       {
-        "maturity": "series_a",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "maturity": "series_b_plus",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
         "maturity": "late_stage",
         "startups": 1,
-        "open_roles": 10
+        "open_roles": 5
       }
     ],
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 113,
-        "open_roles": 383
+        "startups": 76,
+        "open_roles": 399
+      },
+      {
+        "city": "India",
+        "startups": 42,
+        "open_roles": 0
       },
       {
         "city": "Delhi NCR",
-        "startups": 26,
-        "open_roles": 19
+        "startups": 28,
+        "open_roles": 52
       },
       {
         "city": "Mumbai",
@@ -58,22 +58,22 @@
         "open_roles": 0
       },
       {
+        "city": "Hyderabad",
+        "startups": 4,
+        "open_roles": 35
+      },
+      {
+        "city": "Chennai",
+        "startups": 3,
+        "open_roles": 26
+      },
+      {
         "city": "Gujarat",
         "startups": 3,
         "open_roles": 0
       },
       {
-        "city": "Hyderabad",
-        "startups": 3,
-        "open_roles": 0
-      },
-      {
         "city": "Jaipur",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "city": "Chennai",
         "startups": 1,
         "open_roles": 0
       },
@@ -85,19 +85,14 @@
     ],
     "by_sector": [
       {
-        "sector": "Fintech / Climate / Health",
-        "startups": 38,
+        "sector": "Fintech",
+        "startups": 42,
         "open_roles": 0
       },
       {
         "sector": "AI / Fintech / SaaS",
-        "startups": 18,
-        "open_roles": 333
-      },
-      {
-        "sector": "Fintech",
-        "startups": 7,
-        "open_roles": 0
+        "startups": 27,
+        "open_roles": 408
       },
       {
         "sector": "B2B",
@@ -105,7 +100,7 @@
         "open_roles": 0
       },
       {
-        "sector": "Aero / EV / Hardware",
+        "sector": "Indian Tech Startup",
         "startups": 4,
         "open_roles": 0
       },
@@ -115,14 +110,9 @@
         "open_roles": 0
       },
       {
-        "sector": "AI / SaaS",
+        "sector": "AI / Agents & Infra",
         "startups": 3,
         "open_roles": 0
-      },
-      {
-        "sector": "Healthcare, Consumer Health and Wellness",
-        "startups": 3,
-        "open_roles": 2
       },
       {
         "sector": "Education",
@@ -130,12 +120,12 @@
         "open_roles": 0
       },
       {
-        "sector": "AI / Agents & Infra",
-        "startups": 2,
+        "sector": "Healthcare, Consumer Health and Wellness",
+        "startups": 3,
         "open_roles": 0
       },
       {
-        "sector": "Indian Tech Startup",
+        "sector": "AI / SaaS",
         "startups": 2,
         "open_roles": 0
       },
@@ -172,7 +162,12 @@
       {
         "sector": "D2C Fashion Tech",
         "startups": 1,
-        "open_roles": 37
+        "open_roles": 35
+      },
+      {
+        "sector": "Regional OTT Tech",
+        "startups": 1,
+        "open_roles": 20
       },
       {
         "sector": "D2C Nutrition",
@@ -180,14 +175,44 @@
         "open_roles": 15
       },
       {
+        "sector": "EdFin / Fee Payments",
+        "startups": 1,
+        "open_roles": 9
+      },
+      {
+        "sector": "B2B Procurement SaaS",
+        "startups": 1,
+        "open_roles": 9
+      },
+      {
+        "sector": "Digital Banking / Fintech",
+        "startups": 1,
+        "open_roles": 8
+      },
+      {
+        "sector": "WealthTech SaaS",
+        "startups": 1,
+        "open_roles": 4
+      },
+      {
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 4
       },
       {
-        "sector": "B2B, Marketing",
+        "sector": "Mobility / Logistics",
         "startups": 1,
-        "open_roles": 11
+        "open_roles": 0
+      },
+      {
+        "sector": "Aero / EV / Hardware",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "HealthTech / MedTech",
+        "startups": 1,
+        "open_roles": 0
       },
       {
         "sector": "HealthTech",
@@ -345,11 +370,6 @@
         "open_roles": 0
       },
       {
-        "sector": "Digital Banking / Fintech",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
         "sector": "Industrials, Aviation and Space",
         "startups": 1,
         "open_roles": 0
@@ -385,6 +405,11 @@
         "open_roles": 0
       },
       {
+        "sector": "B2B, Marketing",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
         "sector": "B2B SaaS / AI",
         "startups": 1,
         "open_roles": 0
@@ -411,11 +436,6 @@
       },
       {
         "sector": "Security Compliance SaaS",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "Regional OTT Tech",
         "startups": 1,
         "open_roles": 0
       },
@@ -473,9 +493,9 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 70,
-      "live_open_roles": 60,
-      "avg_open_roles": 0.9
+      "tracked_startups": 106,
+      "live_open_roles": 22,
+      "avg_open_roles": 0.2
     },
     {
       "stage_key": "series_a",
@@ -489,9 +509,9 @@
         "Enterprise AE / Performance Marketing",
         "DevOps / Security Engineer"
       ],
-      "tracked_startups": 15,
-      "live_open_roles": 164,
-      "avg_open_roles": 10.9
+      "tracked_startups": 16,
+      "live_open_roles": 156,
+      "avg_open_roles": 9.8
     },
     {
       "stage_key": "series_b_plus",
@@ -505,9 +525,9 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 68,
-      "live_open_roles": 178,
-      "avg_open_roles": 2.6
+      "tracked_startups": 41,
+      "live_open_roles": 334,
+      "avg_open_roles": 8.1
     },
     {
       "stage_key": "pre_ipo",
@@ -529,18 +549,38 @@
   "funding_role_predictions": [
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "Healthtech & Bio",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 2",
+      "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 02 Dec 2026 07:05:42",
-      "title": "India’s next productivity gap is on the court. A sports policy for the 35-to-60 workforce can help close it.",
-      "link": "https://yourstory.com/2026/12/india-productivity-gap-sports-policy-for-35-to-60-workforce-can-close-it",
+      "published": "Thu, 03 Dec 2026 10:59:02",
+      "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+      "link": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Clinical / Regulatory Ops Lead",
-        "Data & Integrations Engineer",
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 03 Dec 2026 03:47:39",
+      "title": "How Warren Buffett turned patience into billions; Akasa Air lines up two new global investors",
+      "link": "https://yourstory.com/2026/12/warren-buffett-patience-billions-akasa-air-two-new-global-investors",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
         "Staff Software / Data Platform Engineer",
         "VP / Head of Sales & Revenue"
       ],
@@ -548,35 +588,195 @@
       "career_url": ""
     },
     {
-      "company": "HandyPanda",
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "Rs 7.5 Cr",
-      "sector": "AI / Agents & Infra",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Wed, 02 Dec 2026 13:08:12",
-      "title": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund",
-      "link": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund",
+      "published": "Thu, 03 Dec 2026 00:45:00",
+      "title": "Keralam CM asks entrepreneurs what’s holding them back. Founders have answers",
+      "link": "https://yourstory.com/2026/12/keralam-cm-entrepreneurs-whats-holding-them-back-founders-answers",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
-      "company": "Physicswallah to",
-      "event_type": "Expansion / M&A",
+      "company": "Akasa Air to",
+      "event_type": "Funding Round",
       "round_stage": "Reported in News",
-      "amount_label": "Rs 60 Cr",
+      "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 02 Dec 2026 06:01:10",
-      "title": "Physicswallah to acquire 30% stake in College Vidya for Rs 60 Cr, 51% in TeamLease Edtech for 74.14 Cr",
-      "link": "https://yourstory.com/2026/12/physicswallah-to-acquire-30-stake-college-vidya-rs-60-cr-51-teamlease-edtech-741-cr",
+      "published": "Wed, 02 Dec 2026 14:55:02",
+      "title": "Akasa Air to raise funds from two global investors",
+      "link": "https://yourstory.com/2026/12/akasa-air-to-raise-funds-from-two-global-investors",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Inflexor Ventures",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 1",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Wed, 02 Dec 2026 15:17:52",
+      "title": "Inflexor Ventures secures commitment from AIIB for its Rs 1,250 Cr Fund III",
+      "link": "https://yourstory.com/2026/12/inflexor-ventures-secures-commitment-aiib-rs-1250-cr-fund-iii",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "FarMart",
+      "event_type": "Funding Round",
+      "round_stage": "Series C",
+      "amount_label": "$35M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 03 Dec 2026 00:30:00",
+      "title": "FarMart raises $35M in Series C led by overseas impact funds",
+      "link": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Secret Alchemist",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "$6Mn",
+      "sector": "D2C / Retail",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 15:38",
+      "title": "Secret Alchemist raises $6 Mn in fresh funding round",
+      "link": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Baaz",
+      "event_type": "Funding Round",
+      "round_stage": "Series B",
+      "amount_label": "$5Mn",
+      "sector": "Mobility / Logistics",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 13:26",
+      "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
+      "link": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "EzStays",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "$2Mn",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 12:08",
+      "title": "EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
+      "link": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "VedaNova",
+      "event_type": "Funding Round",
+      "round_stage": "Pre-Seed",
+      "amount_label": "$200K",
+      "sector": "HealthTech / MedTech",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 11:51",
+      "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
+      "link": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Rangsons Aerospace",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs170Cr",
+      "sector": "Aero / EV / Hardware",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 10:58",
+      "title": "Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+      "link": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Inflexor Ventures",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs1",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 10:55",
+      "title": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",
+      "link": "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
@@ -589,42 +789,62 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$6M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 02 Dec 2026 09:03:28",
-      "title": "Actress Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M in funding",
-      "link": "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs463Cr",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Wed, 02 Dec 2026 09:01",
+      "title": "FabHotels IPO: Anupam Mittal set for 44X returns as investors offload Rs 463 Cr via OFS",
+      "link": "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
       "tracked_in_ats": false,
       "career_url": ""
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 02 Dec 2026 06:29:38",
-      "title": "Anthropic, K'taka govt to partner to train students in AI skills, boost citizen services",
-      "link": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs239.6Cr",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Tue, 01 Dec 2026 22:08",
+      "title": "FirstCry-backed Swara Baby Products raises Rs 239.6 Cr from anchor investors ahead of IPO",
+      "link": "https://entrackr.com/news/firstcry-backed-swara-baby-products-raises-rs-2396-cr-from-anchor-investors-ahead-of-ipo-12857741",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "PhysicsWallah to",
+      "event_type": "Acquisition",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs134Cr",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Tue, 01 Dec 2026 21:58",
+      "title": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr",
+      "link": "https://entrackr.com/news/physicswallah-to-acquire-college-vidya-teamlease-edtech-for-rs-134-cr-12857682",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -743,145 +963,6 @@
         "VP / Head of Sales & Revenue",
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ambak",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "$15Mn",
-      "sector": "Indian Tech Startup",
-      "source": "Entrackr",
-      "published": "Tue, 01 Dec 2026 10:03",
-      "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
-      "link": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Marico",
-      "event_type": "Acquisition",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs113.65Cr",
-      "sector": "D2C / Retail",
-      "source": "Entrackr",
-      "published": "Mon, 30 Nov 2026 11:40",
-      "title": "Marico acquires additional 20% stake in Cosmix Wellness for Rs 113.65 Cr",
-      "link": "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ripik.ai",
-      "event_type": "Funding Round",
-      "round_stage": "Series B",
-      "amount_label": "$14Mn",
-      "sector": "Aero / EV / Hardware",
-      "source": "Entrackr",
-      "published": "Mon, 30 Nov 2026 11:35",
-      "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
-      "link": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Astrobase",
-      "event_type": "Funding Round",
-      "round_stage": "Series A",
-      "amount_label": "$75Mn",
-      "sector": "Aero / EV / Hardware",
-      "source": "Entrackr",
-      "published": "Mon, 30 Nov 2026 11:04",
-      "title": "Astrobase raises $75 Mn in Series A led by Peak XV",
-      "link": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Series A",
-      "amount_label": "Rs700Cr",
-      "sector": "Indian Tech Startup",
-      "source": "Entrackr",
-      "published": "Mon, 30 Nov 2026 10:59",
-      "title": "Decoding: PowerUp Money founder retains 19.25% stake after Series A at Rs 700 Cr valuation",
-      "link": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Senior Backend / Infra Engineer",
-        "Product Manager (Core)",
-        "Enterprise AE / Performance Marketing",
-        "DevOps / Security Engineer"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Battery Smart",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "",
-      "sector": "Aero / EV / Hardware",
-      "source": "Entrackr",
-      "published": "Sun, 29 Nov 2026 13:40",
-      "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
-      "link": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance",
-        "Corporate Legal Counsel"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Layoff / Caution",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs52Cr",
-      "sector": "Mobility / Logistics",
-      "source": "Entrackr",
-      "published": "Fri, 27 Nov 2026 21:26",
-      "title": "Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
-      "link": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794",
-      "hiring_window": "Verify Team Scope / Freeze Watch",
-      "predicted_roles": [
-        "Revenue-Critical AE / Retention Lead",
-        "Core Systems Generalist (Verify Budget)",
-        "Finance / Restructuring Ops"
       ],
       "tracked_in_ats": false,
       "career_url": ""
