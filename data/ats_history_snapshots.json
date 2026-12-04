@@ -2495,20 +2495,20 @@
     "date": "2026-12-04",
     "summary": {
       "total_entities_analyzed": 165,
-      "total_live_open_roles": 550,
-      "expansion_wave_count": 24,
+      "total_live_open_roles": 557,
+      "expansion_wave_count": 26,
       "pre_ats_window_count": 7,
       "pre_ipo_count": 2,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 24,
+        "Expansion Wave": 26,
         "Pre-IPO / Liquidity Track": 2,
         "Pre-ATS Cold-Pitch Window": 7,
-        "Steady Selective Hiring": 9,
+        "Steady Selective Hiring": 8,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
-        "Quiet / Unconfirmed ATS": 114
+        "Quiet / Unconfirmed ATS": 113
       }
     },
     "companies": {
@@ -2554,7 +2554,7 @@
       },
       "Dozee": {
         "status": "Expansion Wave",
-        "open_roles": 26,
+        "open_roles": 25,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Unbox Robotics": {
@@ -2570,6 +2570,11 @@
       "STAGE (Shark Tank S2)": {
         "status": "Expansion Wave",
         "open_roles": 20,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Bureau": {
+        "status": "Expansion Wave",
+        "open_roles": 17,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Slurrp Farm": {
@@ -2597,6 +2602,11 @@
         "open_roles": 9,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Headout": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Jodo": {
         "status": "Expansion Wave",
         "open_roles": 9,
@@ -2612,24 +2622,24 @@
         "open_roles": 8,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "AssetPlus": {
+        "status": "Expansion Wave",
+        "open_roles": 6,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Atlan": {
         "status": "Expansion Wave",
         "open_roles": 5,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Headout": {
-        "status": "Expansion Wave",
-        "open_roles": 5,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "AssetPlus": {
-        "status": "Expansion Wave",
-        "open_roles": 4,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "TartanHQ": {
         "status": "Expansion Wave",
         "open_roles": 4,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Zetwerk to": {
+        "status": "Expansion Wave",
+        "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "EzStays": {
@@ -2652,7 +2662,7 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Inflexor Ventures": {
+      "Isomorph": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -2675,11 +2685,6 @@
       "VedaNova": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Bureau": {
-        "status": "Steady Selective Hiring",
-        "open_roles": 15,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Plane": {
@@ -3103,11 +3108,6 @@
         "risk": "Insufficient data"
       },
       "M2P Fintech": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Material Depot": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

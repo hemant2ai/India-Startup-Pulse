@@ -26,7 +26,7 @@
       "id": "meesho:expansion-wave:2026-09-23",
       "url": "https://jobs.lever.co/meesho",
       "title": "[Expansion Wave] Meesho — 35 open roles",
-      "content_text": "Actively expanding (11 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (12 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
       "date_published": "2026-09-23T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -144,8 +144,8 @@
     {
       "id": "dozee:expansion-wave:2026-12-02",
       "url": "https://jobs.lever.co/dozee",
-      "title": "[Expansion Wave] Dozee — 26 open roles",
-      "content_text": "Actively expanding (26 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Dozee — 25 open roles",
+      "content_text": "Actively expanding (25 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -206,6 +206,23 @@
         {
           "url": "https://boards.greenhouse.io/stage",
           "title": "Careers (Shark Tank India)"
+        }
+      ]
+    },
+    {
+      "id": "bureau:expansion-wave:2025-10-24",
+      "url": "https://jobs.ashbyhq.com/bureau",
+      "title": "[Expansion Wave] Bureau — 17 open roles",
+      "content_text": "Actively expanding (4 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2025-10-24T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://jobs.ashbyhq.com/bureau",
+          "title": "Careers (VC / Fintech)"
         }
       ]
     },
@@ -295,6 +312,23 @@
       ]
     },
     {
+      "id": "headout:expansion-wave:2026-12-02",
+      "url": "https://jobs.ashbyhq.com/headout",
+      "title": "[Expansion Wave] Headout — 9 open roles",
+      "content_text": "Actively expanding (9 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://jobs.ashbyhq.com/headout",
+          "title": "Careers (VC Backed)"
+        }
+      ]
+    },
+    {
       "id": "jodo:expansion-wave:2026-12-02",
       "url": "https://jodo.keka.com/careers/",
       "title": "[Expansion Wave] Jodo — 9 open roles",
@@ -346,6 +380,23 @@
       ]
     },
     {
+      "id": "assetplus:expansion-wave:2026-12-02",
+      "url": "https://assetplus.keka.com/careers/",
+      "title": "[Expansion Wave] AssetPlus — 6 open roles",
+      "content_text": "Actively expanding (6 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "WealthTech SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://assetplus.keka.com/careers/",
+          "title": "Careers (Zerodha Rainmatter)"
+        }
+      ]
+    },
+    {
       "id": "atlan:expansion-wave:2026-12-02",
       "url": "https://jobs.ashbyhq.com/atlan",
       "title": "[Expansion Wave] Atlan — 5 open roles",
@@ -363,40 +414,6 @@
       ]
     },
     {
-      "id": "headout:expansion-wave:2026-12-02",
-      "url": "https://jobs.ashbyhq.com/headout",
-      "title": "[Expansion Wave] Headout — 5 open roles",
-      "content_text": "Actively expanding (5 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Technical Product Manager, Senior Backend / Distributed Systems. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/headout",
-          "title": "Careers (VC Backed)"
-        }
-      ]
-    },
-    {
-      "id": "assetplus:expansion-wave:2026-12-02",
-      "url": "https://assetplus.keka.com/careers/",
-      "title": "[Expansion Wave] AssetPlus — 4 open roles",
-      "content_text": "Actively expanding (4 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "WealthTech SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://assetplus.keka.com/careers/",
-          "title": "Careers (Zerodha Rainmatter)"
-        }
-      ]
-    },
-    {
       "id": "tartanhq:expansion-wave:2026-11-26",
       "url": "https://tartanhq.keka.com/careers/",
       "title": "[Expansion Wave] TartanHQ — 4 open roles",
@@ -410,6 +427,27 @@
         {
           "url": "https://tartanhq.keka.com/careers/",
           "title": "Careers (VC / Fintech)"
+        }
+      ]
+    },
+    {
+      "id": "zetwerk-to:expansion-wave:2026-12-04",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Expansion Wave] Zetwerk to — 0 open roles",
+      "content_text": "Actively expanding (0 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "AI / Agents & Infra",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+          "title": "YourStory (Fri, 04 Dec 2026 11:52:25)"
+        },
+        {
+          "url": "https://entrackr.com/snippets/zetwerk-to-acquire-ogo-india-for-rs-8-cr-12865602",
+          "title": "Entrackr (Fri, 04 Dec 2026 13:40)"
         }
       ]
     },
@@ -478,40 +516,6 @@
         {
           "url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
           "title": "Entrackr (Wed, 02 Dec 2026 13:26)"
-        }
-      ]
-    },
-    {
-      "id": "inflexor-ventures:pre-ats-cold-pitch-window:2026-12-04",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] Inflexor Ventures — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-04T00:00:00Z",
-      "tags": [
-        "Fintech / Lending",
-        "Pre-ATS Cold-Pitch Window"
-      ],
-      "_evidence": [
-        {
-          "url": "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554",
-          "title": "Entrackr (Wed, 02 Dec 2026 10:55)"
-        }
-      ]
-    },
-    {
-      "id": "rangsons-aerospace:pre-ats-cold-pitch-window:2026-12-04",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] Rangsons Aerospace — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-04T00:00:00Z",
-      "tags": [
-        "Aero / EV / Hardware",
-        "Pre-ATS Cold-Pitch Window"
-      ],
-      "_evidence": [
-        {
-          "url": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
-          "title": "Entrackr (Wed, 02 Dec 2026 10:58)"
         }
       ]
     }

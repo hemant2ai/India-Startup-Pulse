@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T11:44:09Z",
+  "generated_at": "2026-12-04T22:49:35Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 165,
-    "total_open_roles": 550,
+    "total_open_roles": 557,
     "by_maturity": [
       {
         "maturity": "early",
@@ -13,12 +13,12 @@
       {
         "maturity": "growth",
         "startups": 64,
-        "open_roles": 200
+        "open_roles": 204
       },
       {
         "maturity": "series_b_plus",
         "startups": 12,
-        "open_roles": 208
+        "open_roles": 212
       },
       {
         "maturity": "seed",
@@ -28,7 +28,7 @@
       {
         "maturity": "series_a",
         "startups": 2,
-        "open_roles": 50
+        "open_roles": 49
       },
       {
         "maturity": "pre_ipo",
@@ -45,7 +45,7 @@
       {
         "city": "Bengaluru",
         "startups": 76,
-        "open_roles": 446
+        "open_roles": 451
       },
       {
         "city": "India",
@@ -70,7 +70,7 @@
       {
         "city": "Chennai",
         "startups": 3,
-        "open_roles": 27
+        "open_roles": 29
       },
       {
         "city": "Gujarat",
@@ -102,7 +102,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 387
+        "open_roles": 392
       },
       {
         "sector": "B2B",
@@ -130,12 +130,7 @@
         "open_roles": 0
       },
       {
-        "sector": "Fintech / Lending",
-        "startups": 2,
-        "open_roles": 0
-      },
-      {
-        "sector": "Aero / EV / Hardware",
+        "sector": "AI / Agents & Infra",
         "startups": 2,
         "open_roles": 0
       },
@@ -212,7 +207,7 @@
       {
         "sector": "WealthTech SaaS",
         "startups": 1,
-        "open_roles": 4
+        "open_roles": 6
       },
       {
         "sector": "Payroll & Consent APIs",
@@ -220,7 +215,17 @@
         "open_roles": 4
       },
       {
+        "sector": "Fintech / Lending",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
         "sector": "Mobility / Logistics",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Aero / EV / Hardware",
         "startups": 1,
         "open_roles": 0
       },
@@ -525,7 +530,7 @@
         "DevOps / Security Engineer"
       ],
       "tracked_startups": 18,
-      "live_open_roles": 203,
+      "live_open_roles": 204,
       "avg_open_roles": 11.3
     },
     {
@@ -541,8 +546,8 @@
         "City / Category Operations Lead"
       ],
       "tracked_startups": 42,
-      "live_open_roles": 325,
-      "avg_open_roles": 7.7
+      "live_open_roles": 331,
+      "avg_open_roles": 7.9
     },
     {
       "stage_key": "pre_ipo",
@@ -604,14 +609,54 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 2",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Thu, 03 Dec 2026 10:59:02",
-      "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
-      "link": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+      "published": "Fri, 04 Dec 2026 13:41:08",
+      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 3",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:06:42",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 123",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:21:20",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
@@ -623,21 +668,61 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
+      "company": "Zetwerk to",
       "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 8 Cr",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Thu, 03 Dec 2026 03:47:39",
-      "title": "How Warren Buffett turned patience into billions; Akasa Air lines up two new global investors",
-      "link": "https://yourstory.com/2026/12/warren-buffett-patience-billions-akasa-air-two-new-global-investors",
+      "published": "Fri, 04 Dec 2026 11:52:25",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Isomorph",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$3.5M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:18:22",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "HealthTech / MedTech",
+      "source": "Entrackr",
+      "published": "Fri, 04 Dec 2026 15:28",
+      "title": "OYO parent PRISM fast-tracks IPO, to file RHP next week",
+      "link": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -654,10 +739,10 @@
       "link": "https://entrackr.com/snippets/zetwerk-to-acquire-ogo-india-for-rs-8-cr-12865602",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
+        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "First GTM / Founder's Office"
       ],
       "tracked_in_ats": true,
       "career_url": ""
@@ -898,26 +983,6 @@
         "Financial Controller / FP&A",
         "InfoSec & SOC2 Compliance",
         "Corporate Legal Counsel"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "VedaNova",
-      "event_type": "Funding Round",
-      "round_stage": "Pre-Seed",
-      "amount_label": "$200K",
-      "sector": "HealthTech / MedTech",
-      "source": "Entrackr",
-      "published": "Wed, 02 Dec 2026 11:51",
-      "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
-      "link": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
       ],
       "tracked_in_ats": true,
       "career_url": ""
