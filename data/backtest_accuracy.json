@@ -1,12 +1,12 @@
 {
-  "evaluated_at": "2026-12-03T17:35:00Z",
+  "evaluated_at": "2026-12-04T11:44:09Z",
   "historical_cohort_size": 18,
   "sustained_hiring_count": 14,
   "expansion_persistence_rate": 0.7778,
-  "snapshot_days_recorded": 4,
+  "snapshot_days_recorded": 5,
   "longitudinal_snapshot_eval": {
     "baseline_date": "2026-11-29",
-    "latest_date": "2026-12-02",
+    "latest_date": "2026-12-04",
     "tracked_expansion_cohort": 15,
     "still_actively_hiring": 8,
     "retention_rate": 0.5333
