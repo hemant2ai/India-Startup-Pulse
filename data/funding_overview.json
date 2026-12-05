@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T04:49:26Z",
+  "generated_at": "2026-12-05T16:38:25Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 164,
-    "total_open_roles": 561,
+    "total_startups": 163,
+    "total_open_roles": 533,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 76,
-        "open_roles": 91
+        "open_roles": 88
       },
       {
         "maturity": "growth",
@@ -22,13 +22,13 @@
       },
       {
         "maturity": "seed",
-        "startups": 8,
+        "startups": 7,
         "open_roles": 0
       },
       {
         "maturity": "series_a",
         "startups": 2,
-        "open_roles": 49
+        "open_roles": 24
       },
       {
         "maturity": "pre_ipo",
@@ -44,8 +44,8 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 75,
-        "open_roles": 452
+        "startups": 74,
+        "open_roles": 427
       },
       {
         "city": "India",
@@ -60,7 +60,7 @@
       {
         "city": "Mumbai",
         "startups": 6,
-        "open_roles": 3
+        "open_roles": 0
       },
       {
         "city": "Hyderabad",
@@ -102,7 +102,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 393
+        "open_roles": 368
       },
       {
         "sector": "B2B",
@@ -215,22 +215,12 @@
         "open_roles": 4
       },
       {
-        "sector": "DevTools / Cloud QA",
-        "startups": 1,
-        "open_roles": 3
-      },
-      {
         "sector": "Fintech / Lending",
         "startups": 1,
         "open_roles": 0
       },
       {
         "sector": "Mobility / Logistics",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "HealthTech / MedTech",
         "startups": 1,
         "open_roles": 0
       },
@@ -321,6 +311,11 @@
       },
       {
         "sector": "Specialty Coffee & Retail",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "DevTools / Cloud QA",
         "startups": 1,
         "open_roles": 0
       },
@@ -508,7 +503,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 103,
+      "tracked_startups": 102,
       "live_open_roles": 22,
       "avg_open_roles": 0.2
     },
@@ -525,8 +520,8 @@
         "DevOps / Security Engineer"
       ],
       "tracked_startups": 18,
-      "live_open_roles": 204,
-      "avg_open_roles": 11.3
+      "live_open_roles": 179,
+      "avg_open_roles": 9.9
     },
     {
       "stage_key": "series_b_plus",
@@ -541,8 +536,8 @@
         "City / Category Operations Lead"
       ],
       "tracked_startups": 42,
-      "live_open_roles": 335,
-      "avg_open_roles": 8.0
+      "live_open_roles": 332,
+      "avg_open_roles": 7.9
     },
     {
       "stage_key": "pre_ipo",
@@ -567,46 +562,6 @@
       "event_type": "Expansion / M&A",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 07:16:37",
-      "title": "Is Indian edtech doing some soul-searching?",
-      "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Isomorph",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "$3.5M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:18:22",
-      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
-      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
       "sector": "Fintech & Payments",
       "source": "YourStory",
       "published": "Fri, 04 Dec 2026 09:28:17",
@@ -616,6 +571,26 @@
       "predicted_roles": [
         "Risk & Credit Underwriting Lead",
         "Compliance / RBI Regulatory Lead",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 07:16:37",
+      "title": "Is Indian edtech doing some soul-searching?",
+      "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
         "Staff Software / Data Platform Engineer",
         "VP / Head of Sales & Revenue"
       ],
@@ -644,6 +619,26 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 123",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:21:20",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
@@ -663,23 +658,23 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 123",
+      "company": "Isomorph",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$3.5M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:21:20",
-      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "published": "Fri, 04 Dec 2026 12:18:22",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
       ],
-      "tracked_in_ats": false,
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -770,7 +765,7 @@
       "sector": "Indian Tech Startup",
       "source": "Entrackr",
       "published": "Fri, 04 Dec 2026 12:37",
-      "title": "InCred IPO: KKR set to face losses on OFS; smaller investors eye up to 4.72X returns",
+      "title": "Update: KKR’s InCred stake worth nearly 3X its merger investment in IPO; smaller investors eye up to 4.72X returns",
       "link": "https://entrackr.com/news-analysis/incred-ipo-kkr-set-to-face-losses-on-ofs-smaller-investors-eye-up-to-472x-returns-12865360",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
@@ -952,26 +947,6 @@
       "published": "Wed, 02 Dec 2026 15:38",
       "title": "Secret Alchemist raises $6 Mn in fresh funding round",
       "link": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Baaz",
-      "event_type": "Funding Round",
-      "round_stage": "Series B",
-      "amount_label": "$5Mn",
-      "sector": "Mobility / Logistics",
-      "source": "Entrackr",
-      "published": "Wed, 02 Dec 2026 13:26",
-      "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
-      "link": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding Full-Stack Engineer",

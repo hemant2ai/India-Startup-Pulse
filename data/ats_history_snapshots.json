@@ -3117,21 +3117,21 @@
   {
     "date": "2026-12-05",
     "summary": {
-      "total_entities_analyzed": 164,
-      "total_live_open_roles": 561,
-      "expansion_wave_count": 27,
-      "pre_ats_window_count": 6,
+      "total_entities_analyzed": 163,
+      "total_live_open_roles": 533,
+      "expansion_wave_count": 25,
+      "pre_ats_window_count": 5,
       "pre_ipo_count": 2,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 27,
+        "Expansion Wave": 25,
         "Pre-IPO / Liquidity Track": 2,
-        "Pre-ATS Cold-Pitch Window": 6,
+        "Pre-ATS Cold-Pitch Window": 5,
         "Steady Selective Hiring": 8,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
-        "Quiet / Unconfirmed ATS": 112
+        "Quiet / Unconfirmed ATS": 114
       }
     },
     "companies": {
@@ -3173,11 +3173,6 @@
       "Zscaler India": {
         "status": "Expansion Wave",
         "open_roles": 35,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Dozee": {
-        "status": "Expansion Wave",
-        "open_roles": 25,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Unbox Robotics": {
@@ -3260,11 +3255,6 @@
         "open_roles": 4,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "BrowserStack": {
-        "status": "Expansion Wave",
-        "open_roles": 3,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Zetwerk to": {
         "status": "Expansion Wave",
         "open_roles": 0,
@@ -3301,11 +3291,6 @@
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Simplismart set to": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "VedaNova": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -3475,6 +3460,11 @@
         "open_roles": 0,
         "risk": "Insufficient data"
       },
+      "BrowserStack": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
       "Bummer (Shark Tank S1)": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
@@ -3566,6 +3556,11 @@
         "risk": "Insufficient data"
       },
       "Ditto": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Dozee": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"
@@ -3731,6 +3726,11 @@
         "risk": "Insufficient data"
       },
       "Material Depot": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Morphle Labs": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

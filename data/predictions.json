@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-05T04:49:26Z",
-  "upstream_hub_generated_at": "2026-12-05T00:32:03Z",
+  "generated_at": "2026-12-05T16:38:25Z",
+  "upstream_hub_generated_at": "2026-12-05T15:04:18Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 164,
-    "total_live_open_roles": 561,
-    "expansion_wave_count": 27,
-    "pre_ats_window_count": 6,
+    "total_entities_analyzed": 163,
+    "total_live_open_roles": 533,
+    "expansion_wave_count": 25,
+    "pre_ats_window_count": 5,
     "pre_ipo_count": 2,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 27,
+      "Expansion Wave": 25,
       "Pre-IPO / Liquidity Track": 2,
-      "Pre-ATS Cold-Pitch Window": 6,
+      "Pre-ATS Cold-Pitch Window": 5,
       "Steady Selective Hiring": 8,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
-      "Quiet / Unconfirmed ATS": 112
+      "Quiet / Unconfirmed ATS": 114
     }
   },
   "sector_macro": [
     {
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
-      "open_roles": 393,
-      "expansion_count": 15,
+      "open_roles": 368,
+      "expansion_count": 14,
       "caution_count": 0,
       "top_roles": [
-        "Technical Product Manager",
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead"
+        "Category / Regional Ops Lead",
+        "Enterprise GTM Manager"
       ]
     },
     {
@@ -139,72 +139,71 @@
       "vc_backers": "Bosch Global Software",
       "city_hub": "Bengaluru",
       "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "confidence": "Medium",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
       "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 3 hub(s)."
+        "35 fresh role(s) added in last 14 days across 2 hub(s)."
       ],
       "open_roles": 35,
       "fresh_roles_14d": 35,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Technical Product Manager",
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead"
+        "Category / Regional Ops Lead",
+        "Enterprise GTM Manager"
       ],
       "predicted_hubs": [
         "Bengaluru",
-        "Coimbatore",
         "Pune"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Technical Product Manager be measured in the first 90 days?"
+        "How will success for a Staff Software Engineer be measured in the first 90 days?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://careers.smartrecruiters.com/BoschGroup",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "ASIC Verification EEJ 2026",
-          "track": "Generalist / Ops",
+          "title": "Asst Manager- Supply chain Eelctronics",
+          "track": "D2C & Marketplace Ops",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165224493",
-          "posted": "2026-12-04"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377908",
+          "posted": "2026-12-05"
         },
         {
-          "title": "SAP SD and TM Functional consultant",
-          "track": "Generalist / Ops",
+          "title": "Hardware Design Engineer",
+          "track": "Systems & Infra",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165217319",
-          "posted": "2026-12-04"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377483",
+          "posted": "2026-12-05"
         },
         {
-          "title": "IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing",
+          "title": "SWPjM",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165213464",
-          "posted": "2026-12-04"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377728",
+          "posted": "2026-12-05"
         },
         {
-          "title": "IN_Bosch Rexroth India_ Assistant Manager / Deputy Manager – Finance Controlling",
-          "track": "Operations & People",
+          "title": "SPjM -Sub Project manager for Automotive Software Project",
+          "track": "Product Management",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165194529",
-          "posted": "2026-12-04"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377628",
+          "posted": "2026-12-05"
         },
         {
-          "title": "Test Manager - ADAS",
+          "title": "Application Engineering ADAS",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165190418",
-          "posted": "2026-12-04"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377538",
+          "posted": "2026-12-05"
         }
       ],
       "sources": [
@@ -218,7 +217,7 @@
         "company": "bosch-india",
         "type": "expansion_wave",
         "state": "active",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-03",
         "rule_id": "expansion_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -1057,119 +1056,6 @@
       }
     },
     {
-      "company": "Dozee",
-      "slug": "dozee",
-      "ecosystem": "3one4 Portfolio",
-      "stage": "Series A",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "3one4 Capital / Prime Venture",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (25 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "25 fresh role(s) added in last 14 days across 8 hub(s)."
-      ],
-      "open_roles": 25,
-      "fresh_roles_14d": 25,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Chennai",
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.lever.co/dozee",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Area Sales Manager",
-          "track": "GTM & Growth",
-          "city": "Kochi",
-          "url": "https://jobs.lever.co/dozee/8c47d258-3110-4cb3-b529-9ee2c3079fd6",
-          "posted": "2026-12-02"
-        },
-        {
-          "title": "Manager - Medical Science Liaison",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/dozee/5e980225-24fd-4600-b7c4-9c0e9ed9229d",
-          "posted": "2026-12-01"
-        },
-        {
-          "title": "Sales Business Analyst",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/dozee/060c4799-24ad-439d-ae54-d3b4d6498b9e",
-          "posted": "2026-11-30"
-        },
-        {
-          "title": "Associate- Customer Success",
-          "track": "GTM & Growth",
-          "city": "Mumbai",
-          "url": "https://jobs.lever.co/dozee/782174ea-c2cc-46ac-8bfd-dd062af69bd2",
-          "posted": "2026-11-26"
-        },
-        {
-          "title": "Associate- Customer Success - Intern",
-          "track": "GTM & Growth",
-          "city": "Mumbai",
-          "url": "https://jobs.lever.co/dozee/a6415d88-88a1-4e35-bf39-a8ae99d363c8",
-          "posted": "2026-11-25"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (3one4 Portfolio)",
-          "url": "https://jobs.lever.co/dozee",
-          "headline": "25 public openings"
-        }
-      ],
-      "signal": {
-        "company": "dozee",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 25,
-            "baseline_open": 0,
-            "source": "Lever"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
       "company": "Unbox Robotics",
       "slug": "unbox-robotics",
       "ecosystem": "3one4 Portfolio",
@@ -1895,7 +1781,7 @@
       "open_roles": 12,
       "fresh_roles_14d": 8,
       "stale_roles_45d": 1,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -3063,113 +2949,6 @@
       }
     },
     {
-      "company": "BrowserStack",
-      "slug": "browserstack",
-      "ecosystem": "Scaleup / DevTools",
-      "stage": "Unicorn / Scaleup",
-      "maturity": "early",
-      "sectors": [
-        "ev_climate",
-        "b2b_saas"
-      ],
-      "sector": "DevTools / Cloud QA",
-      "vc_backers": "Accel / BOND",
-      "city_hub": "Mumbai",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-05",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "3 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 3,
-      "fresh_roles_14d": 3,
-      "stale_roles_45d": 0,
-      "hiring_delta": 3,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Remote India",
-        "Remote / Hybrid India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://www.browserstack.com/careers",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-          "track": "GTM & Growth",
-          "city": "Remote India",
-          "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/SDE---Customer-Engineering---Automation-Testing---Selenium---Pre-sales---Post-sales--_JR103807-1",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-          "track": "GTM & Growth",
-          "city": "Remote India",
-          "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103808",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-          "track": "GTM & Growth",
-          "city": "Remote India",
-          "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/SDE---Customer-Engineering---Automation-Testing---Selenium---Pre-sales---Post-sales_JR103810",
-          "posted": "2026-12-04"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Scaleup / DevTools)",
-          "url": "https://www.browserstack.com/careers",
-          "headline": "3 public openings"
-        }
-      ],
-      "signal": {
-        "company": "browserstack",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-05",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 3,
-            "baseline_open": 0,
-            "source": "Direct Careers"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "b2b_saas::early::unknown",
-        "peer_count": 24,
-        "peer_matched": 21,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 21 peers in cohort: b2b_saas::early::unknown"
-      }
-    },
-    {
       "company": "Zetwerk to",
       "slug": "zetwerk-to",
       "ecosystem": "News Radar (YourStory)",
@@ -3774,82 +3553,6 @@
             "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
             "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
             "published_at": "Thu, 03 Dec 2026 12:29",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "VedaNova",
-      "slug": "vedanova",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Pre-Seed",
-      "maturity": "",
-      "sectors": [],
-      "sector": "HealthTech / MedTech",
-      "vc_backers": "$200K",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-05",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Wed, 02 Dec 2026 11:51)",
-          "url": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
-          "headline": "VedaNova raises $200K in pre-seed round at $3 Mn valuation"
-        }
-      ],
-      "signal": {
-        "company": "vedanova",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-05",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
-            "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
-            "published_at": "Wed, 02 Dec 2026 11:51",
             "outlet": "Entrackr"
           }
         ],
@@ -6684,6 +6387,90 @@
       }
     },
     {
+      "company": "BrowserStack",
+      "slug": "browserstack",
+      "ecosystem": "Scaleup / DevTools",
+      "stage": "Unicorn / Scaleup",
+      "maturity": "early",
+      "sectors": [
+        "ev_climate",
+        "b2b_saas"
+      ],
+      "sector": "DevTools / Cloud QA",
+      "vc_backers": "Accel / BOND",
+      "city_hub": "Mumbai",
+      "signal_status": "Quiet / Unconfirmed ATS",
+      "first_seen": "2026-12-05",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Insufficient data",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
+      "reasons": [
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": -3,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Mumbai"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://www.browserstack.com/careers",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (Scaleup / DevTools)",
+          "url": "https://www.browserstack.com/careers",
+          "headline": "0 public openings"
+        }
+      ],
+      "signal": {
+        "company": "browserstack",
+        "type": "quiet",
+        "state": "active",
+        "first_seen": "2026-12-05",
+        "rule_id": "quiet_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 0,
+            "source": "Direct Careers"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "b2b_saas::early::unknown",
+        "peer_count": 24,
+        "peer_matched": 21,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 21 peers in cohort: b2b_saas::early::unknown"
+      }
+    },
+    {
       "company": "Bummer (Shark Tank S1)",
       "slug": "bummer-shark-tank-s1",
       "ecosystem": "Shark Tank India",
@@ -8086,6 +7873,81 @@
         ],
         "source": "peer_group",
         "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
+      }
+    },
+    {
+      "company": "Dozee",
+      "slug": "dozee",
+      "ecosystem": "3one4 Portfolio",
+      "stage": "Series A",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "3one4 Capital / Prime Venture",
+      "city_hub": "Bengaluru",
+      "signal_status": "Quiet / Unconfirmed ATS",
+      "first_seen": "2026-12-05",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Insufficient data",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
+      "reasons": [
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": -25,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://jobs.lever.co/dozee",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (3one4 Portfolio)",
+          "url": "https://jobs.lever.co/dozee",
+          "headline": "0 public openings"
+        }
+      ],
+      "signal": {
+        "company": "dozee",
+        "type": "quiet",
+        "state": "active",
+        "first_seen": "2026-12-05",
+        "rule_id": "quiet_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 0,
+            "source": "Lever"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
       }
     },
     {
@@ -13796,6 +13658,58 @@
     },
     {
       "source": "YourStory",
+      "title": "50 years of Indian women breaking boundaries; What’s next for Indian edtech?",
+      "link": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
+      "published": "Sat, 05 Dec 2026 03:00:00",
+      "summary": "Fifty years ago, the Indian women’s cricket team was fighting for recognition. In 2025, it lifted its maiden ICC Women’s Cricket World Cup. The journey from 1976 to 2026 has been shaped by pioneers, record-breakers, professionalism and self-belief.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
+      "link": "https://yourstory.com/2026/12/devsparks-delhi-2026-meet-technology-leaders-from-zoho-intel-nvidia-ibm",
+      "published": "Fri, 04 Dec 2026 06:44:58",
+      "summary": "YourStory’s developer summit will bring together technology leaders, AI practitioners, and developers to discuss agentic AI, code modernisation, cloud infrastructure, cybersecurity, and the future of software development.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "The next generation of global businesses could come from India",
+      "link": "https://yourstory.com/2026/12/the-next-generation-of-global-businesses-could-come-from-india",
+      "published": "Fri, 04 Dec 2026 09:28:17",
+      "summary": "As more Indian startups look to build global businesses from day one, fragmented financial systems, regulatory hurdles and cross-border banking barriers continue to slow their expansion. Better-connected financial infrast can help founders navigate these compl",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "Fintech & Payments"
+    },
+    {
+      "source": "YourStory",
+      "title": "Bean to bar: Chocopreneur opportunities at Indian Cacao & Craft Chocolate Festival",
+      "link": "https://yourstory.com/2026/12/indian-cacao-craft-chocolate-festival-entrepreneur-photography",
+      "published": "Fri, 04 Dec 2026 07:17:53",
+      "summary": "In this photo essay, we feature highlights from the fifth edition of the Indian Cacao & Craft Chocolate Festival in Bengaluru.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
       "title": "Is Indian edtech doing some soul-searching?",
       "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
       "published": "Fri, 04 Dec 2026 07:16:37",
@@ -13805,6 +13719,71 @@
       "amount_label": "",
       "round_stage": "",
       "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Why people are becoming selective about their friendships",
+      "link": "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships",
+      "published": "Sat, 05 Dec 2026 04:30:00",
+      "summary": "Explore why people are becoming more selective about their social circles, prioritising meaningful friendships, emotional support and mutual respect.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+      "published": "Fri, 04 Dec 2026 11:52:25",
+      "summary": "The acquisition of OGO Energy will enable Zetwerk to strengthen its energy portfolio and establish a stronger presence in the battery value chain.",
+      "categories": [],
+      "company_hint": "Zetwerk to",
+      "amount_label": "Rs 8 Cr",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "7 Psychological reasons people stop chasing relationships",
+      "link": "https://yourstory.com/2026/12/7-psychological-reasons-people-stop-chasing-relationships",
+      "published": "Thu, 03 Dec 2026 12:30:00",
+      "summary": "Understanding why people begin choosing emotional peace, self-respect and personal growth over the pursuit of romantic relationships.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "published": "Fri, 04 Dec 2026 12:21:20",
+      "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 123",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+      "published": "Fri, 04 Dec 2026 13:41:08",
+      "summary": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in inflows.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13835,55 +13814,16 @@
     },
     {
       "source": "YourStory",
-      "title": "The next generation of global businesses could come from India",
-      "link": "https://yourstory.com/2026/12/the-next-generation-of-global-businesses-could-come-from-india",
-      "published": "Fri, 04 Dec 2026 09:28:17",
-      "summary": "As more Indian startups look to build global businesses from day one, fragmented financial systems, regulatory hurdles and cross-border banking barriers continue to slow their expansion. Better-connected financial infrast can help founders navigate these compl",
+      "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
+      "link": "https://yourstory.com/2026/12/why-flipkart-picked-wall-street-veteran-ceo-razorpay-plans-rs-2700-crore-fresh-issue",
+      "published": "Fri, 04 Dec 2026 02:00:00",
+      "summary": "As Flipkart Group CEO, Bhagat will lead businesses such as Myntra, Shopsy, Cleartrip, Minutes, Marketplace and B2B in a competitive landscape.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs 2",
       "round_stage": "",
-      "event_type": "Expansion / M&A",
+      "event_type": "Ecosystem Signal",
       "sector": "Fintech & Payments"
-    },
-    {
-      "source": "YourStory",
-      "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
-      "link": "https://yourstory.com/2026/12/devsparks-delhi-2026-meet-technology-leaders-from-zoho-intel-nvidia-ibm",
-      "published": "Fri, 04 Dec 2026 06:44:58",
-      "summary": "YourStory’s developer summit will bring together technology leaders, AI practitioners, and developers to discuss agentic AI, code modernisation, cloud infrastructure, cybersecurity, and the future of software development.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-      "published": "Fri, 04 Dec 2026 11:52:25",
-      "summary": "The acquisition of OGO Energy will enable Zetwerk to strengthen its energy portfolio and establish a stronger presence in the battery value chain.",
-      "categories": [],
-      "company_hint": "Zetwerk to",
-      "amount_label": "Rs 8 Cr",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Why people are becoming selective about their friendships",
-      "link": "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships",
-      "published": "Sat, 05 Dec 2026 04:30:00",
-      "summary": "Explore why people are becoming more selective about their social circles, prioritising meaningful friendships, emotional support and mutual respect.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
@@ -13900,68 +13840,16 @@
     },
     {
       "source": "YourStory",
-      "title": "50 years of Indian women breaking boundaries; What’s next for Indian edtech?",
-      "link": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
-      "published": "Sat, 05 Dec 2026 03:00:00",
-      "summary": "Fifty years ago, the Indian women’s cricket team was fighting for recognition. In 2025, it lifted its maiden ICC Women’s Cricket World Cup. The journey from 1976 to 2026 has been shaped by pioneers, record-breakers, professionalism and self-belief.",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "published": "Fri, 04 Dec 2026 12:06:42",
+      "summary": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "7 Psychological reasons people stop chasing relationships",
-      "link": "https://yourstory.com/2026/12/7-psychological-reasons-people-stop-chasing-relationships",
-      "published": "Thu, 03 Dec 2026 12:30:00",
-      "summary": "Understanding why people begin choosing emotional peace, self-respect and personal growth over the pursuit of romantic relationships.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Bean to bar: Chocopreneur opportunities at Indian Cacao & Craft Chocolate Festival",
-      "link": "https://yourstory.com/2026/12/indian-cacao-craft-chocolate-festival-entrepreneur-photography",
-      "published": "Fri, 04 Dec 2026 07:17:53",
-      "summary": "In this photo essay, we feature highlights from the fifth edition of the Indian Cacao & Craft Chocolate Festival in Bengaluru.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
-      "published": "Fri, 04 Dec 2026 13:41:08",
-      "summary": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in inflows.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-      "published": "Fri, 04 Dec 2026 12:21:20",
-      "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 123",
+      "amount_label": "Rs 3",
       "round_stage": "IPO",
       "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
+      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
@@ -13969,6 +13857,32 @@
       "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-3-2026",
       "published": "Thu, 03 Dec 2026 12:59:27",
       "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 3, 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "India's Rs 15,000 Cr consulting market has a missing middle: Redseer",
+      "link": "https://yourstory.com/2026/12/indias-rs-15000-crore-consulting-market-has-a-missing-middle-redseer",
+      "published": "Thu, 03 Dec 2026 12:30:48",
+      "summary": "A homegrown firm says the growth is real, but the supply is not built for the companies that need it most.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 15",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
+      "link": "https://yourstory.com/2026/12/starlink-complied-security-requirements-india",
+      "published": "Fri, 04 Dec 2026 11:56:09",
+      "summary": "The company said it applied for satcom services licences, GMPCS, VSAT, and ISP authorisations in October 2022, which were granted in June 2025 after security compliance.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -13990,56 +13904,24 @@
       "sector": "AI / Agents & Infra"
     },
     {
-      "source": "YourStory",
-      "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
-      "link": "https://yourstory.com/2026/12/starlink-complied-security-requirements-india",
-      "published": "Fri, 04 Dec 2026 11:56:09",
-      "summary": "The company said it applied for satcom services licences, GMPCS, VSAT, and ISP authorisations in October 2022, which were granted in June 2025 after security compliance.",
-      "categories": [],
+      "source": "Entrackr",
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "$208.81 million",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
-      "link": "https://yourstory.com/2026/12/why-flipkart-picked-wall-street-veteran-ceo-razorpay-plans-rs-2700-crore-fresh-issue",
-      "published": "Fri, 04 Dec 2026 02:00:00",
-      "summary": "As Flipkart Group CEO, Bhagat will lead businesses such as Myntra, Shopsy, Cleartrip, Minutes, Marketplace and B2B in a competitive landscape.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 2",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Fintech & Payments"
-    },
-    {
-      "source": "YourStory",
-      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
-      "published": "Fri, 04 Dec 2026 12:06:42",
-      "summary": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 3",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "India's Rs 15,000 Cr consulting market has a missing middle: Redseer",
-      "link": "https://yourstory.com/2026/12/indias-rs-15000-crore-consulting-market-has-a-missing-middle-redseer",
-      "published": "Thu, 03 Dec 2026 12:30:48",
-      "summary": "A homegrown firm says the growth is real, but the supply is not built for the companies that need it most.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 15",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
+      "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+      "summary": "This week, 17 Indian startups raised $208.81 million across five growth-stage and 12 early-stage deals. The ecosystem also saw six key appointments, two departures, one fund launch, four acquisitions and an ESOP buyback.",
+      "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
+      "published": "Sat, 05 Dec 2026 12:12",
+      "ats_status": "Market Signal",
+      "event_type": "Weekly Digest",
+      "risk_signal": "Market Digest",
+      "sector": "Ecosystem Macro",
+      "predicted_roles": [
+        "Track Newly Funded Cos.",
+        "Check Direct Careers"
+      ],
+      "prep_focus": "Review newly funded startups inside the weekly roundup and check their direct career pages.",
+      "hiring_window": "Weekly Macro Signal"
     },
     {
       "source": "Entrackr",
@@ -14112,8 +13994,8 @@
       "company_hint": "",
       "amount_label": "",
       "round_stage": "IPO",
-      "title": "InCred IPO: KKR set to face losses on OFS; smaller investors eye up to 4.72X returns",
-      "summary": "InCred Holdings’ upcoming initial public offering (IPO) could generate up to 4.72X returns for some of its early investors, while private equity major KKR is set to incur losses on its investment, with a return of 0.81X ",
+      "title": "Update: KKR’s InCred stake worth nearly 3X its merger investment in IPO; smaller investors eye up to 4.72X returns",
+      "summary": "InCred Holdings’ upcoming initial public offering (IPO) could generate up to 4.72X returns for some of its early investors, while private equity major KKR’s stake in the company is worth nearly 3X the capital it contribu",
       "link": "https://entrackr.com/news-analysis/incred-ipo-kkr-set-to-face-losses-on-ofs-smaller-investors-eye-up-to-472x-returns-12865360",
       "published": "Fri, 04 Dec 2026 12:37",
       "ats_status": "Market Signal",
@@ -14347,28 +14229,6 @@
         "Growth / GTM Lead"
       ],
       "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Secret Alchemist.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Baaz",
-      "amount_label": "$5Mn",
-      "round_stage": "Series B",
-      "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
-      "summary": "Mobility infrastructure startup Baaz has raised $5 million (approx. Rs 45.2 crore) in Series B funding round led by BIG Capital, with participation from existing investor Kalaari Capital and Rapido co-founder Aravind San",
-      "link": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
-      "published": "Wed, 02 Dec 2026 13:26",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Mobility / Logistics",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Baaz.",
       "hiring_window": "Series A / Growth Round"
     }
   ],

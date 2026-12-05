@@ -6,11 +6,11 @@
   "description": "Open-source predictive hiring signals for Indian startups. Heuristic estimates only.",
   "items": [
     {
-      "id": "bosch-india:expansion-wave:2026-12-02",
+      "id": "bosch-india:expansion-wave:2026-12-03",
       "url": "https://careers.smartrecruiters.com/BoschGroup",
       "title": "[Expansion Wave] Bosch India — 35 open roles",
-      "content_text": "Actively expanding (35 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Staff Software Engineer, ML / Data Platform Engineer. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
+      "content_text": "Actively expanding (35 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Software Engineer, ML / Data Platform Engineer, Category / Regional Ops Lead. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-03T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
         "Expansion Wave"
@@ -138,23 +138,6 @@
         {
           "url": "https://boards.greenhouse.io/zscaler",
           "title": "Careers (India Tech GCC)"
-        }
-      ]
-    },
-    {
-      "id": "dozee:expansion-wave:2026-12-02",
-      "url": "https://jobs.lever.co/dozee",
-      "title": "[Expansion Wave] Dozee — 25 open roles",
-      "content_text": "Actively expanding (25 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.lever.co/dozee",
-          "title": "Careers (3one4 Portfolio)"
         }
       ]
     },
@@ -431,23 +414,6 @@
       ]
     },
     {
-      "id": "browserstack:expansion-wave:2026-12-05",
-      "url": "https://www.browserstack.com/careers",
-      "title": "[Expansion Wave] BrowserStack — 3 open roles",
-      "content_text": "Actively expanding (3 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "tags": [
-        "DevTools / Cloud QA",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://www.browserstack.com/careers",
-          "title": "Careers (Scaleup / DevTools)"
-        }
-      ]
-    },
-    {
       "id": "zetwerk-to:expansion-wave:2026-12-05",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Expansion Wave] Zetwerk to — 0 open roles",
@@ -516,6 +482,40 @@
         {
           "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
           "title": "Entrackr (Thu, 03 Dec 2026 11:35)"
+        }
+      ]
+    },
+    {
+      "id": "baaz:pre-ats-cold-pitch-window:2026-12-05",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Baaz — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "Mobility / Logistics",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+          "title": "Entrackr (Wed, 02 Dec 2026 13:26)"
+        }
+      ]
+    },
+    {
+      "id": "isomorph:pre-ats-cold-pitch-window:2026-12-05",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Isomorph — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "AI / Agents & Infra",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+          "title": "YourStory (Fri, 04 Dec 2026 12:18:22)"
         }
       ]
     }
