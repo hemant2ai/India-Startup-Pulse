@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T22:49:35Z",
+  "generated_at": "2026-12-05T04:49:26Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 165,
-    "total_open_roles": 557,
+    "total_startups": 164,
+    "total_open_roles": 561,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 76,
-        "open_roles": 87
+        "open_roles": 91
       },
       {
         "maturity": "growth",
@@ -22,7 +22,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 9,
+        "startups": 8,
         "open_roles": 0
       },
       {
@@ -44,8 +44,8 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 76,
-        "open_roles": 451
+        "startups": 75,
+        "open_roles": 452
       },
       {
         "city": "India",
@@ -60,7 +60,7 @@
       {
         "city": "Mumbai",
         "startups": 6,
-        "open_roles": 0
+        "open_roles": 3
       },
       {
         "city": "Hyderabad",
@@ -102,7 +102,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 392
+        "open_roles": 393
       },
       {
         "sector": "B2B",
@@ -215,17 +215,17 @@
         "open_roles": 4
       },
       {
+        "sector": "DevTools / Cloud QA",
+        "startups": 1,
+        "open_roles": 3
+      },
+      {
         "sector": "Fintech / Lending",
         "startups": 1,
         "open_roles": 0
       },
       {
         "sector": "Mobility / Logistics",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "Aero / EV / Hardware",
         "startups": 1,
         "open_roles": 0
       },
@@ -321,11 +321,6 @@
       },
       {
         "sector": "Specialty Coffee & Retail",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "DevTools / Cloud QA",
         "startups": 1,
         "open_roles": 0
       },
@@ -513,7 +508,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 104,
+      "tracked_startups": 103,
       "live_open_roles": 22,
       "avg_open_roles": 0.2
     },
@@ -546,8 +541,8 @@
         "City / Category Operations Lead"
       ],
       "tracked_startups": 42,
-      "live_open_roles": 331,
-      "avg_open_roles": 7.9
+      "live_open_roles": 335,
+      "avg_open_roles": 8.0
     },
     {
       "stage_key": "pre_ipo",
@@ -572,6 +567,46 @@
       "event_type": "Expansion / M&A",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 07:16:37",
+      "title": "Is Indian edtech doing some soul-searching?",
+      "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Isomorph",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$3.5M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:18:22",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
       "sector": "Fintech & Payments",
       "source": "YourStory",
       "published": "Fri, 04 Dec 2026 09:28:17",
@@ -588,23 +623,23 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
+      "company": "Zetwerk to",
       "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 8 Cr",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 07:16:37",
-      "title": "Is Indian edtech doing some soul-searching?",
-      "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+      "published": "Fri, 04 Dec 2026 11:52:25",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
       ],
-      "tracked_in_ats": false,
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -631,6 +666,26 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
+      "amount_label": "Rs 123",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 12:21:20",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
       "amount_label": "Rs 3",
       "sector": "Indian Tech Startup",
       "source": "YourStory",
@@ -649,62 +704,22 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 123",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:21:20",
-      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "D2C / Retail",
+      "source": "Entrackr",
+      "published": "Fri, 04 Dec 2026 23:00",
+      "title": "Kedaara Capital invests in Mosaic Wellness",
+      "link": "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
       ],
       "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Zetwerk to",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 8 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 11:52:25",
-      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Isomorph",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "$3.5M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:18:22",
-      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
-      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -963,26 +978,6 @@
         "Applied AI / ML Builder",
         "First GTM / Founder's Office",
         "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "EzStays",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "$2Mn",
-      "sector": "Indian Tech Startup",
-      "source": "Entrackr",
-      "published": "Wed, 02 Dec 2026 12:08",
-      "title": "EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
-      "link": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance",
-        "Corporate Legal Counsel"
       ],
       "tracked_in_ats": true,
       "career_url": ""
