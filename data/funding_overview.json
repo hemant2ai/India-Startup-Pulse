@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T04:25:04Z",
+  "generated_at": "2026-12-06T16:38:50Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 163,
-    "total_open_roles": 558,
+    "total_startups": 166,
+    "total_open_roles": 557,
     "by_maturity": [
       {
         "maturity": "early",
@@ -17,12 +17,12 @@
       },
       {
         "maturity": "series_b_plus",
-        "startups": 12,
-        "open_roles": 212
+        "startups": 13,
+        "open_roles": 211
       },
       {
         "maturity": "seed",
-        "startups": 7,
+        "startups": 8,
         "open_roles": 0
       },
       {
@@ -32,7 +32,7 @@
       },
       {
         "maturity": "pre_ipo",
-        "startups": 1,
+        "startups": 2,
         "open_roles": 0
       },
       {
@@ -44,8 +44,8 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 74,
-        "open_roles": 452
+        "startups": 76,
+        "open_roles": 451
       },
       {
         "city": "India",
@@ -54,7 +54,7 @@
       },
       {
         "city": "Delhi NCR",
-        "startups": 28,
+        "startups": 29,
         "open_roles": 53
       },
       {
@@ -102,11 +102,21 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 393
+        "open_roles": 392
       },
       {
         "sector": "B2B",
         "startups": 6,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / Agents & Infra",
+        "startups": 4,
+        "open_roles": 0
+      },
+      {
+        "sector": "Education",
+        "startups": 4,
         "open_roles": 0
       },
       {
@@ -120,18 +130,8 @@
         "open_roles": 0
       },
       {
-        "sector": "Education",
-        "startups": 3,
-        "open_roles": 0
-      },
-      {
         "sector": "Healthcare, Consumer Health and Wellness",
         "startups": 3,
-        "open_roles": 0
-      },
-      {
-        "sector": "AI / Agents & Infra",
-        "startups": 2,
         "open_roles": 0
       },
       {
@@ -503,7 +503,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 102,
+      "tracked_startups": 103,
       "live_open_roles": 22,
       "avg_open_roles": 0.2
     },
@@ -535,9 +535,9 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 42,
-      "live_open_roles": 332,
-      "avg_open_roles": 7.9
+      "tracked_startups": 43,
+      "live_open_roles": 331,
+      "avg_open_roles": 7.7
     },
     {
       "stage_key": "pre_ipo",
@@ -551,7 +551,7 @@
         "FP&A / Investor Relations Lead",
         "Corporate Legal Counsel"
       ],
-      "tracked_startups": 1,
+      "tracked_startups": 2,
       "live_open_roles": 0,
       "avg_open_roles": 0.0
     }
@@ -579,14 +579,14 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
+      "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 07:16:37",
-      "title": "Is Indian edtech doing some soul-searching?",
-      "link": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+      "published": "Fri, 04 Dec 2026 13:41:08",
+      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
@@ -595,6 +595,46 @@
         "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 6",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Sun, 06 Dec 2026 06:30:19",
+      "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+      "link": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "FirstCry parent",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 632 cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Sun, 06 Dec 2026 08:39:43",
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "link": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -618,35 +658,35 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
+      "company": "Adani Ports",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 682 cr",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 13:41:08",
-      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+      "published": "Sun, 06 Dec 2026 08:34:14",
+      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+      "link": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
       ],
-      "tracked_in_ats": false,
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
-      "amount_label": "Rs 3",
+      "amount_label": "Rs 27",
       "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:06:42",
-      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "published": "Sun, 06 Dec 2026 11:49:23",
+      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Principal Platform / SRE Engineer",
@@ -655,6 +695,26 @@
         "Corporate Legal Counsel"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Zetwerk to",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 8 Cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 04 Dec 2026 11:52:25",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -678,23 +738,23 @@
       "career_url": ""
     },
     {
-      "company": "Zetwerk to",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 8 Cr",
-      "sector": "AI / Agents & Infra",
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 3",
+      "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 11:52:25",
-      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+      "published": "Fri, 04 Dec 2026 12:06:42",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
