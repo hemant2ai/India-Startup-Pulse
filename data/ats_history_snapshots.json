@@ -3118,20 +3118,20 @@
     "date": "2026-12-05",
     "summary": {
       "total_entities_analyzed": 163,
-      "total_live_open_roles": 533,
-      "expansion_wave_count": 25,
+      "total_live_open_roles": 558,
+      "expansion_wave_count": 26,
       "pre_ats_window_count": 5,
       "pre_ipo_count": 2,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 25,
+        "Expansion Wave": 26,
         "Pre-IPO / Liquidity Track": 2,
         "Pre-ATS Cold-Pitch Window": 5,
         "Steady Selective Hiring": 8,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
-        "Quiet / Unconfirmed ATS": 114
+        "Quiet / Unconfirmed ATS": 113
       }
     },
     "companies": {
@@ -3173,6 +3173,11 @@
       "Zscaler India": {
         "status": "Expansion Wave",
         "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Dozee": {
+        "status": "Expansion Wave",
+        "open_roles": 25,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Unbox Robotics": {
@@ -3556,11 +3561,6 @@
         "risk": "Insufficient data"
       },
       "Ditto": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Dozee": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"
