@@ -4359,5 +4359,628 @@
         "risk": "Insufficient data"
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "summary": {
+      "total_entities_analyzed": 162,
+      "total_live_open_roles": 554,
+      "expansion_wave_count": 25,
+      "pre_ats_window_count": 6,
+      "pre_ipo_count": 1,
+      "caution_watchlist_count": 0,
+      "unverified_link_count": 9,
+      "status_counts": {
+        "Expansion Wave": 25,
+        "Pre-IPO / Liquidity Track": 1,
+        "Pre-ATS Cold-Pitch Window": 6,
+        "Steady Selective Hiring": 7,
+        "Steady / Evergreen Reqs": 2,
+        "ATS Link Unverified": 9,
+        "Quiet / Unconfirmed ATS": 112
+      }
+    },
+    "companies": {
+      "Bosch India": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Meesho": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "NielsenIQ India": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Rubrik India": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Sarvam AI": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Scimplify": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Snitch (Shark Tank S2)": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Zscaler India": {
+        "status": "Expansion Wave",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Dozee": {
+        "status": "Expansion Wave",
+        "open_roles": 28,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Freshworks": {
+        "status": "Expansion Wave",
+        "open_roles": 23,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Unbox Robotics": {
+        "status": "Expansion Wave",
+        "open_roles": 22,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "STAGE (Shark Tank S2)": {
+        "status": "Expansion Wave",
+        "open_roles": 21,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Bureau": {
+        "status": "Expansion Wave",
+        "open_roles": 17,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Slurrp Farm": {
+        "status": "Expansion Wave",
+        "open_roles": 15,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "SigNoz": {
+        "status": "Expansion Wave",
+        "open_roles": 14,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Razorpay": {
+        "status": "Expansion Wave",
+        "open_roles": 11,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Bolna AI": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Jodo": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Procol": {
+        "status": "Expansion Wave",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Groww": {
+        "status": "Expansion Wave",
+        "open_roles": 8,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Jupiter Money": {
+        "status": "Expansion Wave",
+        "open_roles": 8,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "AssetPlus": {
+        "status": "Expansion Wave",
+        "open_roles": 6,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Atlan": {
+        "status": "Expansion Wave",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Headout": {
+        "status": "Expansion Wave",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "TartanHQ": {
+        "status": "Expansion Wave",
+        "open_roles": 4,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Atomberg": {
+        "status": "Pre-IPO / Liquidity Track",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Algorithmic Biologics": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "AU Small Finance Bank": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Hesper AI": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "PathnSitu": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "PathnSitu Biotechnologies": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "The Sweet Change": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Plane": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 12,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "CRED": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 10,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "FamPay": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 10,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "TrueFoundry": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Observe.AI": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Composio": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 4,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "DevRev": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 1,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Cardboard": {
+        "status": "Steady / Evergreen Reqs",
+        "open_roles": 7,
+        "risk": "Insufficient data"
+      },
+      "Smallest.ai": {
+        "status": "Steady / Evergreen Reqs",
+        "open_roles": 2,
+        "risk": "Insufficient data"
+      },
+      "Bloom Rehab (WTFund)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Cinnamon Kitchen (Shark Tank S3)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Dmodot": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Get-A-Whey (Shark Tank S1)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "InnerGize (WTFund)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Lenskart (Peyush Bansal)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "O3 Security (WTFund)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Prava (WTFund)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Turocrates AI (WTFund)": {
+        "status": "ATS Link Unverified",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "AccioJob": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Actlogica": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Adalat AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "AdilQadri Fragrances (Shark Tank S3)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "AlgoUniversity": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Aloe Ecell": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Apollo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Aravolta": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Atomicwork": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Betterhalf": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Beyond Snack (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "BeyondIRR": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Binks": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Blix (Shark Tank S3)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Blostem": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Blue Tokai Coffee": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "BrowserStack": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Bummer (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "BusinessOnBot": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Capitalmind": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Card91": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "CarDekho Group (Amit Jain)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Cashfree Payments": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Castler": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Cityfurnish": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "ClickPe": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Clinikally": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "CloudTailor": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Codingal": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Conscious Chemist (Shark Tank)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Coulomb AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "CRASTE": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Digio": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Digital Labour Chowk": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Ditto": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Drip Capital": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Enerjazz": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Epifi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Explorex": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Fi Money": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Fold": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "FrontPage": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Goalteller": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "GoldenPi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "GoSats": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "GroMo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Hammer Lifestyle (Shark Tank S1)": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Helloverify": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Hissa": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "IMT Care": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Indiadatahub": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "IndiaGold": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Indus": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Infer": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "InferEdge": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Infinity": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Inito": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Jupiter": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Kalam Labs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Kalpi": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Kambala": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Kodo": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Lab0": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Landeed": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Leena AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "M2P Fintech": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Material Depot": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Morphle Labs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Mprofit": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Neodocs": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      }
+    }
   }
 ]

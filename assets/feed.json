@@ -6,11 +6,11 @@
   "description": "Open-source predictive hiring signals for Indian startups. Heuristic estimates only.",
   "items": [
     {
-      "id": "bosch-india:expansion-wave:2026-12-03",
+      "id": "bosch-india:expansion-wave:2026-12-04",
       "url": "https://careers.smartrecruiters.com/BoschGroup",
       "title": "[Expansion Wave] Bosch India — 35 open roles",
       "content_text": "Actively expanding (35 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Staff Software Engineer, ML / Data Platform Engineer. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-03T00:00:00Z",
+      "date_published": "2026-12-04T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
         "Expansion Wave"
@@ -144,8 +144,8 @@
     {
       "id": "dozee:expansion-wave:2026-12-02",
       "url": "https://jobs.lever.co/dozee",
-      "title": "[Expansion Wave] Dozee — 25 open roles",
-      "content_text": "Actively expanding (25 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Dozee — 28 open roles",
+      "content_text": "Actively expanding (28 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -154,23 +154,6 @@
       "_evidence": [
         {
           "url": "https://jobs.lever.co/dozee",
-          "title": "Careers (3one4 Portfolio)"
-        }
-      ]
-    },
-    {
-      "id": "unbox-robotics:expansion-wave:2026-12-02",
-      "url": "https://unboxrobotics.keka.com/careers/",
-      "title": "[Expansion Wave] Unbox Robotics — 24 open roles",
-      "content_text": "Actively expanding (24 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Senior Backend / Distributed Systems, Product Manager (Core), Enterprise AE / Solutions Engineer. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "Warehouse Robotics",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://unboxrobotics.keka.com/careers/",
           "title": "Careers (3one4 Portfolio)"
         }
       ]
@@ -193,10 +176,27 @@
       ]
     },
     {
+      "id": "unbox-robotics:expansion-wave:2026-12-02",
+      "url": "https://unboxrobotics.keka.com/careers/",
+      "title": "[Expansion Wave] Unbox Robotics — 22 open roles",
+      "content_text": "Actively expanding (22 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Senior Backend / Distributed Systems, Product Manager (Core), Enterprise AE / Solutions Engineer. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "Warehouse Robotics",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://unboxrobotics.keka.com/careers/",
+          "title": "Careers (3one4 Portfolio)"
+        }
+      ]
+    },
+    {
       "id": "stage-shark-tank-s2:expansion-wave:2026-12-02",
       "url": "https://boards.greenhouse.io/stage",
-      "title": "[Expansion Wave] STAGE (Shark Tank S2) — 20 open roles",
-      "content_text": "Actively expanding (20 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] STAGE (Shark Tank S2) — 21 open roles",
+      "content_text": "Actively expanding (21 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "Regional OTT Tech",
@@ -263,7 +263,7 @@
     {
       "id": "razorpay:expansion-wave:2026-10-19",
       "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-      "title": "[Expansion Wave] Razorpay — 12 open roles",
+      "title": "[Expansion Wave] Razorpay — 11 open roles",
       "content_text": "Actively expanding (8 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
       "date_published": "2026-10-19T00:00:00Z",
       "tags": [
@@ -291,23 +291,6 @@
         {
           "url": "https://jobs.ashbyhq.com/bolna",
           "title": "Careers (YC India)"
-        }
-      ]
-    },
-    {
-      "id": "groww:expansion-wave:2026-09-14",
-      "url": "https://boards.greenhouse.io/groww",
-      "title": "[Expansion Wave] Groww — 9 open roles",
-      "content_text": "Actively expanding (3 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-09-14T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://boards.greenhouse.io/groww",
-          "title": "Careers (Scaleup / Fintech)"
         }
       ]
     },
@@ -346,6 +329,23 @@
       ]
     },
     {
+      "id": "groww:expansion-wave:2026-09-14",
+      "url": "https://boards.greenhouse.io/groww",
+      "title": "[Expansion Wave] Groww — 8 open roles",
+      "content_text": "Actively expanding (3 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-09-14T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://boards.greenhouse.io/groww",
+          "title": "Careers (Scaleup / Fintech)"
+        }
+      ]
+    },
+    {
       "id": "jupiter-money:expansion-wave:2026-12-02",
       "url": "https://jupiter.keka.com/careers/",
       "title": "[Expansion Wave] Jupiter Money — 8 open roles",
@@ -359,23 +359,6 @@
         {
           "url": "https://jupiter.keka.com/careers/",
           "title": "Careers (Scaleup / Fintech)"
-        }
-      ]
-    },
-    {
-      "id": "headout:expansion-wave:2026-12-02",
-      "url": "https://jobs.ashbyhq.com/headout",
-      "title": "[Expansion Wave] Headout — 7 open roles",
-      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/headout",
-          "title": "Careers (VC Backed)"
         }
       ]
     },
@@ -414,6 +397,23 @@
       ]
     },
     {
+      "id": "headout:expansion-wave:2026-12-02",
+      "url": "https://jobs.ashbyhq.com/headout",
+      "title": "[Expansion Wave] Headout — 5 open roles",
+      "content_text": "Actively expanding (5 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Technical Product Manager, Senior Backend / Distributed Systems. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://jobs.ashbyhq.com/headout",
+          "title": "Careers (VC Backed)"
+        }
+      ]
+    },
+    {
       "id": "tartanhq:expansion-wave:2026-11-26",
       "url": "https://tartanhq.keka.com/careers/",
       "title": "[Expansion Wave] TartanHQ — 4 open roles",
@@ -431,91 +431,87 @@
       ]
     },
     {
-      "id": "adani-ports:expansion-wave:2026-12-06",
+      "id": "atomberg:pre-ipo-liquidity-track:2026-12-07",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Expansion Wave] Adani Ports — 0 open roles",
-      "content_text": "Actively expanding (0 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "AI / Agents & Infra",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
-          "title": "YourStory (Sun, 06 Dec 2026 08:34:14)"
-        }
-      ]
-    },
-    {
-      "id": "zetwerk-to:expansion-wave:2026-12-06",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Expansion Wave] Zetwerk to — 0 open roles",
-      "content_text": "Actively expanding (0 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "AI / Agents & Infra",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-          "title": "YourStory (Fri, 04 Dec 2026 11:52:25)"
-        },
-        {
-          "url": "https://entrackr.com/snippets/zetwerk-to-acquire-ogo-india-for-rs-8-cr-12865602",
-          "title": "Entrackr (Fri, 04 Dec 2026 13:40)"
-        }
-      ]
-    },
-    {
-      "id": "ezstays:pre-ipo-liquidity-track:2026-12-06",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-IPO / Liquidity Track] EzStays — 0 open roles",
+      "title": "[Pre-IPO / Liquidity Track] Atomberg — 0 open roles",
       "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Platform / SRE Engineer, Financial Controller / FP&A, InfoSec & SOC2 Compliance. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-06T00:00:00Z",
+      "date_published": "2026-12-07T00:00:00Z",
       "tags": [
-        "Indian Tech Startup",
+        "D2C / Retail",
         "Pre-IPO / Liquidity Track"
       ],
       "_evidence": [
         {
-          "url": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
-          "title": "Entrackr (Wed, 02 Dec 2026 12:08)"
+          "url": "https://entrackr.com/news/atomberg-cuts-ipo-size-ahead-of-december-11-launch-12872773",
+          "title": "Entrackr (Mon, 07 Dec 2026 11:06)"
         }
       ]
     },
     {
-      "id": "firstcry-parent:pre-ipo-liquidity-track:2026-12-06",
+      "id": "algorithmic-biologics:pre-ats-cold-pitch-window:2026-12-07",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-IPO / Liquidity Track] FirstCry parent — 0 open roles",
-      "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Staff Platform / SRE Engineer, Financial Controller / FP&A. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-06T00:00:00Z",
+      "title": "[Pre-ATS Cold-Pitch Window] Algorithmic Biologics — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "HealthTech / MedTech",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/algorithmic-biologics-raises-499k-from-gates-foundation-12872865",
+          "title": "Entrackr (Mon, 07 Dec 2026 12:01)"
+        }
+      ]
+    },
+    {
+      "id": "au-small-finance-bank:pre-ats-cold-pitch-window:2026-12-07",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] AU Small Finance Bank — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-07T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
-        "Pre-IPO / Liquidity Track"
+        "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
         {
-          "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
-          "title": "YourStory (Sun, 06 Dec 2026 08:39:43)"
+          "url": "https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments",
+          "title": "YourStory (Mon, 07 Dec 2026 12:48:49)"
         }
       ]
     },
     {
-      "id": "incred:pre-ipo-liquidity-track:2026-12-06",
+      "id": "hesper-ai:pre-ats-cold-pitch-window:2026-12-07",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-IPO / Liquidity Track] InCred — 0 open roles",
-      "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Platform / SRE Engineer, Financial Controller / FP&A, InfoSec & SOC2 Compliance. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-06T00:00:00Z",
+      "title": "[Pre-ATS Cold-Pitch Window] Hesper AI — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-07T00:00:00Z",
       "tags": [
-        "Fintech / Lending",
-        "Pre-IPO / Liquidity Track"
+        "AI / SaaS",
+        "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
         {
-          "url": "https://entrackr.com/news/incred-cuts-fresh-issue-size-to-rs-750-cr-in-rhp-investors-trim-ofs-12861973",
-          "title": "Entrackr (Thu, 03 Dec 2026 11:58)"
+          "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+          "title": "Entrackr (Mon, 07 Dec 2026 17:40)"
+        }
+      ]
+    },
+    {
+      "id": "pathnsitu:pre-ats-cold-pitch-window:2026-12-07",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] PathnSitu — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "HealthTech / MedTech",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
+          "title": "Entrackr (Mon, 07 Dec 2026 10:09)"
         }
       ]
     }
