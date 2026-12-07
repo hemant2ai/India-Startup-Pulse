@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:38:50Z",
-  "upstream_hub_generated_at": "2026-12-06T15:04:01Z",
+  "generated_at": "2026-12-07T04:46:39Z",
+  "upstream_hub_generated_at": "2026-12-06T23:50:26Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
     "total_entities_analyzed": 166,
-    "total_live_open_roles": 557,
+    "total_live_open_roles": 556,
     "expansion_wave_count": 27,
     "pre_ats_window_count": 5,
     "pre_ipo_count": 3,
@@ -25,7 +25,7 @@
     {
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
-      "open_roles": 392,
+      "open_roles": 391,
       "expansion_count": 15,
       "caution_count": 0,
       "top_roles": [
@@ -758,6 +758,13 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
+          "title": "New Initiatives (0-1) - International Business, Raw Materials, Critical Metals",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://scimplify.keka.com/careers/jobdetails/99334",
+          "posted": "2026-12-06"
+        },
+        {
           "title": "Research Associate – Personal Care & Home Care",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
@@ -784,13 +791,6 @@
           "city": "Unspecified",
           "url": "https://scimplify.keka.com/careers/jobdetails/81685",
           "posted": "2026-12-02"
-        },
-        {
-          "title": "Quality Control Manager - Pharma (Hyderabad)",
-          "track": "Generalist / Ops",
-          "city": "Hyderabad",
-          "url": "https://scimplify.keka.com/careers/jobdetails/98703",
-          "posted": "2026-12-01"
         }
       ],
       "sources": [
@@ -2263,7 +2263,7 @@
       "open_roles": 9,
       "fresh_roles_14d": 9,
       "stale_roles_45d": 0,
-      "hiring_delta": 9,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -2482,118 +2482,6 @@
       }
     },
     {
-      "company": "Headout",
-      "slug": "headout",
-      "ecosystem": "VC Backed",
-      "stage": "Series B",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV / Version One / Glade Brook",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "8 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 8,
-      "fresh_roles_14d": 8,
-      "stale_roles_45d": 0,
-      "hiring_delta": -1,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Remote / Hybrid India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/headout",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Product Analyst",
-          "track": "Product Management",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/12182874-e512-405c-8851-13931a5b4c69",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Assistant Manager - Legal & Compliance",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/84c31b1a-1b1c-4449-9382-0a452f191ba7",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Program Manager",
-          "track": "Product Management",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/bf5adc3d-c1f6-4103-be7b-d0e6fe4fd532",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Senior Associate, Finance Operations",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/fe967389-2ccd-4ac2-a66b-b4158a67175e",
-          "posted": "2026-12-03"
-        },
-        {
-          "title": "Business Growth Manager",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/e823abb3-0e92-4def-8a77-e96112a7ef0b",
-          "posted": "2026-12-01"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC Backed)",
-          "url": "https://jobs.ashbyhq.com/headout",
-          "headline": "8 public openings"
-        }
-      ],
-      "signal": {
-        "company": "headout",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 8,
-            "baseline_open": 0,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
       "company": "Jupiter Money",
       "slug": "jupiter-money",
       "ecosystem": "Scaleup / Fintech",
@@ -2710,6 +2598,118 @@
         ],
         "source": "peer_group",
         "note": "Based on 47 peers in cohort: fintech::growth::unknown"
+      }
+    },
+    {
+      "company": "Headout",
+      "slug": "headout",
+      "ecosystem": "VC Backed",
+      "stage": "Series B",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Peak XV / Version One / Glade Brook",
+      "city_hub": "Bengaluru",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-12-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
+      "reasons": [
+        "7 fresh role(s) added in last 14 days across 1 hub(s)."
+      ],
+      "open_roles": 7,
+      "fresh_roles_14d": 7,
+      "stale_roles_45d": 0,
+      "hiring_delta": -1,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)",
+        "Enterprise AE / Solutions Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Remote / Hybrid India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/headout",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Assistant Manager - Legal & Compliance",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/84c31b1a-1b1c-4449-9382-0a452f191ba7",
+          "posted": "2026-12-04"
+        },
+        {
+          "title": "Program Manager",
+          "track": "Product Management",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/bf5adc3d-c1f6-4103-be7b-d0e6fe4fd532",
+          "posted": "2026-12-04"
+        },
+        {
+          "title": "Senior Associate, Finance Operations",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/fe967389-2ccd-4ac2-a66b-b4158a67175e",
+          "posted": "2026-12-03"
+        },
+        {
+          "title": "Business Growth Manager",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/e823abb3-0e92-4def-8a77-e96112a7ef0b",
+          "posted": "2026-12-01"
+        },
+        {
+          "title": "Lead Video Editor",
+          "track": "Design & UX",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/ea98e8ef-d4ad-4c9a-ab50-b6b1a152295f",
+          "posted": "2026-10-19"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC Backed)",
+          "url": "https://jobs.ashbyhq.com/headout",
+          "headline": "7 public openings"
+        }
+      ],
+      "signal": {
+        "company": "headout",
+        "type": "expansion_wave",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "expansion_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 7,
+            "baseline_open": 0,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
       }
     },
     {
@@ -13937,19 +13937,6 @@
     },
     {
       "source": "YourStory",
-      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
-      "published": "Fri, 04 Dec 2026 13:41:08",
-      "summary": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in inflows.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
       "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
       "link": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
       "published": "Sun, 06 Dec 2026 06:30:19",
@@ -13959,32 +13946,6 @@
       "amount_label": "Rs 6",
       "round_stage": "",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-      "link": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
-      "published": "Sun, 06 Dec 2026 08:39:43",
-      "summary": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final d",
-      "categories": [],
-      "company_hint": "FirstCry parent",
-      "amount_label": "Rs 632 cr",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
-      "link": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
-      "published": "Sun, 06 Dec 2026 09:00:35",
-      "summary": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -14002,54 +13963,28 @@
     },
     {
       "source": "YourStory",
-      "title": "Bean to bar: Chocopreneur opportunities at Indian Cacao & Craft Chocolate Festival",
-      "link": "https://yourstory.com/2026/12/indian-cacao-craft-chocolate-festival-entrepreneur-photography",
-      "published": "Fri, 04 Dec 2026 07:17:53",
-      "summary": "In this photo essay, we feature highlights from the fifth edition of the Indian Cacao & Craft Chocolate Festival in Bengaluru.",
+      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+      "published": "Fri, 04 Dec 2026 13:41:08",
+      "summary": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in inflows.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
-      "link": "https://yourstory.com/2026/12/starlink-complied-security-requirements-india",
-      "published": "Fri, 04 Dec 2026 11:56:09",
-      "summary": "The company said it applied for satcom services licences, GMPCS, VSAT, and ISP authorisations in October 2022, which were granted in June 2025 after security compliance.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
-      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
-      "published": "Fri, 04 Dec 2026 12:18:22",
-      "summary": "Isomorph will use the funds to expand its teams in San Francisco and Bengaluru and increase its market presence.",
-      "categories": [],
-      "company_hint": "Isomorph",
-      "amount_label": "$3.5M",
-      "round_stage": "seed",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
-      "link": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
-      "published": "Sun, 06 Dec 2026 08:34:14",
-      "summary": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
+      "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
+      "link": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
+      "published": "Sun, 06 Dec 2026 09:00:35",
+      "summary": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
       "categories": [],
-      "company_hint": "Adani Ports",
-      "amount_label": "Rs 682 cr",
+      "company_hint": "",
+      "amount_label": "",
       "round_stage": "",
-      "event_type": "Expansion / M&A",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -14061,71 +13996,6 @@
       "categories": [],
       "company_hint": "",
       "amount_label": "Rs 27",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (December 04, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-04-2026",
-      "published": "Fri, 04 Dec 2026 08:07:22",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Friday, December 04, 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-      "published": "Fri, 04 Dec 2026 11:52:25",
-      "summary": "The acquisition of OGO Energy will enable Zetwerk to strengthen its energy portfolio and establish a stronger presence in the battery value chain.",
-      "categories": [],
-      "company_hint": "Zetwerk to",
-      "amount_label": "Rs 8 Cr",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-      "published": "Fri, 04 Dec 2026 12:21:20",
-      "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 123",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
-      "link": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
-      "published": "Sun, 06 Dec 2026 13:44:17",
-      "summary": "Walmart-backed Flipkart has asked the RBI to approve transferring its NBFC lending unit to Walmart-controlled PhonePe,",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Fintech & Payments"
-    },
-    {
-      "source": "YourStory",
-      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
-      "published": "Fri, 04 Dec 2026 12:06:42",
-      "summary": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 3",
       "round_stage": "IPO",
       "event_type": "IPO / Public Track",
       "sector": "Indian Tech Startup"
@@ -14145,10 +14015,140 @@
     },
     {
       "source": "YourStory",
-      "title": "Five entrepreneurs who launched new ventures in 2026",
-      "link": "https://yourstory.com/2026/12/five-entrepreneurs-who-launched-new-ventures-in-2026",
-      "published": "Fri, 04 Dec 2026 07:57:18",
-      "summary": "From brain health technology and preventive healthcare to consumer AI and a kitchen-appliance lab, these entrepreneurs are drawing on their past experiences to build businesses in new categories.",
+      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+      "link": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+      "published": "Sun, 06 Dec 2026 08:34:14",
+      "summary": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region.",
+      "categories": [],
+      "company_hint": "Adani Ports",
+      "amount_label": "Rs 682 cr",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
+      "link": "https://yourstory.com/2026/12/starlink-complied-security-requirements-india",
+      "published": "Fri, 04 Dec 2026 11:56:09",
+      "summary": "The company said it applied for satcom services licences, GMPCS, VSAT, and ISP authorisations in October 2022, which were granted in June 2025 after security compliance.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "published": "Fri, 04 Dec 2026 12:06:42",
+      "summary": "The Initial Public Offering (IPO) will comprise a fresh issue of up to Rs 3,350 crore, with no Offer For Sale (OFS) by existing shareholders.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 3",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47",
+      "link": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47",
+      "published": "Mon, 07 Dec 2026 00:59:00",
+      "summary": "The round was led by Z47, and saw particiaption from Lightspeed, Info Edge Ventures, comedian Samay Raina, and Scapia's Anil Goteti.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "$8M",
+      "round_stage": "Series A",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "link": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+      "published": "Fri, 04 Dec 2026 11:52:25",
+      "summary": "The acquisition of OGO Energy will enable Zetwerk to strengthen its energy portfolio and establish a stronger presence in the battery value chain.",
+      "categories": [],
+      "company_hint": "Zetwerk to",
+      "amount_label": "Rs 8 Cr",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "link": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "published": "Sun, 06 Dec 2026 08:39:43",
+      "summary": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final d",
+      "categories": [],
+      "company_hint": "FirstCry parent",
+      "amount_label": "Rs 632 cr",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+      "link": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
+      "published": "Sun, 06 Dec 2026 13:44:17",
+      "summary": "Walmart-backed Flipkart has asked the RBI to approve transferring its NBFC lending unit to Walmart-controlled PhonePe,",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Fintech & Payments"
+    },
+    {
+      "source": "YourStory",
+      "title": "Startup news and updates: daily roundup (December 04, 2026)",
+      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-04-2026",
+      "published": "Fri, 04 Dec 2026 08:07:22",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Friday, December 04, 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "link": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "published": "Fri, 04 Dec 2026 12:21:20",
+      "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 123",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+      "published": "Fri, 04 Dec 2026 12:18:22",
+      "summary": "Isomorph will use the funds to expand its teams in San Francisco and Bengaluru and increase its market presence.",
+      "categories": [],
+      "company_hint": "Isomorph",
+      "amount_label": "$3.5M",
+      "round_stage": "seed",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Shantha Rangaswamy on building Indian women’s cricket; How 4baseCare uses cancer data to build diagnostic tests",
+      "link": "https://yourstory.com/2026/12/shantha-rangaswamy-indian-women-cricket-4basecare-cancer-data-diagnostic-tests",
+      "published": "Mon, 07 Dec 2026 02:00:00",
+      "summary": "Shantha Rangaswamy, the first captain of the national women’s team, reflects on the evolution of women's cricket in India across 50 years. Bengaluru startup 4baseCare is building cancer tests based on genomic data from patients and an AI platform to help docto",
       "categories": [],
       "company_hint": "",
       "amount_label": "",

@@ -3741,7 +3741,7 @@
     "date": "2026-12-06",
     "summary": {
       "total_entities_analyzed": 166,
-      "total_live_open_roles": 557,
+      "total_live_open_roles": 556,
       "expansion_wave_count": 27,
       "pre_ats_window_count": 5,
       "pre_ipo_count": 3,
@@ -3858,14 +3858,14 @@
         "open_roles": 9,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Headout": {
+      "Jupiter Money": {
         "status": "Expansion Wave",
         "open_roles": 8,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Jupiter Money": {
+      "Headout": {
         "status": "Expansion Wave",
-        "open_roles": 8,
+        "open_roles": 7,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "AssetPlus": {

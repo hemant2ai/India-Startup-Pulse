@@ -346,23 +346,6 @@
       ]
     },
     {
-      "id": "headout:expansion-wave:2026-12-02",
-      "url": "https://jobs.ashbyhq.com/headout",
-      "title": "[Expansion Wave] Headout — 8 open roles",
-      "content_text": "Actively expanding (8 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/headout",
-          "title": "Careers (VC Backed)"
-        }
-      ]
-    },
-    {
       "id": "jupiter-money:expansion-wave:2026-12-02",
       "url": "https://jupiter.keka.com/careers/",
       "title": "[Expansion Wave] Jupiter Money — 8 open roles",
@@ -376,6 +359,23 @@
         {
           "url": "https://jupiter.keka.com/careers/",
           "title": "Careers (Scaleup / Fintech)"
+        }
+      ]
+    },
+    {
+      "id": "headout:expansion-wave:2026-12-02",
+      "url": "https://jobs.ashbyhq.com/headout",
+      "title": "[Expansion Wave] Headout — 7 open roles",
+      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://jobs.ashbyhq.com/headout",
+          "title": "Careers (VC Backed)"
         }
       ]
     },

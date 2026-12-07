@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T16:38:50Z",
+  "generated_at": "2026-12-07T04:46:39Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 166,
-    "total_open_roles": 557,
+    "total_open_roles": 556,
     "by_maturity": [
       {
         "maturity": "early",
@@ -18,7 +18,7 @@
       {
         "maturity": "series_b_plus",
         "startups": 13,
-        "open_roles": 211
+        "open_roles": 210
       },
       {
         "maturity": "seed",
@@ -45,7 +45,7 @@
       {
         "city": "Bengaluru",
         "startups": 76,
-        "open_roles": 451
+        "open_roles": 450
       },
       {
         "city": "India",
@@ -102,7 +102,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 392
+        "open_roles": 391
       },
       {
         "sector": "B2B",
@@ -536,7 +536,7 @@
         "City / Category Operations Lead"
       ],
       "tracked_startups": 43,
-      "live_open_roles": 331,
+      "live_open_roles": 330,
       "avg_open_roles": 7.7
     },
     {
@@ -581,6 +581,26 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 6",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Sun, 06 Dec 2026 06:30:19",
+      "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+      "link": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
@@ -599,62 +619,22 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs 6",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Sun, 06 Dec 2026 06:30:19",
-      "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
-      "link": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "FirstCry parent",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
-      "amount_label": "Rs 632 cr",
-      "sector": "AI / Agents & Infra",
+      "amount_label": "Rs 27",
+      "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Sun, 06 Dec 2026 08:39:43",
-      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-      "link": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "published": "Sun, 06 Dec 2026 11:49:23",
+      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Isomorph",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "$3.5M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:18:22",
-      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
-      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -681,18 +661,38 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
-      "amount_label": "Rs 27",
+      "amount_label": "Rs 3",
       "sector": "Indian Tech Startup",
       "source": "YourStory",
-      "published": "Sun, 06 Dec 2026 11:49:23",
-      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
-      "link": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
+      "published": "Fri, 04 Dec 2026 12:06:42",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Principal Platform / SRE Engineer",
         "InfoSec & Compliance Manager",
         "FP&A / Investor Relations Lead",
         "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "$8M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Mon, 07 Dec 2026 00:59:00",
+      "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47",
+      "link": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -718,6 +718,26 @@
       "career_url": ""
     },
     {
+      "company": "FirstCry parent",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 632 cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Sun, 06 Dec 2026 08:39:43",
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "link": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
@@ -738,23 +758,23 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 3",
-      "sector": "Indian Tech Startup",
+      "company": "Isomorph",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$3.5M",
+      "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 04 Dec 2026 12:06:42",
-      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "published": "Fri, 04 Dec 2026 12:18:22",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "link": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager",
-        "FP&A / Investor Relations Lead",
-        "Corporate Legal Counsel"
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
       ],
-      "tracked_in_ats": false,
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
