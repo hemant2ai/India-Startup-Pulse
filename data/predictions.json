@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-07T21:04:51Z",
+  "generated_at": "2026-12-08T08:44:32Z",
   "upstream_hub_generated_at": "2026-12-07T18:11:54Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 162,
+    "total_entities_analyzed": 166,
     "total_live_open_roles": 554,
     "expansion_wave_count": 25,
-    "pre_ats_window_count": 6,
+    "pre_ats_window_count": 10,
     "pre_ipo_count": 1,
     "caution_watchlist_count": 0,
     "unverified_link_count": 9,
     "status_counts": {
       "Expansion Wave": 25,
       "Pre-IPO / Liquidity Track": 1,
-      "Pre-ATS Cold-Pitch Window": 6,
+      "Pre-ATS Cold-Pitch Window": 10,
       "Steady Selective Hiring": 7,
       "Steady / Evergreen Reqs": 2,
       "ATS Link Unverified": 9,
@@ -36,29 +36,29 @@
       ]
     },
     {
-      "sector": "HealthTech / MedTech",
-      "startups": 2,
-      "open_roles": 0,
-      "expansion_count": 2,
-      "caution_count": 0,
-      "top_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ]
-    },
-    {
       "sector": "AI / Agents & Infra",
-      "startups": 2,
+      "startups": 4,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 4,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
         "First GTM / Founder's Office"
+      ]
+    },
+    {
+      "sector": "HealthTech / MedTech",
+      "startups": 3,
+      "open_roles": 0,
+      "expansion_count": 3,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ]
     },
     {
@@ -3289,6 +3289,82 @@
       }
     },
     {
+      "company": "Curefoods",
+      "slug": "curefoods",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Rs 125 Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-07",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 08 Dec 2026 08:07:39)",
+          "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+          "headline": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital"
+        }
+      ],
+      "signal": {
+        "company": "curefoods",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-07",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+            "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
+            "published_at": "Tue, 08 Dec 2026 08:07:39",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
       "company": "Hesper AI",
       "slug": "hesper-ai",
       "ecosystem": "News Radar (Entrackr)",
@@ -3350,6 +3426,234 @@
             "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
             "published_at": "Mon, 07 Dec 2026 17:40",
             "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Mela Ventures",
+      "slug": "mela-ventures",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Rs 440 Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-07",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 08 Dec 2026 00:35:00)",
+          "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
+          "headline": "Mela Ventures raises Rs 440 Cr as first close of Fund II"
+        }
+      ],
+      "signal": {
+        "company": "mela-ventures",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-07",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
+            "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
+            "published_at": "Tue, 08 Dec 2026 00:35:00",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Namma Yatri parent Moving Tech",
+      "slug": "namma-yatri-parent-moving-tech",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "Mobility / Logistics",
+      "vc_backers": "Rs27Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-07",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Mon, 07 Dec 2026 08:29)",
+          "url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
+          "headline": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation"
+        }
+      ],
+      "signal": {
+        "company": "namma-yatri-parent-moving-tech",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-07",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
+            "title": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
+            "published_at": "Mon, 07 Dec 2026 08:29",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Navi",
+      "slug": "navi",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "$100M",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-07",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Tue, 08 Dec 2026 07:12:00)",
+          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
+          "headline": "Navi raises additional $100M from Elevation Capital, Prosus"
+        }
+      ],
+      "signal": {
+        "company": "navi",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-07",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
+            "title": "Navi raises additional $100M from Elevation Capital, Prosus",
+            "published_at": "Tue, 08 Dec 2026 07:12:00",
+            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -3447,8 +3751,8 @@
       "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 105 Cr",
+      "sector": "HealthTech / MedTech",
+      "vc_backers": "Rs105Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-07",
@@ -3465,10 +3769,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -3483,7 +3787,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Mon, 07 Dec 2026 05:07:54)",
+          "label": "YourStory (Mon, 07 Dec 2026 05:07)",
           "url": "https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii",
           "headline": "PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III"
         }
@@ -3500,7 +3804,7 @@
             "kind": "news",
             "url": "https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii",
             "title": "PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III",
-            "published_at": "Mon, 07 Dec 2026 05:07:54",
+            "published_at": "Mon, 07 Dec 2026 05:07",
             "outlet": "YourStory"
           }
         ],
@@ -13581,16 +13885,42 @@
   "news_digest": [
     {
       "source": "YourStory",
-      "title": "Opening a free demat account? Three stock market indicators to understand before you invest",
-      "link": "https://yourstory.com/2026/12/opening-free-demat-account-three-stock-market-indicators-understand-before-invest-",
-      "published": "Mon, 07 Dec 2026 07:35:00",
-      "summary": "Stock price, trading volume, and the 52-week range offer insights into a stock's market performance. Here's how to read these indicators and why they matter. Buying stocks demands more than merely choosing one based on the firm's name or popularity in the mark",
+      "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
+      "link": "https://yourstory.com/2026/12/ladakh-launches-rs-100-cr-startup-fund-targets-200-ventures-annually",
+      "published": "Tue, 08 Dec 2026 03:30:00",
+      "summary": "Ladakh’s Startup Policy 2026 proposes a Rs 100 crore fund to support over 200 startups annually, with at least 30% expected to be women-led.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 100 Cr",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "PrettyJobs uses video and AI to rank candidates, leaving hiring decisions to recruiters",
+      "link": "https://yourstory.com/2026/12/prettyjobs-uses-video-and-ai-to-rank-candidates-leaving-hiring-decisions-to-recruiters",
+      "published": "Tue, 08 Dec 2026 06:44:21",
+      "summary": "Founded by Rahul Manuja, Dubai-based HRtech startup PrettyJobs combines video introductions with AI-assisted recruitment, giving employers insights into candidates without automating selection or rejection. Dubai-based HRtech startup PrettyJobs, founded by Rah",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Razorpay powers 85% of India’s unicorns, since before they were part of the billion-dollar club",
+      "link": "https://yourstory.com/2026/12/razorpay-powers-85-of-indias-unicorns-since-before-they-were-part-of-the-billion-dollar-club-",
+      "published": "Tue, 08 Dec 2026 04:19:51",
+      "summary": "Razorpay powers 85% of India’s unicorns, since before they were part of the billion-dollar club On the Fintech Leaders podcast, Razorpay Co-founder and CEO Harshil Mathur talks about how the company became the payments backbone of India’s digital economy. Ever",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "rs 85",
+      "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
+      "sector": "Fintech & Payments"
     },
     {
       "source": "YourStory",
@@ -13607,28 +13937,15 @@
     },
     {
       "source": "YourStory",
-      "title": "Will captive GCCs become the next big customers for India’s AI startups?",
-      "link": "https://yourstory.com/2026/12/will-captive-gccs-become-the-next-big-customers-for-indias-ai-startups",
-      "published": "Mon, 07 Dec 2026 08:07:05",
-      "summary": "The increasing use of AI across GCCs could create long-term business opportunities for Indian AI companies. But this needs to be approached with caution, especially by large investors. They should evaluate whether the demand is sustainable or part of the broad",
+      "title": "Venture Catalysts forays into listed equities with launch of Ashv Holdings, in partnership with investor Hem Shah and InVed Research",
+      "link": "https://yourstory.com/2026/12/venture-catalysts-forays-into-listed-equities-launch-ashv-holdings-partnership-investor-hem-shah-inved-research",
+      "published": "Tue, 08 Dec 2026 07:39:31",
+      "summary": "It is a SEBI-registered Category III AIF targeting an initial corpus of Rs300 crore for small- and micro-cap equities. Venture Catalysts, along with investor Hem Shah and InVed Research, has launched Ashv Holdings, a SEBI-registered Category III Alternative In",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs300 crore",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "India's AI story will be built by founders, backed by a ‘village of partners’",
-      "link": "https://yourstory.com/2026/12/indias-ai-story-will-be-built-founders-backed-village-partners",
-      "published": "Mon, 07 Dec 2026 08:10:45",
-      "summary": "At Momentum by Google, founders, investors, and policymakers discussed compute, sovereign AI, and market access, and why India must move from consuming AI to creating it.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
+      "event_type": "IPO / Public Track",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13646,68 +13963,16 @@
     },
     {
       "source": "YourStory",
-      "title": "How can small businesses use AI without hiring large teams",
-      "link": "https://yourstory.com/2026/12/small-business-ai",
-      "published": "Mon, 07 Dec 2026 10:44:34",
-      "summary": "Discover eight ways small businesses can use AI to automate tasks, improve marketing, manage customers and grow without hiring large teams.",
+      "title": "AI applications are opening new doors. Is security ready for what's inside?",
+      "link": "https://yourstory.com/2026/12/ai-applications-opening-new-doors-is-security-ready-whats-inside",
+      "published": "Tue, 08 Dec 2026 08:24:13",
+      "summary": "There is a lot of AI in your applications. Join Shilpa Raghunathan of Wiz in a webinar to learn how to spot the risks hiding in your stack, trace the attack paths, and stop threats at runtime.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Telangana unveils 13 new policies, 51 industrial parks at Invest Telangana Global Summit 2026",
-      "link": "https://yourstory.com/2026/12/telangana-unveils-sector-policies-industrial-parks-invest-telangana-global-summit",
-      "published": "Mon, 07 Dec 2026 11:04:25",
-      "summary": "The three-day summit will focus on attracting global investors, accelerating industrial development and tracking the implementation of investment proposals.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (December 7, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-7-2026",
-      "published": "Mon, 07 Dec 2026 08:41:08",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Monday, December 7, 2026. Latest News Surat-based Suvarna Innovations has signed a Memorandum of Understanding (MoU) with the Government of Gujarat t",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "How QUIPU is building the memory layer underneath enterprise AI agents",
-      "link": "https://yourstory.com/2026/11/quipu-building-memory-enterprise-ai-agents",
-      "published": "Mon, 07 Dec 2026 06:44:01",
-      "summary": "AI assistants and agents start from zero every time. QUIPU gives every user, agent, and asset in an enterprise a long-term memory of its own.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "YourNest Venture Capital launches fund IV with corpus of Rs 1,500 Cr",
-      "link": "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr",
-      "published": "Mon, 07 Dec 2026 08:48:41",
-      "summary": "YourNest will primarily invest in deeptech startups at the seed and pre-Series A stages of funding.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 1",
-      "round_stage": "seed",
-      "event_type": "Funding Round",
-      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
@@ -13724,55 +13989,29 @@
     },
     {
       "source": "YourStory",
-      "title": "Atomberg Technologies’ IPO to open on Dec 11",
-      "link": "https://yourstory.com/2026/12/atomberg-technologies-ipo-to-open-on-dec-11",
-      "published": "Mon, 07 Dec 2026 14:16:08",
-      "summary": "The public issue will conclude on December 15, and the bidding for anchor investors will take place on December 10.",
+      "title": "Navi raises additional $100M from Elevation Capital, Prosus",
+      "link": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
+      "published": "Tue, 08 Dec 2026 07:12:00",
+      "summary": "The round comes after the initial investment of $100 million in August, Navi's first institutional capital raise.",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Healthcare focused VC firm HealthKois raises $80M as first close for Fund III",
-      "link": "https://yourstory.com/2026/12/healthcare-vc-firm-healthkois-80-million-first-close-fund-iii",
-      "published": "Mon, 07 Dec 2026 09:01:31",
-      "summary": "Fund III will invest in early-growth and growth stage businesses advancing access, affordability, quality and outcomes across India’s healthcare ecosystem.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "$80M",
+      "company_hint": "Navi",
+      "amount_label": "$100M",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "OYO parent firm PRISM prices IPO at Rs 12-13 per share",
-      "link": "https://yourstory.com/2026/12/oyo-parent-firm-prism-prices-ipo-at-rs-12-13-per-share",
-      "published": "Mon, 07 Dec 2026 13:27:57",
-      "summary": "PRISM founder Ritesh Agarwal said the low price band was based on market feedback and provides an entry point to future shareholders.",
+      "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+      "published": "Tue, 08 Dec 2026 02:00:00",
+      "summary": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving balance-sheet position.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 12",
+      "amount_label": "Rs 3",
       "round_stage": "IPO",
       "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III",
-      "link": "https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii",
-      "published": "Mon, 07 Dec 2026 05:07:54",
-      "summary": "The partnership will draw on HealthQuad’s healthcare investment expertise and global network to support PathnSitu’s international expansion and strengthen its cancer diagnostics portfolio.",
-      "categories": [],
-      "company_hint": "PathnSitu Biotechnologies",
-      "amount_label": "Rs 105 Cr",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "sector": "Fintech & Payments"
     },
     {
       "source": "YourStory",
@@ -13802,6 +14041,19 @@
     },
     {
       "source": "YourStory",
+      "title": "Telangana unveils 13 new policies, 51 industrial parks at Invest Telangana Global Summit 2026",
+      "link": "https://yourstory.com/2026/12/telangana-unveils-sector-policies-industrial-parks-invest-telangana-global-summit",
+      "published": "Mon, 07 Dec 2026 11:04:25",
+      "summary": "The three-day summit will focus on attracting global investors, accelerating industrial development and tracking the implementation of investment proposals.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "EV, Climate & Deeptech"
+    },
+    {
+      "source": "YourStory",
       "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
       "link": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
       "published": "Mon, 07 Dec 2026 15:52:19",
@@ -13815,29 +14067,81 @@
     },
     {
       "source": "YourStory",
-      "title": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
-      "link": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
-      "published": "Mon, 07 Dec 2026 08:29:33",
-      "summary": "Namma Yatri parent Moving Tech has raised Rs 27 crore from the Michael & Susan Dell Foundation, with Narayana Hrudayalaya participating, to expand its zero-commission, driver-first mobility platform into smaller cities.",
+      "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
+      "link": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
+      "published": "Tue, 08 Dec 2026 00:35:00",
+      "summary": "Mela Ventures saw over 90% participation from domestic investors for its second fund and plans to back 16-20 B2B startups.",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 27 Cr",
+      "company_hint": "Mela Ventures",
+      "amount_label": "Rs 440 Cr",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Bank of America's former India CEO Kaku Nakhate is no more",
-      "link": "https://yourstory.com/2026/12/bank-of-americas-former-india-ceo-kaku-nakhate-dies",
-      "published": "Mon, 07 Dec 2026 07:19:16",
-      "summary": "During Kaku Nakhate's 15-year stint as India chief executive, the bank's business grew significantly in the country.",
+      "title": "Atomberg Technologies’ IPO to open on Dec 11",
+      "link": "https://yourstory.com/2026/12/atomberg-technologies-ipo-to-open-on-dec-11",
+      "published": "Mon, 07 Dec 2026 14:16:08",
+      "summary": "The public issue will conclude on December 15, and the bidding for anchor investors will take place on December 10.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
+      "link": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
+      "published": "Tue, 08 Dec 2026 07:25:33",
+      "summary": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 24",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
+      "link": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+      "published": "Tue, 08 Dec 2026 08:07:39",
+      "summary": "The funding will be used by Curefoods for working capital requirements and expansion of Krispy Kreme outlets across the country.",
+      "categories": [],
+      "company_hint": "Curefoods",
+      "amount_label": "Rs 125 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Peak XV launches Future Founders Fellowship for aspiring student entrepreneurs",
+      "link": "https://yourstory.com/2026/12/peak-xv-launches-future-founders-fellowship-for-aspiring-student-entrepreneurs",
+      "published": "Tue, 08 Dec 2026 05:43:27",
+      "summary": "The inaugural cohort of 12 students was selected from IIT Delhi, IIT Bombay, IIT Madras, IIT Kanpur, IIT Kharagpur, and BITS Pilani's Pilani campus. The students will work at Peak XV's portfolio companies, including Sarvam, Digantara, Arintra, Plum, and Apps f",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Fintech & Payments"
+      "event_type": "Expansion / M&A",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "OYO parent firm PRISM prices IPO at Rs 12-13 per share",
+      "link": "https://yourstory.com/2026/12/oyo-parent-firm-prism-prices-ipo-at-rs-12-13-per-share",
+      "published": "Mon, 07 Dec 2026 13:27:57",
+      "summary": "PRISM founder Ritesh Agarwal said the low price band was based on market feedback and provides an entry point to future shareholders.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 12",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "AI / Agents & Infra"
     },
     {
       "source": "Entrackr",

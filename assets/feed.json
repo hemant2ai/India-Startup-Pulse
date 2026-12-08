@@ -482,6 +482,23 @@
       ]
     },
     {
+      "id": "curefoods:pre-ats-cold-pitch-window:2026-12-07",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Curefoods — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "AI / Agents & Infra",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+          "title": "YourStory (Tue, 08 Dec 2026 08:07:39)"
+        }
+      ]
+    },
+    {
       "id": "hesper-ai:pre-ats-cold-pitch-window:2026-12-07",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Hesper AI — 0 open roles",
@@ -495,23 +512,6 @@
         {
           "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
           "title": "Entrackr (Mon, 07 Dec 2026 17:40)"
-        }
-      ]
-    },
-    {
-      "id": "pathnsitu:pre-ats-cold-pitch-window:2026-12-07",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] PathnSitu — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "HealthTech / MedTech",
-        "Pre-ATS Cold-Pitch Window"
-      ],
-      "_evidence": [
-        {
-          "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
-          "title": "Entrackr (Mon, 07 Dec 2026 10:09)"
         }
       ]
     }

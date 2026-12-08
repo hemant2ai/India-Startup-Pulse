@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T21:04:51Z",
+  "generated_at": "2026-12-08T08:44:32Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 162,
+    "total_startups": 166,
     "total_open_roles": 554,
     "by_maturity": [
       {
@@ -22,7 +22,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 7,
+        "startups": 11,
         "open_roles": 0
       },
       {
@@ -44,7 +44,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 73,
+        "startups": 77,
         "open_roles": 449
       },
       {
@@ -110,6 +110,11 @@
         "open_roles": 0
       },
       {
+        "sector": "AI / Agents & Infra",
+        "startups": 4,
+        "open_roles": 0
+      },
+      {
         "sector": "Education",
         "startups": 4,
         "open_roles": 0
@@ -120,18 +125,13 @@
         "open_roles": 0
       },
       {
-        "sector": "Healthcare, Consumer Health and Wellness",
+        "sector": "HealthTech / MedTech",
         "startups": 3,
         "open_roles": 0
       },
       {
-        "sector": "HealthTech / MedTech",
-        "startups": 2,
-        "open_roles": 0
-      },
-      {
-        "sector": "AI / Agents & Infra",
-        "startups": 2,
+        "sector": "Healthcare, Consumer Health and Wellness",
+        "startups": 3,
         "open_roles": 0
       },
       {
@@ -216,6 +216,11 @@
       },
       {
         "sector": "AI / SaaS",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "Mobility / Logistics",
         "startups": 1,
         "open_roles": 0
       },
@@ -508,7 +513,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 101,
+      "tracked_startups": 105,
       "live_open_roles": 22,
       "avg_open_roles": 0.2
     },
@@ -566,6 +571,46 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Expansion / M&A",
       "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 100 Cr",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 03:30:00",
+      "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
+      "link": "https://yourstory.com/2026/12/ladakh-launches-rs-100-cr-startup-fund-targets-200-ventures-annually",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 06:44:21",
+      "title": "PrettyJobs uses video and AI to rank candidates, leaving hiring decisions to recruiters",
+      "link": "https://yourstory.com/2026/12/prettyjobs-uses-video-and-ai-to-rank-candidates-leaving-hiring-decisions-to-recruiters",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
@@ -580,6 +625,86 @@
         "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs300 crore",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 07:39:31",
+      "title": "Venture Catalysts forays into listed equities with launch of Ashv Holdings, in partnership with investor Hem Shah and InVed Research",
+      "link": "https://yourstory.com/2026/12/venture-catalysts-forays-into-listed-equities-launch-ashv-holdings-partnership-investor-hem-shah-inved-research",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Navi",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "$100M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 07:12:00",
+      "title": "Navi raises additional $100M from Elevation Capital, Prosus",
+      "link": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 3",
+      "sector": "Fintech & Payments",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 02:00:00",
+      "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Risk & Credit Underwriting Lead",
+        "Compliance / RBI Regulatory Lead",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "AU Small Finance Bank",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "$100M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Mon, 07 Dec 2026 12:48:49",
+      "title": "AU Small Finance Bank secures $100M financing from AIIB for climate investments",
+      "link": "https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -605,21 +730,41 @@
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "Rs 1",
-      "sector": "Indian Tech Startup",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$200M",
+      "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 08:48:41",
-      "title": "YourNest Venture Capital launches fund IV with corpus of Rs 1,500 Cr",
-      "link": "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr",
+      "published": "Mon, 07 Dec 2026 15:52:19",
+      "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+      "link": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "Founding Product / Growth Lead",
-        "Founder's Office (Generalist)"
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Mela Ventures",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 440 Cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 00:35:00",
+      "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
+      "link": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {
@@ -646,18 +791,58 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
-      "amount_label": "$80M",
+      "amount_label": "Rs 24",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 09:01:31",
-      "title": "Healthcare focused VC firm HealthKois raises $80M as first close for Fund III",
-      "link": "https://yourstory.com/2026/12/healthcare-vc-firm-healthkois-80-million-first-close-fund-iii",
+      "published": "Tue, 08 Dec 2026 07:25:33",
+      "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
+      "link": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
         "MLOps / Inference Engineer",
         "Staff Software / Data Platform Engineer",
         "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Curefoods",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 125 Cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 08:07:39",
+      "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
+      "link": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Tue, 08 Dec 2026 05:43:27",
+      "title": "Peak XV launches Future Founders Fellowship for aspiring student entrepreneurs",
+      "link": "https://yourstory.com/2026/12/peak-xv-launches-future-founders-fellowship-for-aspiring-student-entrepreneurs",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -678,86 +863,6 @@
         "MLOps / Inference Engineer",
         "Principal Platform / SRE Engineer",
         "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "PathnSitu Biotechnologies",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 105 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 05:07:54",
-      "title": "PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III",
-      "link": "https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "AU Small Finance Bank",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "$100M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 12:48:49",
-      "title": "AU Small Finance Bank secures $100M financing from AIIB for climate investments",
-      "link": "https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$200M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 15:52:19",
-      "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
-      "link": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs 27 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Mon, 07 Dec 2026 08:29:33",
-      "title": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
-      "link": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""

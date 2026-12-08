@@ -4363,17 +4363,17 @@
   {
     "date": "2026-12-07",
     "summary": {
-      "total_entities_analyzed": 162,
+      "total_entities_analyzed": 166,
       "total_live_open_roles": 554,
       "expansion_wave_count": 25,
-      "pre_ats_window_count": 6,
+      "pre_ats_window_count": 10,
       "pre_ipo_count": 1,
       "caution_watchlist_count": 0,
       "unverified_link_count": 9,
       "status_counts": {
         "Expansion Wave": 25,
         "Pre-IPO / Liquidity Track": 1,
-        "Pre-ATS Cold-Pitch Window": 6,
+        "Pre-ATS Cold-Pitch Window": 10,
         "Steady Selective Hiring": 7,
         "Steady / Evergreen Reqs": 2,
         "ATS Link Unverified": 9,
@@ -4521,7 +4521,27 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Curefoods": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Hesper AI": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Mela Ventures": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Namma Yatri parent Moving Tech": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Navi": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -4957,26 +4977,6 @@
         "risk": "Insufficient data"
       },
       "M2P Fintech": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Material Depot": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Morphle Labs": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Mprofit": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Neodocs": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"
