@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T01:29:21Z",
+  "generated_at": "2026-12-09T22:49:39Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 566,
-  "history_events_tracked": 1083,
+  "total_live_jobs": 567,
+  "history_events_tracked": 1097,
   "monthly_history": [
     {
       "month": "2025-10",
@@ -51,59 +51,59 @@
     },
     {
       "month": "2026-08",
-      "new_jobs": 15,
-      "mom_pct": 114.3
+      "new_jobs": 14,
+      "mom_pct": 100.0
     },
     {
       "month": "2026-09",
       "new_jobs": 12,
-      "mom_pct": -20.0
+      "mom_pct": -14.3
     },
     {
       "month": "2026-10",
-      "new_jobs": 60,
-      "mom_pct": 400.0
+      "new_jobs": 59,
+      "mom_pct": 391.7
     },
     {
       "month": "2026-11",
       "new_jobs": 130,
-      "mom_pct": 116.7
+      "mom_pct": 120.3
     },
     {
       "month": "2026-12",
-      "new_jobs": 842,
-      "mom_pct": 547.7
+      "new_jobs": 858,
+      "mom_pct": 560.0
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
-      "count": 141,
-      "share_pct": 24.9,
+      "count": 146,
+      "share_pct": 25.7,
       "sample_companies": [
-        "STAGE (Shark Tank S2)",
-        "Groww",
-        "CRED",
+        "Zscaler India",
         "Meesho",
-        "Bosch India"
+        "Bosch India",
+        "AssetPlus",
+        "STAGE (Shark Tank S2)"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 108,
-      "share_pct": 19.1,
+      "count": 109,
+      "share_pct": 19.2,
       "sample_companies": [
+        "NielsenIQ India",
         "Sarvam AI",
+        "Razorpay",
         "Bosch India",
-        "Lokal",
-        "Rubrik India",
-        "Bureau"
+        "Lokal"
       ]
     },
     {
       "role_track": "Operations & People",
-      "count": 98,
-      "share_pct": 17.3,
+      "count": 96,
+      "share_pct": 16.9,
       "sample_companies": [
         "Groww",
         "Razorpay",
@@ -114,35 +114,35 @@
     },
     {
       "role_track": "Systems & Infra",
-      "count": 72,
-      "share_pct": 12.7,
+      "count": 69,
+      "share_pct": 12.2,
       "sample_companies": [
+        "Razorpay",
+        "NielsenIQ India",
         "Bosch India",
-        "Jodo",
         "Lokal",
-        "AEREO",
-        "STAGE (Shark Tank S2)"
+        "AEREO"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 60,
-      "share_pct": 10.6,
+      "count": 59,
+      "share_pct": 10.4,
       "sample_companies": [
+        "NielsenIQ India",
         "Sarvam AI",
         "Headout",
         "Bosch India",
-        "NielsenIQ India",
         "AEREO"
       ]
     },
     {
       "role_track": "Product Management",
-      "count": 38,
-      "share_pct": 6.7,
+      "count": 37,
+      "share_pct": 6.5,
       "sample_companies": [
-        "Headout",
         "NielsenIQ India",
+        "Headout",
         "AEREO",
         "Bosch India",
         "Scimplify"
@@ -150,14 +150,14 @@
     },
     {
       "role_track": "AI / ML & Agents",
-      "count": 20,
-      "share_pct": 3.5,
+      "count": 22,
+      "share_pct": 3.9,
       "sample_companies": [
+        "Bolna AI",
+        "Bosch India",
         "Sarvam AI",
         "NielsenIQ India",
-        "Bolna AI",
-        "Atlan",
-        "Rubrik India"
+        "Atlan"
       ]
     },
     {
@@ -189,76 +189,88 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 259,
-      "share_pct": 45.8,
+      "role_count": 262,
+      "share_pct": 46.2,
       "dominant_stage": "Series A / B",
       "companies": [
-        "STAGE (Shark Tank S2)",
-        "Groww",
-        "Razorpay",
-        "CRED",
+        "Zscaler India",
         "Meesho",
-        "Freshworks"
+        "Bosch India",
+        "AssetPlus",
+        "STAGE (Shark Tank S2)",
+        "Groww"
       ],
       "sample_roles": [
         {
-          "company": "STAGE (Shark Tank S2)",
-          "title": "Global Workday / HRIS - Analyst - Human Capital",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=5978617004",
-          "city": "Delhi NCR"
-        },
-        {
-          "company": "Groww",
-          "title": "Finance Content Writer - Mutual Funds & Wealth Advisory",
-          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
+          "company": "Zscaler India",
+          "title": "Threat Researcher",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266827007",
           "city": "Bengaluru"
         },
         {
-          "company": "Groww",
-          "title": "Surveillance Associate",
-          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
-          "city": "Mumbai"
-        },
-        {
-          "company": "Razorpay",
-          "title": "Executive, Group Compliance",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
+          "company": "Meesho",
+          "title": "Deputy Manager - Treasury",
+          "url": "https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962",
           "city": "Bengaluru"
         },
         {
-          "company": "Razorpay",
-          "title": "Senior Manager, Key Accounts",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
+          "company": "Bosch India",
+          "title": "Product Engineering",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166137368",
+          "city": "Coimbatore"
+        },
+        {
+          "company": "Bosch India",
+          "title": "IN_RBAI_ECR & Project management_IN",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166130709",
           "city": "Bengaluru"
         },
         {
-          "company": "CRED",
-          "title": "regional collection manager (Delhi) - flows",
-          "url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
-          "city": "Delhi NCR"
+          "company": "Bosch India",
+          "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166121769",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AssetPlus",
+          "title": "Relationship Manager- Health Insurance",
+          "url": "https://assetplus.keka.com/careers/jobdetails/99805",
+          "city": "Chennai"
         }
       ]
     },
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 120,
-      "share_pct": 21.2,
+      "role_count": 121,
+      "share_pct": 21.3,
       "dominant_stage": "Series A / B",
       "companies": [
+        "NielsenIQ India",
         "Sarvam AI",
+        "Razorpay",
         "Bosch India",
         "Lokal",
-        "Rubrik India",
-        "Bureau",
-        "AssetPlus"
+        "Rubrik India"
       ],
       "sample_roles": [
+        {
+          "company": "NielsenIQ India",
+          "title": "Sr. Customer Support Analyst",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166125569",
+          "city": "Pune"
+        },
         {
           "company": "Sarvam AI",
           "title": "Enterprise Sales Specialist, Document AI",
           "url": "https://jobs.ashbyhq.com/sarvam/bb8bcab4-3981-4b0b-b03f-100fb3d52c31",
           "city": "Bengaluru"
+        },
+        {
+          "company": "Razorpay",
+          "title": "Manager, Enterprise Partnership",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
+          "city": "Delhi NCR"
         },
         {
           "company": "Bosch India",
@@ -277,26 +289,14 @@
           "title": "Area Manager - Sales Workshop Concept & Service- Bosch Car Service",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165689489",
           "city": "Bengaluru"
-        },
-        {
-          "company": "Rubrik India",
-          "title": "Regional Director/Sales Leader, West (India)",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472",
-          "city": "Mumbai"
-        },
-        {
-          "company": "Bureau",
-          "title": "Pre-Sales Lead – India & SEA (Solutions)",
-          "url": "https://jobs.ashbyhq.com/bureau/610342c1-b337-4e2f-8cc8-c4e35bdfeb38",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 101,
-      "share_pct": 17.8,
+      "role_count": 99,
+      "share_pct": 17.5,
       "dominant_stage": "Series A / B",
       "companies": [
         "Groww",
@@ -348,28 +348,40 @@
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 89,
-      "share_pct": 15.7,
+      "role_count": 86,
+      "share_pct": 15.2,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "Razorpay",
+        "NielsenIQ India",
         "Bosch India",
-        "Jodo",
         "Lokal",
         "AEREO",
-        "STAGE (Shark Tank S2)",
-        "Rubrik India"
+        "STAGE (Shark Tank S2)"
       ],
       "sample_roles": [
         {
-          "company": "Bosch India",
-          "title": "Security Expert",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165995918",
+          "company": "Razorpay",
+          "title": "Associate Business Analyst",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Senior Engineer, IAM with Devops & Secret Management tools (Hashicorp vault/Conjur/Cyberark)",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166146869",
+          "city": "Chennai"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Expert, NIQ One Platform",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166123474",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "IN_RBIN_2WP_Senior System Engineer - Cross domain and Innovation",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165907305",
+          "title": "Security Expert",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165995918",
           "city": "Bengaluru"
         },
         {
@@ -379,21 +391,9 @@
           "city": "Coimbatore"
         },
         {
-          "company": "Jodo",
-          "title": "Business Analyst Intern",
-          "url": "https://jodo.keka.com/careers/jobdetails/162340",
-          "city": "Bengaluru"
-        },
-        {
           "company": "Lokal",
           "title": "Intern - Data Engineering (2027)",
           "url": "https://apply.workable.com/lokal-app/j/31D229996F",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Intern- UAV Systems Engineer (QC08268)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/QXgNo-ehbTVJn_3MwOSiNw5NDE4TbUcuT8pvNjW4CBc=",
           "city": "Bengaluru"
         }
       ]
@@ -458,14 +458,26 @@
       "share_pct": 11.3,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
-        "Sarvam AI",
-        "Headout",
         "Bosch India",
         "NielsenIQ India",
+        "Sarvam AI",
+        "Headout",
         "AEREO",
         "Rubrik India"
       ],
       "sample_roles": [
+        {
+          "company": "Bosch India",
+          "title": "Senior Front End Developer - React and AI Augmentation",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166122818",
+          "city": "Coimbatore"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Software Engineer (Frontend-React)",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166130021",
+          "city": "Chennai"
+        },
         {
           "company": "Sarvam AI",
           "title": "Software Development Engineer 2",
@@ -486,39 +498,39 @@
         },
         {
           "company": "NielsenIQ India",
-          "title": "Software Engineer",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165993369",
-          "city": "Chennai"
-        },
-        {
-          "company": "NielsenIQ India",
           "title": "Senior Software Engineer – Qlik Sense",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165946459",
           "city": "Chennai"
-        },
-        {
-          "company": "AEREO",
-          "title": "GIS Developer (QC09016)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/N0Sr4WwM7zLNgPNpJ4T2nC47WXLsoUNKJnWeQEu9Dek=",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 26,
-      "share_pct": 4.6,
+      "role_count": 28,
+      "share_pct": 4.9,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "Bolna AI",
+        "Bosch India",
         "Sarvam AI",
         "NielsenIQ India",
-        "Bolna AI",
         "Atlan",
-        "Razorpay",
-        "Rubrik India"
+        "Razorpay"
       ],
       "sample_roles": [
+        {
+          "company": "Bolna AI",
+          "title": "Data Scientist",
+          "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bosch India",
+          "title": "Senior Front End Developer - React and AI Augmentation",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166122818",
+          "city": "Coimbatore"
+        },
         {
           "company": "Sarvam AI",
           "title": "Enterprise Sales Specialist, Document AI",
@@ -542,18 +554,6 @@
           "title": "Lead Data Scientist",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164329170",
           "city": "Pune"
-        },
-        {
-          "company": "Bolna AI",
-          "title": "Product Engineer, Voice AI",
-          "url": "https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Atlan",
-          "title": "AI Native Builder - Frontend",
-          "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-          "city": "India"
         }
       ]
     },
@@ -564,14 +564,20 @@
       "share_pct": 4.1,
       "dominant_stage": "Series A / B",
       "companies": [
+        "Bolna AI",
         "Lokal",
         "STAGE (Shark Tank S2)",
         "Bosch India",
         "NielsenIQ India",
-        "Rubrik India",
-        "Sarvam AI"
+        "Rubrik India"
       ],
       "sample_roles": [
+        {
+          "company": "Bolna AI",
+          "title": "Data Scientist",
+          "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
+          "city": "Bengaluru"
+        },
         {
           "company": "Lokal",
           "title": "Intern - Data Engineering (2027)",
@@ -600,12 +606,6 @@
           "company": "STAGE (Shark Tank S2)",
           "title": "Data Engineer - Principal",
           "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264863004",
-          "city": "Delhi NCR"
-        },
-        {
-          "company": "STAGE (Shark Tank S2)",
-          "title": "Data Engineer - Assistant Vice President",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264868004",
           "city": "Delhi NCR"
         }
       ]
@@ -639,18 +639,18 @@
   "seniority_mix": [
     {
       "tier": "Senior / Manager",
-      "count": 207,
-      "share_pct": 36.6
+      "count": 209,
+      "share_pct": 36.9
     },
     {
       "tier": "Mid-Level / Core IC",
       "count": 197,
-      "share_pct": 34.8
+      "share_pct": 34.7
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 95,
-      "share_pct": 16.8
+      "count": 94,
+      "share_pct": 16.6
     },
     {
       "tier": "Entry / Associate / Intern",
@@ -661,7 +661,7 @@
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 28,
+      "total_roles": 29,
       "top_tracks": [
         {
           "track": "Operations & People",
@@ -672,22 +672,22 @@
           "count": 5
         },
         {
-          "track": "GTM & Growth",
+          "track": "AI / ML & Agents",
           "count": 4
         },
         {
-          "track": "AI / ML & Agents",
-          "count": 3
+          "track": "GTM & Growth",
+          "count": 4
         }
       ]
     },
     {
       "stage": "Series A / B",
-      "total_roles": 292,
+      "total_roles": 291,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 74
+          "count": 75
         },
         {
           "track": "Generalist / Ops",
@@ -699,25 +699,25 @@
         },
         {
           "track": "Systems & Infra",
-          "count": 31
+          "count": 29
         }
       ]
     },
     {
       "stage": "Growth / Scaleup / Late",
-      "total_roles": 246,
+      "total_roles": 247,
       "top_tracks": [
         {
           "track": "Generalist / Ops",
-          "count": 70
-        },
-        {
-          "track": "Operations & People",
-          "count": 36
+          "count": 75
         },
         {
           "track": "Systems & Infra",
-          "count": 36
+          "count": 35
+        },
+        {
+          "track": "Operations & People",
+          "count": 34
         },
         {
           "track": "GTM & Growth",
@@ -729,18 +729,18 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 343,
-      "share_pct": 60.6
+      "count": 341,
+      "share_pct": 60.1
     },
     {
       "city": "Delhi NCR",
-      "count": 64,
-      "share_pct": 11.3
+      "count": 65,
+      "share_pct": 11.5
     },
     {
       "city": "Pune",
-      "count": 37,
-      "share_pct": 6.5
+      "count": 36,
+      "share_pct": 6.3
     },
     {
       "city": "Mumbai",
@@ -749,8 +749,8 @@
     },
     {
       "city": "India",
-      "count": 32,
-      "share_pct": 5.7
+      "count": 33,
+      "share_pct": 5.8
     },
     {
       "city": "Chennai",
@@ -768,6 +768,11 @@
       "share_pct": 1.2
     },
     {
+      "city": "Coimbatore",
+      "count": 3,
+      "share_pct": 0.5
+    },
+    {
       "city": "Kolkata",
       "count": 3,
       "share_pct": 0.5
@@ -776,11 +781,6 @@
       "city": "Gujarat",
       "count": 2,
       "share_pct": 0.4
-    },
-    {
-      "city": "Coimbatore",
-      "count": 1,
-      "share_pct": 0.2
     },
     {
       "city": "Remote India",
@@ -799,8 +799,8 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 541,
-    "Remote": 23,
-    "Hybrid": 2
+    "Onsite": 540,
+    "Hybrid": 4,
+    "Remote": 23
   }
 }
