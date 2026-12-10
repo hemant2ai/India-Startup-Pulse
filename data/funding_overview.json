@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-09T22:49:39Z",
+  "generated_at": "2026-12-10T11:41:10Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 160,
-    "total_open_roles": 551,
+    "total_startups": 161,
+    "total_open_roles": 556,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 72,
-        "open_roles": 89
+        "open_roles": 92
       },
       {
         "maturity": "growth",
         "startups": 64,
-        "open_roles": 199
+        "open_roles": 200
       },
       {
         "maturity": "series_b_plus",
-        "startups": 12,
+        "startups": 13,
         "open_roles": 210
       },
       {
         "maturity": "seed",
-        "startups": 6,
+        "startups": 5,
         "open_roles": 0
       },
       {
         "maturity": "series_a",
         "startups": 3,
-        "open_roles": 48
+        "open_roles": 49
       },
       {
         "maturity": "pre_ipo",
-        "startups": 2,
+        "startups": 3,
         "open_roles": 0
       },
       {
@@ -44,8 +44,8 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 73,
-        "open_roles": 445
+        "startups": 74,
+        "open_roles": 450
       },
       {
         "city": "India",
@@ -102,7 +102,7 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 385
+        "open_roles": 390
       },
       {
         "sector": "B2B",
@@ -111,7 +111,7 @@
       },
       {
         "sector": "Indian Tech Startup",
-        "startups": 4,
+        "startups": 5,
         "open_roles": 0
       },
       {
@@ -498,7 +498,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 97,
+      "tracked_startups": 96,
       "live_open_roles": 23,
       "avg_open_roles": 0.2
     },
@@ -515,8 +515,8 @@
         "DevOps / Security Engineer"
       ],
       "tracked_startups": 19,
-      "live_open_roles": 198,
-      "avg_open_roles": 10.4
+      "live_open_roles": 201,
+      "avg_open_roles": 10.6
     },
     {
       "stage_key": "series_b_plus",
@@ -530,9 +530,9 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 42,
-      "live_open_roles": 330,
-      "avg_open_roles": 7.9
+      "tracked_startups": 43,
+      "live_open_roles": 332,
+      "avg_open_roles": 7.7
     },
     {
       "stage_key": "pre_ipo",
@@ -546,32 +546,12 @@
         "FP&A / Investor Relations Lead",
         "Corporate Legal Counsel"
       ],
-      "tracked_startups": 2,
+      "tracked_startups": 3,
       "live_open_roles": 0,
       "avg_open_roles": 0.0
     }
   ],
   "funding_role_predictions": [
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "",
-      "sector": "EV, Climate & Deeptech",
-      "source": "YourStory",
-      "published": "Wed, 09 Dec 2026 03:47:39",
-      "title": "How Pratilipi built for India’s evolving storytelling landscape",
-      "link": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Embedded / Firmware Engineer",
-        "Manufacturing & Supply Ops Lead",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
@@ -588,6 +568,26 @@
         "Compliance / RBI Regulatory Lead",
         "Principal Platform / SRE Engineer",
         "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 100 Cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 10 Dec 2026 06:50:37",
+      "title": "Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits first close to back tech startups and non-metro founders",
+      "link": "https://yourstory.com/2026/12/red-vanda-senhri-100-cr-maiden-scheme-first-close",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -613,15 +613,75 @@
       "career_url": ""
     },
     {
-      "company": "Basil",
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "Series A",
-      "amount_label": "Rs 60 Cr",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 09 Dec 2026 04:12:30",
-      "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
-      "link": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
+      "published": "Wed, 09 Dec 2026 12:08:56",
+      "title": "India Inc's next challenge is finding investment opportunities, not funding: S&P",
+      "link": "https://yourstory.com/2026/12/india-incs-next-challenge-finding-investment-opportunities-not-funding-sp",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Fibe parent",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 424 Cr",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Thu, 10 Dec 2026 07:35:17",
+      "title": "Fibe parent secures Rs 424 Cr from anchor investors; IPO to open on Dec 10",
+      "link": "https://yourstory.com/2026/12/fibe-parent-rs-424-cr-from-anchor-investors-ipo-to-open-on-dec-10-",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 10 Dec 2026 02:00:00",
+      "title": "Razorpay gets leaner ahead of IPO; AI a key differentiator for SMB hiring: LinkedIn",
+      "link": "https://yourstory.com/2026/12/razorpay-gets-leaner-ahead-of-ipoai-a-key-differentiator-for-smb-hiring-linkedin",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Oolka",
+      "event_type": "Funding Round",
+      "round_stage": "Series B",
+      "amount_label": "$45M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 10 Dec 2026 00:30:00",
+      "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+      "link": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
@@ -655,59 +715,19 @@
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$100M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Tue, 08 Dec 2026 12:07:33",
-      "title": "slice raises $100M led by Goodwater Capital and Neo Group",
-      "link": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group",
+      "round_stage": "Pre-Series A",
+      "amount_label": "Rs 15.78 crore",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Wed, 09 Dec 2026 16:20",
+      "title": "Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
+      "link": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 201 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 09 Dec 2026 03:31:43",
-      "title": "Ahead of IPO, PhonePe posts maiden profit of Rs 201 Cr",
-      "link": "https://yourstory.com/2026/12/phonepe-turns-profitable",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 09 Dec 2026 12:08:56",
-      "title": "India Inc's next challenge is finding investment opportunities, not funding: S&P",
-      "link": "https://yourstory.com/2026/12/india-incs-next-challenge-finding-investment-opportunities-not-funding-sp",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)",
+        "Enterprise AE / Performance Marketing",
+        "DevOps / Security Engineer"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -888,26 +908,6 @@
         "InfoSec & Compliance Manager",
         "FP&A / Investor Relations Lead",
         "Corporate Legal Counsel"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "pre-seed",
-      "amount_label": "Rs3.25Cr",
-      "sector": "AI / SaaS",
-      "source": "Entrackr",
-      "published": "Tue, 08 Dec 2026 12:11",
-      "title": "MGS Ventures invests Rs 3.25 Cr in industrial AI startup CLARC AI",
-      "link": "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "Founding Product / Growth Lead",
-        "Founder's Office (Generalist)"
       ],
       "tracked_in_ats": false,
       "career_url": ""

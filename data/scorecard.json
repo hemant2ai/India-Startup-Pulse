@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T22:49:39Z",
-  "total_predictions": 145,
-  "total_resolved": 17,
-  "total_pending": 128,
+  "generated_at": "2026-12-10T11:41:10Z",
+  "total_predictions": 156,
+  "total_resolved": 18,
+  "total_pending": 138,
   "overall_hit_rate": 0.0,
   "min_n_for_scorecard": 30,
   "note": "not_enough_data",
   "by_rules_version": [
     {
       "rules_version": "2.1",
-      "n": 17,
+      "n": 18,
       "hits": 0,
       "precision": 0.0,
       "wilson_ci_low": 0.0,
-      "wilson_ci_high": 0.184,
+      "wilson_ci_high": 0.176,
       "note": "not_enough_data"
     }
   ],
