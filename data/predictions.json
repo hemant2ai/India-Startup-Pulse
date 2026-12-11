@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-10T11:41:10Z",
-  "upstream_hub_generated_at": "2026-12-10T02:10:54Z",
+  "generated_at": "2026-12-11T07:50:33Z",
+  "upstream_hub_generated_at": "2026-12-10T21:50:52Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 161,
-    "total_live_open_roles": 556,
-    "expansion_wave_count": 28,
-    "pre_ats_window_count": 7,
-    "pre_ipo_count": 3,
+    "total_entities_analyzed": 167,
+    "total_live_open_roles": 559,
+    "expansion_wave_count": 26,
+    "pre_ats_window_count": 11,
+    "pre_ipo_count": 4,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 28,
-      "Pre-IPO / Liquidity Track": 3,
-      "Pre-ATS Cold-Pitch Window": 7,
-      "Steady Selective Hiring": 4,
+      "Expansion Wave": 26,
+      "Pre-IPO / Liquidity Track": 4,
+      "Pre-ATS Cold-Pitch Window": 11,
+      "Steady Selective Hiring": 6,
       "Steady / Evergreen Reqs": 2,
       "ATS Link Unverified": 8,
-      "Quiet / Unconfirmed ATS": 109
+      "Quiet / Unconfirmed ATS": 110
     }
   },
   "sector_macro": [
     {
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
-      "open_roles": 390,
-      "expansion_count": 18,
+      "open_roles": 392,
+      "expansion_count": 16,
       "caution_count": 0,
       "top_roles": [
+        "Technical Product Manager",
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead",
-        "Enterprise GTM Manager"
+        "Category / Regional Ops Lead"
       ]
     },
     {
-      "sector": "Indian Tech Startup",
-      "startups": 5,
+      "sector": "D2C / Retail",
+      "startups": 4,
       "open_roles": 0,
-      "expansion_count": 5,
+      "expansion_count": 4,
       "caution_count": 0,
       "top_roles": [
         "Staff Platform / SRE Engineer",
@@ -49,10 +49,23 @@
       ]
     },
     {
-      "sector": "Fintech / Lending",
-      "startups": 2,
+      "sector": "AI / SaaS",
+      "startups": 4,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 4,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ]
+    },
+    {
+      "sector": "Fintech / Lending",
+      "startups": 3,
+      "open_roles": 0,
+      "expansion_count": 3,
       "caution_count": 0,
       "top_roles": [
         "Staff Platform / SRE Engineer",
@@ -63,9 +76,9 @@
     },
     {
       "sector": "AI / Agents & Infra",
-      "startups": 2,
+      "startups": 3,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 3,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
@@ -103,7 +116,7 @@
     {
       "sector": "Warehouse Robotics",
       "startups": 1,
-      "open_roles": 22,
+      "open_roles": 24,
       "expansion_count": 1,
       "caution_count": 0,
       "top_roles": [
@@ -111,19 +124,6 @@
         "Product Manager (Core)",
         "Enterprise AE / Solutions Engineer",
         "Growth / Lifecycle Lead"
-      ]
-    },
-    {
-      "sector": "Regional OTT Tech",
-      "startups": 1,
-      "open_roles": 21,
-      "expansion_count": 1,
-      "caution_count": 0,
-      "top_roles": [
-        "Technical Product Manager",
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer"
       ]
     }
   ],
@@ -153,10 +153,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
+        "Technical Product Manager",
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead",
-        "Enterprise GTM Manager"
+        "Category / Regional Ops Lead"
       ],
       "predicted_hubs": [
         "Bengaluru",
@@ -165,46 +165,46 @@
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Staff Software Engineer be measured in the first 90 days?"
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://careers.smartrecruiters.com/BoschGroup",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "ServiceNow Developer – Service Catalog & Employee Portal",
-          "track": "D2C & Marketplace Ops",
-          "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211209",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "Product Engineering",
-          "track": "Generalist / Ops",
-          "city": "Coimbatore",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166137368",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "IN_RBAI_ECR & Project management_IN",
+          "title": "ITS_Associate_IT Support",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166130709",
-          "posted": "2026-12-09"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166473698",
+          "posted": "2026-12-10"
         },
         {
-          "title": "Senior Front End Developer - React and AI Augmentation",
+          "title": "GenAI/Agentic AI specialists",
           "track": "AI / ML & Agents",
-          "city": "Coimbatore",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166122818",
-          "posted": "2026-12-09"
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166471249",
+          "posted": "2026-12-10"
         },
         {
-          "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
-          "track": "Generalist / Ops",
+          "title": "Reliability Engineer _CV",
+          "track": "Product & Full-Stack",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166121769",
-          "posted": "2026-12-09"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Senior Hardware Design Engineer for Consumer Electronics",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166450636",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Mechanical Design Engineer (Specialist) - Design of an Industrial welding controller",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166449174",
+          "posted": "2026-12-10"
         }
       ],
       "sources": [
@@ -261,12 +261,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (11 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "8 fresh role(s) added in last 14 days across 4 hub(s)."
+        "11 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 8,
+      "fresh_roles_14d": 11,
       "stale_roles_45d": 9,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -289,6 +289,13 @@
       "career_url": "https://jobs.lever.co/meesho",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
+        {
+          "title": "Product Manager II - Voice AI",
+          "track": "Product Management",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+          "posted": "2026-12-10"
+        },
         {
           "title": "Deputy Manager - Treasury",
           "track": "Generalist / Ops",
@@ -316,13 +323,6 @@
           "city": "Bengaluru",
           "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
           "posted": "2026-12-02"
-        },
-        {
-          "title": "Cluster Head -Last Mile -Mumbai",
-          "track": "Generalist / Ops",
-          "city": "Mumbai",
-          "url": "https://jobs.lever.co/meesho/a546643a-d392-43f2-9b29-db7adbedc318",
-          "posted": "2026-12-01"
         }
       ],
       "sources": [
@@ -342,8 +342,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 8,
-            "baseline_open": 27,
+            "net_new_30d": 11,
+            "baseline_open": 24,
             "source": "Lever"
           }
         ],
@@ -354,7 +354,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -362,7 +362,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -376,7 +376,7 @@
       "vc_backers": "Advent / KKR",
       "city_hub": "Bengaluru",
       "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "confidence": "Medium",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -390,10 +390,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Staff Software Engineer",
         "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead"
+        "Category / Regional Ops Lead",
+        "Enterprise GTM Manager"
       ],
       "predicted_hubs": [
         "Bengaluru",
@@ -402,46 +402,46 @@
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+        "How will success for a Staff Software Engineer be measured in the first 90 days?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://careers.smartrecruiters.com/NielsenIQ",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "Digital Content & Learning Technology Specialist",
-          "track": "GTM & Growth",
-          "city": "Pune",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166302571",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "Learning Platform & Customer Education Administrator",
+          "title": "HR Shared Service Employee Experience Specialist",
           "track": "Operations & People",
           "city": "Pune",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166301004",
-          "posted": "2026-12-09"
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166531069",
+          "posted": "2026-12-10"
         },
         {
-          "title": "Learning Analytics & Adoption Consultant",
-          "track": "Generalist / Ops",
-          "city": "Pune",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166297570",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "Data Operations Manager (Stat Ops/CSM)",
+          "title": "Indirect Tax Senior Analyst",
           "track": "Operations & People",
-          "city": "Delhi NCR",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166287050",
-          "posted": "2026-12-09"
+          "city": "Pune",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166520907",
+          "posted": "2026-12-10"
         },
         {
-          "title": "Data Processing Specialist (Quantum and SPSS)",
+          "title": "Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing)",
+          "track": "Product & Full-Stack",
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166460470",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Associate Manager",
           "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166275110",
-          "posted": "2026-12-09"
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166386369",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Senior Research Executives",
+          "track": "Generalist / Ops",
+          "city": "Mumbai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166385329",
+          "posted": "2026-12-10"
         }
       ],
       "sources": [
@@ -455,7 +455,7 @@
         "company": "nielseniq-india",
         "type": "expansion_wave",
         "state": "active",
-        "first_seen": "2026-12-02",
+        "first_seen": "2026-12-03",
         "rule_id": "expansion_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -759,39 +759,39 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "New Initiatives (0-1) - International Business, Raw Materials, Critical Metals",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://scimplify.keka.com/careers/jobdetails/99334",
-          "posted": "2026-12-06"
-        },
-        {
-          "title": "Research Associate – Personal Care & Home Care",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://scimplify.keka.com/careers/jobdetails/99246",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Chief Of Staff - Global Supply",
+          "title": "International Business Operations Manager - Supply Chain, Logistics, and Compliance",
           "track": "Operations & People",
           "city": "Bengaluru",
-          "url": "https://scimplify.keka.com/careers/jobdetails/94078",
-          "posted": "2026-12-03"
+          "url": "https://scimplify.keka.com/careers/jobdetails/100091",
+          "posted": "2026-12-10"
         },
         {
-          "title": "Senior Manager - Technocommercial Hydrometallurgy",
-          "track": "Generalist / Ops",
-          "city": "Mumbai",
-          "url": "https://scimplify.keka.com/careers/jobdetails/98778",
-          "posted": "2026-12-02"
+          "title": "Export-Import Analyst cum MIS (Management Information Systems) Executive",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://scimplify.keka.com/careers/jobdetails/100090",
+          "posted": "2026-12-10"
         },
         {
-          "title": "Assistant Manager -HR (Factory)",
+          "title": "International Trade Compliance Specialist (Rare Earths, Critical Metals & Chemicals)",
           "track": "Operations & People",
-          "city": "Unspecified",
-          "url": "https://scimplify.keka.com/careers/jobdetails/81685",
-          "posted": "2026-12-02"
+          "city": "Bengaluru",
+          "url": "https://scimplify.keka.com/careers/jobdetails/100089",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Executive – Compliance Operations",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://scimplify.keka.com/careers/jobdetails/100088",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Manager - Supply Marketing",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://scimplify.keka.com/careers/jobdetails/100071",
+          "posted": "2026-12-10"
         }
       ],
       "sources": [
@@ -961,7 +961,7 @@
       "right_of_reply_url": "",
       "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 4 hub(s)."
+        "35 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
       "fresh_roles_14d": 35,
@@ -976,7 +976,7 @@
       "predicted_hubs": [
         "Bengaluru",
         "Delhi NCR",
-        "Mumbai"
+        "Remote India"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
@@ -1074,12 +1074,12 @@
       "right_of_reply_url": "",
       "layman_summary": "Actively expanding (27 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "27 fresh role(s) added in last 14 days across 9 hub(s)."
+        "27 fresh role(s) added in last 14 days across 8 hub(s)."
       ],
       "open_roles": 27,
       "fresh_roles_14d": 27,
       "stale_roles_45d": 0,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Senior Backend / Distributed Systems",
@@ -1100,11 +1100,11 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "Associate- Customer Success",
-          "track": "GTM & Growth",
-          "city": "India",
-          "url": "https://jobs.lever.co/dozee/7354dbf0-2047-4718-ad21-e81ec553f468",
-          "posted": "2026-12-09"
+          "title": "Mechanical Design Engineer",
+          "track": "Product & Full-Stack",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/dozee/477b7e16-b914-4b19-baf2-4ae141a791c2",
+          "posted": "2026-12-10"
         },
         {
           "title": "Assistant Manager - Production Engineering",
@@ -1155,6 +1155,118 @@
             "net_new_30d": 27,
             "baseline_open": 0,
             "source": "Lever"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Unbox Robotics",
+      "slug": "unbox-robotics",
+      "ecosystem": "3one4 Portfolio",
+      "stage": "Series A",
+      "maturity": "",
+      "sectors": [],
+      "sector": "Warehouse Robotics",
+      "vc_backers": "3one4 Capital / Beenext / WEH",
+      "city_hub": "Pune",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-12-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Actively expanding (24 recent roles). Good window to apply or pitch directly.",
+      "reasons": [
+        "24 fresh role(s) added in last 14 days across 2 hub(s)."
+      ],
+      "open_roles": 24,
+      "fresh_roles_14d": 24,
+      "stale_roles_45d": 0,
+      "hiring_delta": 2,
+      "predicted_next_roles": [
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)",
+        "Enterprise AE / Solutions Engineer",
+        "Growth / Lifecycle Lead"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR",
+        "Pune"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Senior Backend / Distributed Systems be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://unboxrobotics.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Training and Documentation",
+          "track": "Generalist / Ops",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/149422",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Senior Video Creator",
+          "track": "Generalist / Ops",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/149421",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Systems Engineering",
+          "track": "Systems & Infra",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/143626",
+          "posted": "2026-12-03"
+        },
+        {
+          "title": "Solutions Engineer",
+          "track": "GTM & Growth",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148906",
+          "posted": "2026-12-02"
+        },
+        {
+          "title": "Manager - Software Development",
+          "track": "Generalist / Ops",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/147790",
+          "posted": "2026-12-02"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (3one4 Portfolio)",
+          "url": "https://unboxrobotics.keka.com/careers/",
+          "headline": "24 public openings"
+        }
+      ],
+      "signal": {
+        "company": "unbox-robotics",
+        "type": "expansion_wave",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "expansion_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 24,
+            "baseline_open": 0,
+            "source": "Keka"
           }
         ],
         "confidence": "medium",
@@ -1283,118 +1395,6 @@
       }
     },
     {
-      "company": "Unbox Robotics",
-      "slug": "unbox-robotics",
-      "ecosystem": "3one4 Portfolio",
-      "stage": "Series A",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Warehouse Robotics",
-      "vc_backers": "3one4 Capital / Beenext / WEH",
-      "city_hub": "Pune",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (22 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "22 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 22,
-      "fresh_roles_14d": 22,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer",
-        "Growth / Lifecycle Lead"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR",
-        "Pune"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Senior Backend / Distributed Systems be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://unboxrobotics.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Systems Engineering",
-          "track": "Systems & Infra",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/143626",
-          "posted": "2026-12-03"
-        },
-        {
-          "title": "Solutions Engineer",
-          "track": "GTM & Growth",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148906",
-          "posted": "2026-12-02"
-        },
-        {
-          "title": "Manager - Software Development",
-          "track": "Generalist / Ops",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/147790",
-          "posted": "2026-12-02"
-        },
-        {
-          "title": "Sr Engineer- Procurement (R&D)",
-          "track": "Operations & People",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148721",
-          "posted": "2026-12-01"
-        },
-        {
-          "title": "Configurations Manager",
-          "track": "Generalist / Ops",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148557",
-          "posted": "2026-12-01"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (3one4 Portfolio)",
-          "url": "https://unboxrobotics.keka.com/careers/",
-          "headline": "22 public openings"
-        }
-      ],
-      "signal": {
-        "company": "unbox-robotics",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 22,
-            "baseline_open": 0,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
       "company": "STAGE (Shark Tank S2)",
       "slug": "stage-shark-tank-s2",
       "ecosystem": "Shark Tank India",
@@ -1412,14 +1412,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (21 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (20 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "21 fresh role(s) added in last 14 days across 2 hub(s)."
+        "20 fresh role(s) added in last 14 days across 2 hub(s)."
       ],
-      "open_roles": 21,
-      "fresh_roles_14d": 21,
+      "open_roles": 20,
+      "fresh_roles_14d": 20,
       "stale_roles_45d": 0,
-      "hiring_delta": 0,
+      "hiring_delta": -1,
       "predicted_next_roles": [
         "Technical Product Manager",
         "Senior Backend / Distributed Systems",
@@ -1478,7 +1478,7 @@
         {
           "label": "Careers (Shark Tank India)",
           "url": "https://boards.greenhouse.io/stage",
-          "headline": "21 public openings"
+          "headline": "20 public openings"
         }
       ],
       "signal": {
@@ -1491,7 +1491,7 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 21,
+            "net_new_30d": 20,
             "baseline_open": 0,
             "source": "Greenhouse"
           }
@@ -1506,6 +1506,129 @@
         "predicted_roles": [],
         "source": "insufficient_data",
         "note": "Insufficient peer data (n=2, need 8)"
+      }
+    },
+    {
+      "company": "Razorpay",
+      "slug": "razorpay",
+      "ecosystem": "Scaleup / Fintech",
+      "stage": "Unicorn / Scaleup",
+      "maturity": "early",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "YC / Peak XV / Tiger",
+      "city_hub": "Bengaluru",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-10-19",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Actively expanding (13 recent roles). Good window to apply or pitch directly.",
+      "reasons": [
+        "13 fresh role(s) added in last 14 days across 2 hub(s)."
+      ],
+      "open_roles": 19,
+      "fresh_roles_14d": 13,
+      "stale_roles_45d": 1,
+      "hiring_delta": 6,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Delhi NCR"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?",
+        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Associate Manager, HRBP",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4755657005",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Manager,Growth Marketing",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760744005",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Product Manager I",
+          "track": "Product Management",
+          "city": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Product Manager II",
+          "track": "Product Management",
+          "city": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Senior Executive, Finance",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762396005",
+          "posted": "2026-12-10"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Scaleup / Fintech)",
+          "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+          "headline": "19 public openings"
+        }
+      ],
+      "signal": {
+        "company": "razorpay",
+        "type": "expansion_wave",
+        "state": "active",
+        "first_seen": "2026-10-19",
+        "rule_id": "expansion_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 13,
+            "baseline_open": 6,
+            "source": "Greenhouse"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 20,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -1535,7 +1658,7 @@
       "open_roles": 16,
       "fresh_roles_14d": 4,
       "stale_roles_45d": 8,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1869,253 +1992,6 @@
       }
     },
     {
-      "company": "Plane",
-      "slug": "plane",
-      "ecosystem": "Peak XV Surge",
-      "stage": "Series A",
-      "maturity": "growth",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV Surge / OSS",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2025-12-26",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (2 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "2 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 13,
-      "fresh_roles_14d": 2,
-      "stale_roles_45d": 8,
-      "hiring_delta": 1,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Hyderabad",
-        "India",
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 8 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/plane",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Staff Software Engineer, Backend (Python)",
-          "track": "Systems & Infra",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/plane/d992de0a-dc1f-4db1-8aa0-959edbd21288",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "Product Marketing Manager",
-          "track": "GTM & Growth",
-          "city": "Hyderabad",
-          "url": "https://jobs.ashbyhq.com/plane/87708d0c-0494-4c11-bbc9-b0cf277457c4",
-          "posted": "2026-11-26"
-        },
-        {
-          "title": "Senior Content Marketer",
-          "track": "GTM & Growth",
-          "city": "Hyderabad",
-          "url": "https://jobs.ashbyhq.com/plane/3585f481-3dac-4a62-adaf-9d8641c9b740",
-          "posted": "2026-11-24"
-        },
-        {
-          "title": "Senior Designer (Brand and Marketing)",
-          "track": "GTM & Growth",
-          "city": "Hyderabad",
-          "url": "https://jobs.ashbyhq.com/plane/7b6e3cb9-c722-4ee6-bede-1b7e61a2d7bb",
-          "posted": "2026-11-17"
-        },
-        {
-          "title": "Software Engineer, DevOps",
-          "track": "Systems & Infra",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/plane/0076054c-1df5-4f73-88b0-2af635e20f51",
-          "posted": "2026-10-30"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Peak XV Surge)",
-          "url": "https://jobs.ashbyhq.com/plane",
-          "headline": "13 public openings"
-        }
-      ],
-      "signal": {
-        "company": "plane",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2025-12-26",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 2,
-            "baseline_open": 11,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "ai_ml::growth::unknown",
-        "peer_count": 49,
-        "peer_matched": 49,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
-      }
-    },
-    {
-      "company": "Razorpay",
-      "slug": "razorpay",
-      "ecosystem": "Scaleup / Fintech",
-      "stage": "Unicorn / Scaleup",
-      "maturity": "early",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "YC / Peak XV / Tiger",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-10-19",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "7 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 13,
-      "fresh_roles_14d": 7,
-      "stale_roles_45d": 1,
-      "hiring_delta": 1,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Associate Business Analyst",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "Executive, Group Compliance",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Manager, Enterprise Partnership",
-          "track": "GTM & Growth",
-          "city": "Delhi NCR",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Senior Manager, Key Accounts",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Senior Associate, Emerging Business",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005",
-          "posted": "2026-12-07"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Scaleup / Fintech)",
-          "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-          "headline": "13 public openings"
-        }
-      ],
-      "signal": {
-        "company": "razorpay",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-10-19",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 7,
-            "baseline_open": 6,
-            "source": "Greenhouse"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "fintech::early::unknown",
-        "peer_count": 25,
-        "peer_matched": 19,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
-      }
-    },
-    {
       "company": "Groww",
       "slug": "groww",
       "ecosystem": "Scaleup / Fintech",
@@ -2142,7 +2018,7 @@
       "open_roles": 11,
       "fresh_roles_14d": 5,
       "stale_roles_45d": 5,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -2227,7 +2103,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -2235,7 +2111,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -2350,7 +2226,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -2358,131 +2234,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
-      }
-    },
-    {
-      "company": "CRED",
-      "slug": "cred",
-      "ecosystem": "Scaleup / Fintech",
-      "stage": "Unicorn / Scaleup",
-      "maturity": "early",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV / Ribbit / Tiger",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-08-21",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "3 fresh role(s) added in last 14 days across 4 hub(s)."
-      ],
-      "open_roles": 10,
-      "fresh_roles_14d": 3,
-      "stale_roles_45d": 3,
-      "hiring_delta": 1,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Delhi NCR",
-        "Hyderabad"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 3 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.lever.co/cred",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "lending partnerships",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed",
-          "posted": "2026-12-09"
-        },
-        {
-          "title": "regional collection manager (Delhi) - flows",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "business category lead – UPI + BBPS",
-          "track": "D2C & Marketplace Ops",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/cred/78ee55e7-8b44-4ffc-a566-ab404eeac1ab",
-          "posted": "2026-11-18"
-        },
-        {
-          "title": "product design",
-          "track": "Design & UX",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
-          "posted": "2026-11-06"
-        },
-        {
-          "title": "fraud analytics engineer",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-          "posted": "2026-11-05"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Scaleup / Fintech)",
-          "url": "https://jobs.lever.co/cred",
-          "headline": "10 public openings"
-        }
-      ],
-      "signal": {
-        "company": "cred",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-08-21",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 3,
-            "baseline_open": 7,
-            "source": "Lever"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "fintech::early::unknown",
-        "peer_count": 25,
-        "peer_matched": 19,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -3017,8 +2769,8 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "Lead Product Analyst",
-          "track": "Product Management",
+          "title": "Lead Data Analyst, Product",
+          "track": "Systems & Infra",
           "city": "Bengaluru",
           "url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e",
           "posted": "2026-12-08"
@@ -3199,6 +2951,129 @@
       }
     },
     {
+      "company": "Composio",
+      "slug": "composio",
+      "ecosystem": "VC / AI",
+      "stage": "Seed",
+      "maturity": "early",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Elevation / Lightspeed",
+      "city_hub": "Bengaluru",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-05-08",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Actively expanding (1 recent roles). Good window to apply or pitch directly.",
+      "reasons": [
+        "1 fresh role(s) added in last 14 days across 2 hub(s)."
+      ],
+      "open_roles": 5,
+      "fresh_roles_14d": 1,
+      "stale_roles_45d": 3,
+      "hiring_delta": 1,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?",
+        "I noticed 3 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/composio",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Member Technical Staff - Cloud Infrastructure",
+          "track": "Systems & Infra",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/composio/fd88d7d4-6ccc-438c-985e-d20ab833593a",
+          "posted": "2026-12-10"
+        },
+        {
+          "title": "Product  Ops Intern",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
+          "posted": "2026-10-30"
+        },
+        {
+          "title": "APM - integrations",
+          "track": "Product Management",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/composio/64bda86f-f25f-42f3-9d1a-b6ad3d736ca2",
+          "posted": "2026-10-09"
+        },
+        {
+          "title": "Member Technical Staff - Applied AI Engineer (US Timing)",
+          "track": "AI / ML & Agents",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/composio/a4046674-59ee-41fd-9045-2a7058a467e1",
+          "posted": "2026-09-07"
+        },
+        {
+          "title": "Member of Technical Staff - Enterprise Platform",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
+          "posted": "2026-05-08"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC / AI)",
+          "url": "https://jobs.ashbyhq.com/composio",
+          "headline": "5 public openings"
+        }
+      ],
+      "signal": {
+        "company": "composio",
+        "type": "expansion_wave",
+        "state": "active",
+        "first_seen": "2026-05-08",
+        "rule_id": "expansion_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 1,
+            "baseline_open": 4,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 20,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+      }
+    },
+    {
       "company": "TartanHQ",
       "slug": "tartanhq",
       "ecosystem": "VC / Fintech",
@@ -3312,98 +3187,67 @@
       }
     },
     {
-      "company": "TrueFoundry",
-      "slug": "truefoundry",
-      "ecosystem": "Peak XV Surge",
-      "stage": "Series A",
-      "maturity": "growth",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV Surge / Eniac",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-11-06",
+      "company": "Atomberg",
+      "slug": "atomberg",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "IPO",
+      "maturity": "",
+      "sectors": [],
+      "sector": "D2C / Retail",
+      "vc_backers": "Rs596Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-IPO / Liquidity Track",
+      "first_seen": "2026-12-10",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (0 recent roles). Good window to apply or pitch directly.",
-      "reasons": [],
-      "open_roles": 4,
+      "layman_summary": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.",
+      "reasons": [
+        "Public conversion / SEBI DRHP / ESOP liquidity track detected in open filings & press."
+      ],
+      "open_roles": 0,
       "fresh_roles_14d": 0,
       "stale_roles_45d": 0,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
       ],
       "predicted_hubs": [
-        "Bengaluru",
-        "India"
+        "Bengaluru / Pan-India"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+        "With public-listing preparations underway, what is the expected ESOP exercise/liquidity timeline?"
       ],
-      "direct_jobs_available": true,
-      "career_url": "https://boards.greenhouse.io/truefoundry",
+      "direct_jobs_available": false,
+      "career_url": "",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Developer Relations Engineer",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5484575008?gh_jid=5484575008",
-          "posted": "2026-11-25"
-        },
-        {
-          "title": "GTM Ops",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5444859008?gh_jid=5444859008",
-          "posted": "2026-11-16"
-        },
-        {
-          "title": "Backend Interns",
-          "track": "Systems & Infra",
-          "city": "India",
-          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008",
-          "posted": "2026-02-20"
-        },
-        {
-          "title": "Frontend Intern",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008",
-          "posted": "2026-02-20"
-        }
-      ],
+      "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Careers (Peak XV Surge)",
-          "url": "https://boards.greenhouse.io/truefoundry",
-          "headline": "4 public openings"
+          "label": "Entrackr (Thu, 10 Dec 2026 22:15)",
+          "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+          "headline": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO"
         }
       ],
       "signal": {
-        "company": "truefoundry",
-        "type": "expansion_wave",
+        "company": "atomberg",
+        "type": "pre_ipo",
         "state": "active",
-        "first_seen": "2026-11-06",
-        "rule_id": "expansion_v2",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ipo_v2",
         "rules_version": "2.1",
         "evidence": [
           {
-            "kind": "ats_diff",
-            "net_new_30d": 0,
-            "baseline_open": 4,
-            "source": "Greenhouse"
+            "kind": "news",
+            "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+            "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+            "published_at": "Thu, 10 Dec 2026 22:15",
+            "outlet": "Entrackr"
           }
         ],
         "confidence": "low",
@@ -3411,17 +3255,87 @@
       },
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
       "peer_role_prediction": {
-        "peer_key": "ai_ml::growth::unknown",
-        "peer_count": 49,
-        "peer_matched": 49,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Fibe",
+      "slug": "fibe",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "IPO",
+      "maturity": "",
+      "sectors": [],
+      "sector": "Fintech / Lending",
+      "vc_backers": "Rs424Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-IPO / Liquidity Track",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.",
+      "reasons": [
+        "Public conversion / SEBI DRHP / ESOP liquidity track detected in open filings & press."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Staff Platform / SRE Engineer",
+        "Financial Controller / FP&A",
+        "InfoSec & SOC2 Compliance",
+        "Corporate Legal Counsel"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "With public-listing preparations underway, what is the expected ESOP exercise/liquidity timeline?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Thu, 10 Dec 2026 10:48)",
+          "url": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625",
+          "headline": "Fibe raises Rs 424 Cr from anchor investors"
+        }
+      ],
+      "signal": {
+        "company": "fibe",
+        "type": "pre_ipo",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ipo_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625",
+            "title": "Fibe raises Rs 424 Cr from anchor investors",
+            "published_at": "Thu, 10 Dec 2026 10:48",
+            "outlet": "Entrackr"
+          }
         ],
-        "source": "peer_group",
-        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
       }
     },
     {
@@ -3486,82 +3400,6 @@
             "title": "Fibe parent secures Rs 424 Cr from anchor investors; IPO to open on Dec 10",
             "published_at": "Thu, 10 Dec 2026 07:35:17",
             "outlet": "YourStory"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "InCred Holdings",
-      "slug": "incred-holdings",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "IPO",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Rs445Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-IPO / Liquidity Track",
-      "first_seen": "2026-12-10",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.",
-      "reasons": [
-        "Public conversion / SEBI DRHP / ESOP liquidity track detected in open filings & press."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance",
-        "Corporate Legal Counsel"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "With public-listing preparations underway, what is the expected ESOP exercise/liquidity timeline?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Tue, 08 Dec 2026 23:01)",
-          "url": "https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512",
-          "headline": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO"
-        }
-      ],
-      "signal": {
-        "company": "incred-holdings",
-        "type": "pre_ipo",
-        "state": "active",
-        "first_seen": "2026-12-10",
-        "rule_id": "pre_ipo_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512",
-            "title": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO",
-            "published_at": "Tue, 08 Dec 2026 23:01",
-            "outlet": "Entrackr"
           }
         ],
         "confidence": "low",
@@ -3653,166 +3491,14 @@
       }
     },
     {
-      "company": "Basil",
-      "slug": "basil",
-      "ecosystem": "News Radar (YourStory)",
-      "stage": "Series A",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Rs60Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-10",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "YourStory (Wed, 09 Dec 2026 04:12)",
-          "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
-          "headline": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures"
-        }
-      ],
-      "signal": {
-        "company": "basil",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-10",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
-            "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
-            "published_at": "Wed, 09 Dec 2026 04:12",
-            "outlet": "YourStory"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Curefoods",
-      "slug": "curefoods",
+      "company": "AgentPhone",
+      "slug": "agentphone",
       "ecosystem": "News Radar (Entrackr)",
-      "stage": "Reported in News",
+      "stage": "Seed",
       "maturity": "",
       "sectors": [],
-      "sector": "D2C / Retail",
-      "vc_backers": "Rs125Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-10",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Tue, 08 Dec 2026 13:55)",
-          "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
-          "headline": "Curefoods raises Rs 125 Cr from BlackSoil"
-        }
-      ],
-      "signal": {
-        "company": "curefoods",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-10",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
-            "title": "Curefoods raises Rs 125 Cr from BlackSoil",
-            "published_at": "Tue, 08 Dec 2026 13:55",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Curium",
-      "slug": "curium",
-      "ecosystem": "News Radar (YourStory)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "$9M",
+      "sector": "AI / SaaS",
+      "vc_backers": "$4.5Mn",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-10",
@@ -3847,13 +3533,13 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Wed, 09 Dec 2026 15:00:00)",
-          "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
-          "headline": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners"
+          "label": "Entrackr (Thu, 10 Dec 2026 20:57)",
+          "url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753",
+          "headline": "AgentPhone raises $4.5 Mn in seed round"
         }
       ],
       "signal": {
-        "company": "curium",
+        "company": "agentphone",
         "type": "pre_ats_window",
         "state": "active",
         "first_seen": "2026-12-10",
@@ -3862,9 +3548,161 @@
         "evidence": [
           {
             "kind": "news",
-            "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
-            "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
-            "published_at": "Wed, 09 Dec 2026 15:00:00",
+            "url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753",
+            "title": "AgentPhone raises $4.5 Mn in seed round",
+            "published_at": "Thu, 10 Dec 2026 20:57",
+            "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "AtomCrest",
+      "slug": "atomcrest",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Pre-Seed",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / SaaS",
+      "vc_backers": "Rs10Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Thu, 10 Dec 2026 13:20)",
+          "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+          "headline": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest"
+        }
+      ],
+      "signal": {
+        "company": "atomcrest",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+            "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+            "published_at": "Thu, 10 Dec 2026 13:20",
+            "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Consumer health brand Frido",
+      "slug": "consumer-health-brand-frido",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Rs 250 Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Fri, 11 Dec 2026 07:39:09)",
+          "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+          "headline": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed"
+        }
+      ],
+      "signal": {
+        "company": "consumer-health-brand-frido",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+            "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+            "published_at": "Fri, 11 Dec 2026 07:39:09",
             "outlet": "YourStory"
           }
         ],
@@ -3881,14 +3719,102 @@
       }
     },
     {
-      "company": "EarthEn Energy",
-      "slug": "earthen-energy",
+      "company": "Curium",
+      "slug": "curium",
       "ecosystem": "News Radar (Entrackr)",
       "stage": "Seed",
       "maturity": "",
       "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "$4.2Mn",
+      "sector": "AI / SaaS",
+      "vc_backers": "$9Mn",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Thu, 10 Dec 2026 10:25)",
+          "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
+          "headline": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners"
+        },
+        {
+          "label": "YourStory (Wed, 09 Dec 2026 15:00)",
+          "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
+          "headline": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners"
+        }
+      ],
+      "signal": {
+        "company": "curium",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
+            "title": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners",
+            "published_at": "Thu, 10 Dec 2026 10:25",
+            "outlet": "Entrackr"
+          },
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
+            "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+            "published_at": "Wed, 09 Dec 2026 15:00",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Freshleaf Tea",
+      "slug": "freshleaf-tea",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Seed",
+      "maturity": "",
+      "sectors": [],
+      "sector": "D2C / Retail",
+      "vc_backers": "Reported Signal",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-10",
@@ -3923,13 +3849,13 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Tue, 08 Dec 2026 20:22)",
-          "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
-          "headline": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC"
+          "label": "Entrackr (Thu, 10 Dec 2026 13:18)",
+          "url": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515",
+          "headline": "Freshleaf Tea raises seed funding led by Mount Judi India Micro Fund"
         }
       ],
       "signal": {
-        "company": "earthen-energy",
+        "company": "freshleaf-tea",
         "type": "pre_ats_window",
         "state": "active",
         "first_seen": "2026-12-10",
@@ -3938,9 +3864,9 @@
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
-            "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
-            "published_at": "Tue, 08 Dec 2026 20:22",
+            "url": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515",
+            "title": "Freshleaf Tea raises seed funding led by Mount Judi India Micro Fund",
+            "published_at": "Thu, 10 Dec 2026 13:18",
             "outlet": "Entrackr"
           }
         ],
@@ -3957,14 +3883,14 @@
       }
     },
     {
-      "company": "Ecozen",
-      "slug": "ecozen",
+      "company": "Frido",
+      "slug": "frido",
       "ecosystem": "News Radar (Entrackr)",
       "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "$10Mn",
+      "sector": "D2C / Retail",
+      "vc_backers": "Rs250Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-10",
@@ -3999,13 +3925,13 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Tue, 08 Dec 2026 17:11)",
-          "url": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454",
-          "headline": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility"
+          "label": "Entrackr (Thu, 10 Dec 2026 21:12)",
+          "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
+          "headline": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed"
         }
       ],
       "signal": {
-        "company": "ecozen",
+        "company": "frido",
         "type": "pre_ats_window",
         "state": "active",
         "first_seen": "2026-12-10",
@@ -4014,85 +3940,9 @@
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454",
-            "title": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility",
-            "published_at": "Tue, 08 Dec 2026 17:11",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Navi",
-      "slug": "navi",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Series B",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Fintech / Lending",
-      "vc_backers": "$100Mn",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-10",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Tue, 08 Dec 2026 11:33)",
-          "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014",
-          "headline": "Navi raises additional $100 Mn from Elevation Capital and Prosus"
-        }
-      ],
-      "signal": {
-        "company": "navi",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-10",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014",
-            "title": "Navi raises additional $100 Mn from Elevation Capital and Prosus",
-            "published_at": "Tue, 08 Dec 2026 11:33",
+            "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
+            "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
+            "published_at": "Thu, 10 Dec 2026 21:12",
             "outlet": "Entrackr"
           }
         ],
@@ -4111,12 +3961,12 @@
     {
       "company": "Oolka",
       "slug": "oolka",
-      "ecosystem": "News Radar (YourStory)",
+      "ecosystem": "News Radar (Entrackr)",
       "stage": "Series B",
       "maturity": "",
       "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "$45M",
+      "sector": "AI / SaaS",
+      "vc_backers": "$45Mn",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-10",
@@ -4151,7 +4001,12 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Thu, 10 Dec 2026 00:30:00)",
+          "label": "Entrackr (Thu, 10 Dec 2026 09:17)",
+          "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+          "headline": "Oolka raises $45 Mn in Series B round led by Bessemer"
+        },
+        {
+          "label": "YourStory (Thu, 10 Dec 2026 00:30)",
           "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
           "headline": "Oolka raises $45M in Series B led by Bessemer Venture Partners"
         }
@@ -4166,9 +4021,16 @@
         "evidence": [
           {
             "kind": "news",
+            "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+            "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
+            "published_at": "Thu, 10 Dec 2026 09:17",
+            "outlet": "Entrackr"
+          },
+          {
+            "kind": "news",
             "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
             "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
-            "published_at": "Thu, 10 Dec 2026 00:30:00",
+            "published_at": "Thu, 10 Dec 2026 00:30",
             "outlet": "YourStory"
           }
         ],
@@ -4182,6 +4044,434 @@
         "predicted_roles": [],
         "source": "insufficient_data",
         "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "TBX",
+      "slug": "tbx",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Series C",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "$30M",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Fri, 11 Dec 2026 05:53:10)",
+          "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+          "headline": "Fintech startup TBX raises $30M in Series C round led by Unbound"
+        }
+      ],
+      "signal": {
+        "company": "tbx",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+            "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+            "published_at": "Fri, 11 Dec 2026 05:53:10",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "The Healthy Binge",
+      "slug": "the-healthy-binge",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Seed",
+      "maturity": "",
+      "sectors": [],
+      "sector": "D2C / Retail",
+      "vc_backers": "Rs7.5Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Thu, 10 Dec 2026 09:07)",
+          "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+          "headline": "The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC"
+        }
+      ],
+      "signal": {
+        "company": "the-healthy-binge",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+            "title": "The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
+            "published_at": "Thu, 10 Dec 2026 09:07",
+            "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Xflow",
+      "slug": "xflow",
+      "ecosystem": "News Radar (Entrackr)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "Fintech / Lending",
+      "vc_backers": "Reported Signal",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Entrackr (Thu, 10 Dec 2026 06:00)",
+          "url": "https://entrackr.com/snippets/xflow-secures-visa-principal-membership-to-issue-foreign-currency-cards-from-gift-city-12893011",
+          "headline": "Xflow secures Visa principal membership to issue foreign currency cards from GIFT City"
+        }
+      ],
+      "signal": {
+        "company": "xflow",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/snippets/xflow-secures-visa-principal-membership-to-issue-foreign-currency-cards-from-gift-city-12893011",
+            "title": "Xflow secures Visa principal membership to issue foreign currency cards from GIFT City",
+            "published_at": "Thu, 10 Dec 2026 06:00",
+            "outlet": "Entrackr"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "ZFunds",
+      "slug": "zfunds",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Rs 50 Cr",
+      "city_hub": "Bengaluru / Pan-India",
+      "signal_status": "Pre-ATS Cold-Pitch Window",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "reasons": [
+        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru / Pan-India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "YourStory (Fri, 11 Dec 2026 06:24:48)",
+          "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+          "headline": "ZFunds raises Rs 50 Cr led by Elevation Capital"
+        }
+      ],
+      "signal": {
+        "company": "zfunds",
+        "type": "pre_ats_window",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "pre_ats_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+            "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
+            "published_at": "Fri, 11 Dec 2026 06:24:48",
+            "outlet": "YourStory"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Plane",
+      "slug": "plane",
+      "ecosystem": "Peak XV Surge",
+      "stage": "Series A",
+      "maturity": "growth",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Peak XV Surge / OSS",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2025-12-26",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (13 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "13 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 13,
+      "fresh_roles_14d": 2,
+      "stale_roles_45d": 8,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Hyderabad",
+        "India",
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?",
+        "I noticed 8 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/plane",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Staff Software Engineer, Backend (Python)",
+          "track": "Systems & Infra",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/plane/d992de0a-dc1f-4db1-8aa0-959edbd21288",
+          "posted": "2026-12-09"
+        },
+        {
+          "title": "Product Marketing Manager",
+          "track": "GTM & Growth",
+          "city": "Hyderabad",
+          "url": "https://jobs.ashbyhq.com/plane/87708d0c-0494-4c11-bbc9-b0cf277457c4",
+          "posted": "2026-11-26"
+        },
+        {
+          "title": "Senior Content Marketer",
+          "track": "GTM & Growth",
+          "city": "Hyderabad",
+          "url": "https://jobs.ashbyhq.com/plane/3585f481-3dac-4a62-adaf-9d8641c9b740",
+          "posted": "2026-11-24"
+        },
+        {
+          "title": "Senior Designer (Brand and Marketing)",
+          "track": "GTM & Growth",
+          "city": "Hyderabad",
+          "url": "https://jobs.ashbyhq.com/plane/7b6e3cb9-c722-4ee6-bede-1b7e61a2d7bb",
+          "posted": "2026-11-17"
+        },
+        {
+          "title": "Software Engineer, DevOps",
+          "track": "Systems & Infra",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/plane/0076054c-1df5-4f73-88b0-2af635e20f51",
+          "posted": "2026-10-30"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Peak XV Surge)",
+          "url": "https://jobs.ashbyhq.com/plane",
+          "headline": "13 public openings"
+        }
+      ],
+      "signal": {
+        "company": "plane",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2025-12-26",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 2,
+            "baseline_open": 11,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "ai_ml::growth::unknown",
+        "peer_count": 49,
+        "peer_matched": 49,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
       }
     },
     {
@@ -4307,6 +4597,130 @@
       }
     },
     {
+      "company": "CRED",
+      "slug": "cred",
+      "ecosystem": "Scaleup / Fintech",
+      "stage": "Unicorn / Scaleup",
+      "maturity": "early",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Peak XV / Ribbit / Tiger",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-08-21",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (6 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "6 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 6,
+      "fresh_roles_14d": 1,
+      "stale_roles_45d": 2,
+      "hiring_delta": -4,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Delhi NCR",
+        "Hyderabad"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?",
+        "I noticed 2 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.lever.co/cred",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "regional collection manager (Delhi) - flows",
+          "track": "Generalist / Ops",
+          "city": "Delhi NCR",
+          "url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
+          "posted": "2026-12-08"
+        },
+        {
+          "title": "product design",
+          "track": "Design & UX",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
+          "posted": "2026-11-06"
+        },
+        {
+          "title": "fraud analytics engineer",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
+          "posted": "2026-11-05"
+        },
+        {
+          "title": "issuance growth lead",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/cred/224c14b0-0317-4512-b380-60c8acb2d4c2",
+          "posted": "2026-10-30"
+        },
+        {
+          "title": "area collections manager hyderabad -flows",
+          "track": "Generalist / Ops",
+          "city": "Hyderabad",
+          "url": "https://jobs.lever.co/cred/8b535f0b-1c68-4982-95b0-91f9edb5945e",
+          "posted": "2026-08-21"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Scaleup / Fintech)",
+          "url": "https://jobs.lever.co/cred",
+          "headline": "6 public openings"
+        }
+      ],
+      "signal": {
+        "company": "cred",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-08-21",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 1,
+            "baseline_open": 5,
+            "source": "Lever"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 20,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+      }
+    },
+    {
       "company": "Observe.AI",
       "slug": "observe-ai",
       "ecosystem": "VC / AI",
@@ -4326,19 +4740,19 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Healthy steady hiring (5 open roles); no restructuring flags spotted in open data.",
+      "layman_summary": "Healthy steady hiring (4 open roles); no restructuring flags spotted in open data.",
       "reasons": [
-        "5 active ATS posting(s) sustained cleanly."
+        "4 active ATS posting(s) sustained cleanly."
       ],
-      "open_roles": 5,
+      "open_roles": 4,
       "fresh_roles_14d": 1,
-      "stale_roles_45d": 2,
-      "hiring_delta": 0,
+      "stale_roles_45d": 1,
+      "hiring_delta": -1,
       "predicted_next_roles": [
         "Founding AI Engineer",
-        "Technical Product Manager",
         "Staff Software Engineer",
-        "ML / Data Platform Engineer"
+        "ML / Data Platform Engineer",
+        "Category / Regional Ops Lead"
       ],
       "predicted_hubs": [
         "Bengaluru"
@@ -4346,7 +4760,7 @@
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
         "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 2 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://boards.greenhouse.io/observeai",
@@ -4379,20 +4793,13 @@
           "city": "Bengaluru",
           "url": "https://www.observe.ai/position?gh_jid=5409244008",
           "posted": "2026-09-02"
-        },
-        {
-          "title": "Staff Infrastructure Security Engineer",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://www.observe.ai/position?gh_jid=5153312008",
-          "posted": "2026-08-12"
         }
       ],
       "sources": [
         {
           "label": "Careers (VC / AI)",
           "url": "https://boards.greenhouse.io/observeai",
-          "headline": "5 public openings"
+          "headline": "4 public openings"
         }
       ],
       "signal": {
@@ -4406,7 +4813,7 @@
           {
             "kind": "ats_diff",
             "net_new_30d": 1,
-            "baseline_open": 4,
+            "baseline_open": 3,
             "source": "Greenhouse"
           }
         ],
@@ -4425,22 +4832,22 @@
       }
     },
     {
-      "company": "Composio",
-      "slug": "composio",
-      "ecosystem": "VC / AI",
-      "stage": "Seed",
-      "maturity": "early",
+      "company": "TrueFoundry",
+      "slug": "truefoundry",
+      "ecosystem": "Peak XV Surge",
+      "stage": "Series A",
+      "maturity": "growth",
       "sectors": [
         "ai_ml",
         "fintech",
         "b2b_saas"
       ],
       "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Elevation / Lightspeed",
+      "vc_backers": "Peak XV Surge / Eniac",
       "city_hub": "Bengaluru",
       "signal_status": "Steady Selective Hiring",
-      "first_seen": "2026-05-08",
-      "confidence": "Medium",
+      "first_seen": "2026-11-06",
+      "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
@@ -4450,7 +4857,7 @@
       ],
       "open_roles": 4,
       "fresh_roles_14d": 0,
-      "stale_roles_45d": 3,
+      "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
@@ -4459,58 +4866,58 @@
         "Product Engineer"
       ],
       "predicted_hubs": [
-        "Bengaluru"
+        "Bengaluru",
+        "India"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?",
-        "I noticed 3 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
       ],
       "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/composio",
+      "career_url": "https://boards.greenhouse.io/truefoundry",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "Product  Ops Intern",
+          "title": "Developer Relations Engineer",
+          "track": "Product & Full-Stack",
+          "city": "Bengaluru",
+          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5484575008?gh_jid=5484575008",
+          "posted": "2026-11-25"
+        },
+        {
+          "title": "GTM Ops",
           "track": "Operations & People",
           "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
-          "posted": "2026-10-30"
+          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5444859008?gh_jid=5444859008",
+          "posted": "2026-11-16"
         },
         {
-          "title": "APM - integrations",
-          "track": "Product Management",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/64bda86f-f25f-42f3-9d1a-b6ad3d736ca2",
-          "posted": "2026-10-09"
-        },
-        {
-          "title": "Member Technical Staff - Applied AI Engineer (US Timing)",
-          "track": "AI / ML & Agents",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/a4046674-59ee-41fd-9045-2a7058a467e1",
-          "posted": "2026-09-07"
-        },
-        {
-          "title": "Member of Technical Staff - Enterprise Platform",
+          "title": "Backend Interns",
           "track": "Systems & Infra",
+          "city": "India",
+          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5126892008?gh_jid=5126892008",
+          "posted": "2026-02-20"
+        },
+        {
+          "title": "Frontend Intern",
+          "track": "Product & Full-Stack",
           "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
-          "posted": "2026-05-08"
+          "url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008",
+          "posted": "2026-02-20"
         }
       ],
       "sources": [
         {
-          "label": "Careers (VC / AI)",
-          "url": "https://jobs.ashbyhq.com/composio",
+          "label": "Careers (Peak XV Surge)",
+          "url": "https://boards.greenhouse.io/truefoundry",
           "headline": "4 public openings"
         }
       ],
       "signal": {
-        "company": "composio",
+        "company": "truefoundry",
         "type": "steady",
         "state": "active",
-        "first_seen": "2026-05-08",
+        "first_seen": "2026-11-06",
         "rule_id": "steady_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -4518,17 +4925,17 @@
             "kind": "ats_diff",
             "net_new_30d": 0,
             "baseline_open": 4,
-            "source": "Ashby"
+            "source": "Greenhouse"
           }
         ],
-        "confidence": "medium",
+        "confidence": "low",
         "caveats": []
       },
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
       "peer_role_prediction": {
-        "peer_key": "fintech::early::unknown",
-        "peer_count": 25,
-        "peer_matched": 19,
+        "peer_key": "ai_ml::growth::unknown",
+        "peer_count": 49,
+        "peer_matched": 49,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -4536,7 +4943,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
       }
     },
     {
@@ -4746,7 +5153,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -4754,7 +5161,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -4850,7 +5257,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 20,
+        "peer_matched": 21,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -4858,7 +5265,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+        "note": "Based on 21 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -5945,7 +6352,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -5953,7 +6360,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -7059,7 +7466,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 20,
+        "peer_matched": 21,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -7067,7 +7474,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+        "note": "Based on 21 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -7135,7 +7542,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -7143,7 +7550,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -7430,7 +7837,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -7438,7 +7845,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -8172,7 +8579,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -8180,7 +8587,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -8554,6 +8961,82 @@
       }
     },
     {
+      "company": "FrontPage",
+      "slug": "frontpage",
+      "ecosystem": "YC India",
+      "stage": "Early",
+      "maturity": "early",
+      "sectors": [
+        "fintech"
+      ],
+      "sector": "Fintech, Asset Management",
+      "vc_backers": "Y Combinator",
+      "city_hub": "Bengaluru",
+      "signal_status": "Quiet / Unconfirmed ATS",
+      "first_seen": "2026-12-10",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Insufficient data",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
+      "reasons": [
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://www.ycombinator.com/companies/frontpage#jobs",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (YC India)",
+          "url": "https://www.ycombinator.com/companies/frontpage#jobs",
+          "headline": "0 public openings"
+        }
+      ],
+      "signal": {
+        "company": "frontpage",
+        "type": "quiet",
+        "state": "active",
+        "first_seen": "2026-12-10",
+        "rule_id": "quiet_v2",
+        "rules_version": "2.1",
+        "evidence": [],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 20,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+      }
+    },
+    {
       "company": "Goalteller",
       "slug": "goalteller",
       "ecosystem": "Zerodha Rainmatter",
@@ -8764,7 +9247,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -8772,7 +9255,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -9424,7 +9907,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -9432,7 +9915,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -9859,7 +10342,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -9867,7 +10350,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -10011,7 +10494,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -10019,7 +10502,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -10749,7 +11232,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -10757,7 +11240,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -11255,7 +11738,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -11263,7 +11746,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -12282,7 +12765,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -12290,7 +12773,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -12735,7 +13218,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -12743,7 +13226,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -13331,7 +13814,7 @@
       "peer_role_prediction": {
         "peer_key": "fintech::early::unknown",
         "peer_count": 25,
-        "peer_matched": 19,
+        "peer_matched": 20,
         "predicted_roles": [
           "Founding Full-Stack Engineer",
           "Applied AI / ML Builder",
@@ -13339,7 +13822,7 @@
           "Product Engineer"
         ],
         "source": "peer_group",
-        "note": "Based on 19 peers in cohort: fintech::early::unknown"
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -13498,42 +13981,29 @@
   "news_digest": [
     {
       "source": "YourStory",
-      "title": "From family recipes to life stories: Inside Ladoo’s mission to preserve memories in print",
-      "link": "https://yourstory.com/2026/12/from-family-recipes-to-life-stories-inside-ladoos-mission-to-preserve-memories-in-print",
-      "published": "Wed, 09 Dec 2026 08:33:31",
-      "summary": "Ladoo’s founders on turning family stories into keepsake books, and why their website works like a billboard.",
+      "title": "How Parkobot is tackling urban parking problems by monetising unused private spaces",
+      "link": "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata",
+      "published": "Fri, 11 Dec 2026 01:35:00",
+      "summary": "Kolkata-based Parkobot lets owners rent out empty private parking spots through a robotic barrier and an app, so drivers can book space by the hour.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
+      "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
-      "title": "The truth your boss won't tell you",
-      "link": "https://yourstory.com/2026/12/the-truth-your-boss-wont-tell-you",
-      "published": "Wed, 09 Dec 2026 10:15:43",
-      "summary": "In this episode of the Prime Venture Partners Podcast, Shripati Acharya speaks with Kim Scott, bestselling author of Radical Candor and former Google leader, on giving and receiving honest feedback, navigating difficult conversations and building a culture whe",
+      "title": "From AI to web design: 7 Free courses worth exploring",
+      "link": "https://yourstory.com/2026/12/7-free-courses-ai-web-design-skills",
+      "published": "Thu, 10 Dec 2026 12:30:00",
+      "summary": "Explore 7 free online courses from IBM, Microsoft and more to develop in-demand skills and improve your career prospects.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Razorpay’s workforce shrank 11% year on year, IPO filing shows",
-      "link": "https://yourstory.com/2026/12/razorpay-workforce-shrank-11-pc-year-on-year-ipo-filing-shows",
-      "published": "Wed, 09 Dec 2026 10:28:32",
-      "summary": "The fintech’s international and cross-border payments teams grew 11% over the same period. Razorpay has earmarked ₹375 crore of its proposed IPO proceeds for staffing those operations.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "₹375 crore",
-      "round_stage": "IPO",
-      "event_type": "IPO / Public Track",
-      "sector": "Fintech & Payments"
+      "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
@@ -13550,6 +14020,32 @@
     },
     {
       "source": "YourStory",
+      "title": "Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report",
+      "link": "https://yourstory.com/2026/12/hiring-saas-companies-india-decline-2026-focus-ai-skills-report",
+      "published": "Thu, 10 Dec 2026 11:15:44",
+      "summary": "AI-related skills are gaining prominence in SaaS hiring, with 24.6% of job postings seeking such capabilities, even as overall hiring declined 7% in 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
+      "link": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo",
+      "published": "Fri, 11 Dec 2026 06:13:40",
+      "summary": "The Sachin Bansal-promoted fintech plans to invest Rs 1,200 crore of the IPO proceeds in its lending subsidiary, Navi Finserv, to strengthen its capital base.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 3",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "Fintech & Payments"
+    },
+    {
+      "source": "YourStory",
       "title": "Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits first close to back tech startups and non-metro founders",
       "link": "https://yourstory.com/2026/12/red-vanda-senhri-100-cr-maiden-scheme-first-close",
       "published": "Thu, 10 Dec 2026 06:50:37",
@@ -13563,29 +14059,42 @@
     },
     {
       "source": "YourStory",
-      "title": "5 startup schemes and policy changes founders must know about in 2026",
-      "link": "https://yourstory.com/2026/12/five-major-startup-schemes-venture-capital-deeptech-innovation-research-fund-india",
-      "published": "Wed, 09 Dec 2026 12:05:54",
-      "summary": "Explore five major startup schemes and policies launched in 2026 that aim to support Indian entrepreneurs, improve funding access and encourage innovation.",
+      "title": "AI applications are opening new doors. Is security ready for what's inside?",
+      "link": "https://yourstory.com/2026/12/ai-applications-opening-new-doors-is-security-ready-whats-inside",
+      "published": "Fri, 11 Dec 2026 05:25:15",
+      "summary": "There is a lot of AI in your applications. Join Shilpa Raghunathan of Wiz in a webinar to learn how to spot the risks hiding in your stack, trace the attack paths, and stop threats at runtime.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Funding Round",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "India Inc's next challenge is finding investment opportunities, not funding: S&P",
-      "link": "https://yourstory.com/2026/12/india-incs-next-challenge-finding-investment-opportunities-not-funding-sp",
-      "published": "Wed, 09 Dec 2026 12:08:56",
-      "summary": "The credit rating agency said the country's top companies are increasingly relying on internal cash generation to fund expansion rather than depending on debt, with leverage levels remaining near multi-year lows despite a significant rise in capital expenditur",
+      "title": "Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles",
+      "link": "https://yourstory.com/2026/12/sachin-bansals-navi-turns-profitable-ahead-of-ipo-as-revenue-doubles",
+      "published": "Fri, 11 Dec 2026 06:40:28",
+      "summary": "The Bengaluru-based fintech posted a consolidated net profit of Rs 131 crore in H1 FY27 after two consecutive years of losses, aided by rapid lending growth and higher gains from loan transfers.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 131 crore",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Art, architecture, design: India Biennale kicks off a four-month celebration of creativity",
+      "link": "https://yourstory.com/2026/12/art-architecture-design-india-biennale-creativity-photography",
+      "published": "Fri, 11 Dec 2026 03:33:12",
+      "summary": "In this photo essay, we feature artistic highlights from the Purana Qila exhibits of the India Biennale 2026.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
@@ -13602,15 +14111,106 @@
     },
     {
       "source": "YourStory",
-      "title": "Four shifts that will reshape enterprise marketing in India in 2027",
-      "link": "https://yourstory.com/2026/12/shifts-reshape-enterprise-marketing-india-2027",
-      "published": "Thu, 10 Dec 2026 06:02:20",
-      "summary": "As AI moves beyond experimentation, Indian consumer brands are rethinking marketing costs, consumer discovery, creative production, and customer engagement.",
+      "title": "Ananya Birla-led Svatantra Microfin's Rs 2,115-cr IPO to open on Dec 16",
+      "link": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16",
+      "published": "Fri, 11 Dec 2026 06:22:08",
+      "summary": "The IPO comprises a fresh issue of shares worth Rs 1,365 crore and an Offer For Sale (OFS) of Rs 750 crore by existing shareholders.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 2",
+      "round_stage": "IPO",
+      "event_type": "IPO / Public Track",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+      "link": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+      "published": "Fri, 11 Dec 2026 07:39:09",
+      "summary": "Frido was founded in 2015 Frido will use the funding to develop new products, expand its manufacturing facility and open more brand stores across India Frido, the Pune headquartered consumer health brand has announced a Rs 250 crore funding round led by Claypo",
+      "categories": [],
+      "company_hint": "Consumer health brand Frido",
+      "amount_label": "Rs 250 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Amazon bets big on AI and exports in India; How Pratilipi built a unique platform for Indian storytelling",
+      "link": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-india-pratilipi-unique-platform-for-indian-storytelling",
+      "published": "Fri, 11 Dec 2026 02:00:00",
+      "summary": "Amazon launched a new AI tool for sellers, brought its Alexa-powered shopping assistant to India, and signed an agreement with Indian Railways, at the seventh edition of its Smbhav summit in New Delhi.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Amazon bets on AI, exports as it outlines India push at Smbhav 2026",
+      "link": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026",
+      "published": "Thu, 10 Dec 2026 06:19:47",
+      "summary": "Amazon launched AI tools for sellers and Alexa for Shopping in India, and unveiled export, skilling and rail logistics plans at Smbhav 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "India can offer the world people-centric alternative in AI, must build own models: Sarvam founder Pratyush Kumar",
+      "link": "https://yourstory.com/2026/12/india-can-offer-the-world-people-centric-alternative-in-ai-must-build-own-models-sarvams-kumar-",
+      "published": "Thu, 10 Dec 2026 07:37:37",
+      "summary": "Speaking at the Amazon Smbhav Summit, Kumar acknowledged that India lags in its capability to build models but added that it can offer the world an alternative story.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+      "link": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+      "published": "Fri, 11 Dec 2026 05:53:10",
+      "summary": "TBX's platform enables businesses and financial institutions to modernise and streamline corporate banking operations. It will use the funding to scale its trade finance and commercial cards businesses and to build AI-led cash and risk intelligence for global ",
+      "categories": [],
+      "company_hint": "TBX",
+      "amount_label": "$30M",
+      "round_stage": "Series C",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation",
+      "link": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation",
+      "published": "Fri, 11 Dec 2026 04:32:27",
+      "summary": "A regulatory filing indicates that Flipkart's stake in Ninjacart will increase to 12.29% following the proposed allotment of Series D1 compulsorily convertible preference shares. It also states the transaction will not result in a change in control of the comp",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 57.28 Cr",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
+      "link": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+      "published": "Fri, 11 Dec 2026 06:24:48",
+      "summary": "ZFunds said it will use the funding to scale its products and to foray into the insurance segment.",
+      "categories": [],
+      "company_hint": "ZFunds",
+      "amount_label": "Rs 50 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13640,121 +14240,310 @@
       "sector": "EV, Climate & Deeptech"
     },
     {
-      "source": "YourStory",
-      "title": "Moods and markets: AD Design Show highlights business opportunities for ‘designpreneurs’",
-      "link": "https://yourstory.com/2026/12/moods-markets-design-opportunities-entrepreneurs-photography",
-      "published": "Thu, 10 Dec 2026 03:34:30",
-      "summary": "In this photo essay, we feature highlights from the AD Design Show 2026 in Bengaluru, held recently at Palace Grounds.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "India can offer the world people-centric alternative in AI, must build own models: Sarvam founder Pratyush Kumar",
-      "link": "https://yourstory.com/2026/12/india-can-offer-the-world-people-centric-alternative-in-ai-must-build-own-models-sarvams-kumar-",
-      "published": "Thu, 10 Dec 2026 07:37:37",
-      "summary": "Speaking at the Amazon Smbhav Summit, Kumar acknowledged that India lags in its capability to build models but added that it can offer the world an alternative story.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report",
-      "link": "https://yourstory.com/2026/12/hiring-saas-companies-india-decline-2026-focus-ai-skills-report",
-      "published": "Thu, 10 Dec 2026 11:15:44",
-      "summary": "AI-related skills are gaining prominence in SaaS hiring, with 24.6% of job postings seeking such capabilities, even as overall hiring declined 7% in 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Amazon bets on AI, exports as it outlines India push at Smbhav 2026",
-      "link": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026",
-      "published": "Thu, 10 Dec 2026 06:19:47",
-      "summary": "Amazon launched AI tools for sellers and Alexa for Shopping in India, and unveiled export, skilling and rail logistics plans at Smbhav 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Razorpay gets leaner ahead of IPO; AI a key differentiator for SMB hiring: LinkedIn",
-      "link": "https://yourstory.com/2026/12/razorpay-gets-leaner-ahead-of-ipoai-a-key-differentiator-for-smb-hiring-linkedin",
-      "published": "Thu, 10 Dec 2026 02:00:00",
-      "summary": "Razorpay’s workforce shrank 11% year on year to 2,832 employees at the end of September 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
+      "source": "Entrackr",
+      "company_hint": "Atomberg",
+      "amount_label": "Rs596Cr",
       "round_stage": "IPO",
+      "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+      "summary": "Consumer appliances maker Atomberg Technologies has raised Rs 596.41 crore from anchor investors ahead of its initial public offering (IPO), according to an exchange filing.  \n  The company allotted 4.69 crore equity sha",
+      "link": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+      "published": "Thu, 10 Dec 2026 22:15",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "IPO / Public Track",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Liquidity Signal",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
     },
     {
-      "source": "YourStory",
-      "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
-      "link": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
-      "published": "Thu, 10 Dec 2026 00:30:00",
-      "summary": "Oolka said it will use the funding to enhance its AI agent for credit and personal finance, expand its reach across India, and hire AI research and engineering talent.",
-      "categories": [],
-      "company_hint": "Oolka",
-      "amount_label": "$45M",
-      "round_stage": "Series B",
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs1",
+      "round_stage": "IPO",
+      "title": "LIC, GIC and Khazanah lead OYO parent PRISM’s Rs 1,507 Cr IPO anchor book",
+      "summary": "OYO parent PRISM (formerly Oravel Stays) has raised Rs 1,507 crore from anchor investors ahead of its initial public offering (IPO), with Singapore’s GIC, Malaysia’s Khazanah and India’s Life Insurance Corporation (LIC) ",
+      "link": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881",
+      "published": "Thu, 10 Dec 2026 21:58",
+      "ats_status": "Market Signal",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Frido",
+      "amount_label": "Rs250Cr",
+      "round_stage": "",
+      "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
+      "summary": "Pune-based consumer health brand Frido has raised Rs 250 crore ($26.9 million) in a funding round led by Claypond Capital and the investment office of Dr Ranjan Pai’s Manipal Education & Medical Group (MEMG). Existing in",
+      "link": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
+      "published": "Thu, 10 Dec 2026 21:12",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
     },
     {
-      "source": "YourStory",
-      "title": "Startup news and updates: Daily roundup (December 9, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-9-2026",
-      "published": "Wed, 09 Dec 2026 12:37:19",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Wednesday, December 9, 2026.",
-      "categories": [],
+      "source": "Entrackr",
+      "company_hint": "AgentPhone",
+      "amount_label": "$4.5Mn",
+      "round_stage": "Seed",
+      "title": "AgentPhone raises $4.5 Mn in seed round",
+      "summary": "AI infrastructure startup AgentPhone has raised $4.5 million in a seed funding round, with participation from Robinhood Ventures, Swift Ventures, Y Combinator (YC), Pioneer Fund and Rebel Fund.  \n  The fresh capital will",
+      "link": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753",
+      "published": "Thu, 10 Dec 2026 20:57",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
       "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
+      "amount_label": "$700Mn",
+      "round_stage": "Series D",
+      "title": "Exclusive: Flipkart set to invest in Ninjacart at $700 Mn valuation",
+      "summary": "Fresh produce supply chain startup Ninjacart is set to raise Rs 57.28 crore ($6 million) in its ongoing Series D round from existing investor Flipkart India Pvt Ltd.        In July 2026, the company had raised around    ",
+      "link": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241",
+      "published": "Thu, 10 Dec 2026 15:50",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
+      "hiring_window": "Series A / Growth Round"
     },
     {
-      "source": "YourStory",
-      "title": "PhysicsWallah appoints Puneet Kala as CTO",
-      "link": "https://yourstory.com/2026/12/physicswallah-appoints-puneet-kala-as-cto",
-      "published": "Thu, 10 Dec 2026 04:22:39",
-      "summary": "An IIT Kharagpur alumnus, Puneet Kala has over 20 years’ experience at Atlassian, Nutanix, Apna, Swiggy and Walmart Labs. He will lead PW’s technology strategy, platforms and engineering.",
-      "categories": [],
+      "source": "Entrackr",
       "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
+      "amount_label": "Rs6Cr",
+      "round_stage": "seed",
+      "title": "YourNest invests Rs 6 Cr in battery materials startup GroKalp H2CNT",
+      "summary": "YourNest Venture Capital has invested Rs 6 crore in Jodhpur-based deeptech startup GroKalp H2CNT as part of its Rs 6.3 crore seed funding round. FITT, IIT Delhi, also participated in the round under the Startup India See",
+      "link": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
+      "published": "Thu, 10 Dec 2026 15:26",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "Aero / EV / Hardware",
+      "predicted_roles": [
+        "Embedded / Firmware",
+        "Controls / Robotics",
+        "Mechanical / CAD",
+        "Test Systems Eng"
+      ],
+      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
+      "hiring_window": "Hardware / DeepTech Round"
     },
     {
-      "source": "YourStory",
-      "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
-      "link": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
-      "published": "Wed, 09 Dec 2026 15:00:00",
-      "summary": "Curium will use the funding to advance its content optimisation technology and expand its team.",
-      "categories": [],
+      "source": "Entrackr",
+      "company_hint": "AtomCrest",
+      "amount_label": "Rs10Cr",
+      "round_stage": "Pre-Seed",
+      "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+      "summary": "Deep-tech startup AtomCrest has raised Rs 10 crore in a pre-seed funding round led by Speciale Invest, with IIMA Ventures co-leading the round. Angel investors R Narayan, Srivenkata Subramanian Narasimhan, Tanay Desai, C",
+      "link": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+      "published": "Thu, 10 Dec 2026 13:20",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Freshleaf Tea",
+      "amount_label": "",
+      "round_stage": "Seed",
+      "title": "Freshleaf Tea raises seed funding led by Mount Judi India Micro Fund",
+      "summary": "Freshleaf Tea, a new-age Indian tea brand founded by Balkirat Singh and Muneet Arora, has raised an undisclosed amount in a seed funding round led by Mount Judi India Micro Fund. Inflection Point Ventures (IPV), Growth91",
+      "link": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515",
+      "published": "Thu, 10 Dec 2026 13:18",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs136Cr",
+      "round_stage": "",
+      "title": "Accel trims stake in BlackBuck through Rs 136 Cr block deal",
+      "summary": "Accel India has sold another chunk of its stake in BlackBuck, offloading 27 lakh shares worth Rs 136.35 crore through a block deal, according to the exchange data.  \n  Accel India IV (Mauritius) soldh the shares at Rs 50",
+      "link": "https://entrackr.com/news/accel-trims-stake-in-blackbuck-through-rs-136-cr-block-deal-12882718",
+      "published": "Thu, 10 Dec 2026 11:11",
+      "ats_status": "Market Signal",
+      "event_type": "Ecosystem News",
+      "risk_signal": "News Update (Unverified)",
+      "sector": "Mobility / Logistics",
+      "predicted_roles": [
+        "Check Direct Careers",
+        "Verify Company Updates"
+      ],
+      "prep_focus": "Read the primary source article for context before reaching out.",
+      "hiring_window": "General Ecosystem News"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Fibe",
+      "amount_label": "Rs424Cr",
+      "round_stage": "IPO",
+      "title": "Fibe raises Rs 424 Cr from anchor investors",
+      "summary": "Pune-based digital lending startup Fibe has raised Rs 424.32 crore from anchor investors ahead of its initial public offering (IPO), which opens for subscription on December 10.  \n  The company, operated by Social Worth ",
+      "link": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625",
+      "published": "Thu, 10 Dec 2026 10:48",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Entrackr",
       "company_hint": "Curium",
-      "amount_label": "$9M",
-      "round_stage": "",
+      "amount_label": "$9Mn",
+      "round_stage": "Seed",
+      "title": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners",
+      "summary": "Curium, an AI search optimisation startup, has raised $9 million in a seed funding round led by General Catalyst and Nexus Venture Partners, with participation from Vicus Ventures.   \n  The fresh capital will be used to ",
+      "link": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
+      "published": "Thu, 10 Dec 2026 10:25",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Oolka",
+      "amount_label": "$45Mn",
+      "round_stage": "Series B",
+      "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
+      "summary": "Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed and ",
+      "link": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+      "published": "Thu, 10 Dec 2026 09:17",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Oolka.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "The Healthy Binge",
+      "amount_label": "Rs7.5Cr",
+      "round_stage": "Seed",
+      "title": "The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
+      "summary": "Pune-based snacking startup The Healthy Binge (THB) has raised Rs 7.5 crore in a seed funding round led by family office Avacado LLC. The company had previously raised an undisclosed amount in an angel round in 2024.  \n ",
+      "link": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+      "published": "Thu, 10 Dec 2026 09:07",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Xflow",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "Xflow secures Visa principal membership to issue foreign currency cards from GIFT City",
+      "summary": "Cross-border payments company Xflow has secured principal membership of Visa’s issuing network at GIFT City, enabling it to issue multi-currency Visa cards to individuals and businesses globally, including in India.  \n  ",
+      "link": "https://entrackr.com/snippets/xflow-secures-visa-principal-membership-to-issue-foreign-currency-cards-from-gift-city-12893011",
+      "published": "Thu, 10 Dec 2026 06:00",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Backend Payments / Core",
+        "Credit Risk & Data",
+        "Collections Tech",
+        "RBI Compliance"
+      ],
+      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
+      "hiring_window": "Early Fintech Round"
     },
     {
       "source": "Entrackr",
@@ -13777,308 +14566,6 @@
       ],
       "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
       "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs237Cr",
-      "round_stage": "",
-      "title": "Sid’s Farm revenue grows 46% to Rs 237 Cr in FY26; losses double",
-      "summary": "India’s premium dairy market has become increasingly competitive, with brands such as Country Delight, Akshayakalpa and Sid’s Farm targeting consumers through fresh milk, dairy products and direct-to-consumer distributio",
-      "link": "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199",
-      "published": "Wed, 09 Dec 2026 14:06",
-      "ats_status": "Market Signal",
-      "event_type": "Revenue / Update",
-      "risk_signal": "Company Update",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "PhonePe to",
-      "amount_label": "Rs56.7Cr",
-      "round_stage": "IPO",
-      "title": "PhonePe to acquire Flipkart’s lending arm for Rs 56.7 Cr ahead of IPO",
-      "summary": "Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Private Limited (FFPL), for an initial consideration of Rs 56.7 crore, ahead of its proposed initial public offering (IPO), according to an",
-      "link": "https://entrackr.com/news/phonepe-to-acquire-flipkarts-lending-arm-for-rs-567-cr-ahead-of-ipo-12879645",
-      "published": "Wed, 09 Dec 2026 11:50",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "Fintech / Lending",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs 111",
-      "round_stage": "IPO",
-      "title": "Swara Baby Products makes flat debut on bourses after weak IPO response",
-      "summary": "Swara Baby Products made a muted stock market debut on Wednesday, with its shares listing at Rs 111 on the BSE, at par with the IPO price of Rs 111. On the NSE, the stock opened at Rs 112.10, a premium of around 1%.  \n  ",
-      "link": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384",
-      "published": "Wed, 09 Dec 2026 11:15",
-      "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs201Cr",
-      "round_stage": "",
-      "title": "PhonePe posts Rs 201 Cr net profit in H1 FY27; revenue grows 25%",
-      "summary": "Walmart-backed digital payments platform PhonePe has turned profitable for the first time at the consolidated level, reporting a profit of Rs 201.2 crore in the first half of FY27, against a loss of Rs 1,249.7 crore in t",
-      "link": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242",
-      "published": "Wed, 09 Dec 2026 10:43",
-      "ats_status": "Market Signal",
-      "event_type": "Revenue / Update",
-      "risk_signal": "Company Update",
-      "sector": "Fintech / Lending",
-      "predicted_roles": [
-        "Backend Payments / Core",
-        "Credit Risk & Data",
-        "Collections Tech",
-        "RBI Compliance"
-      ],
-      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
-      "hiring_window": "Early Fintech Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs60Cr",
-      "round_stage": "Series A",
-      "title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
-      "summary": "Bengaluru-based kids’ lifestyle brand Basil has raised Rs 60 crore in a Series A funding round led by Vertex Ventures Southeast Asia & India, with participation from existing investor Prime Venture Partners.   \n  The rou",
-      "link": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
-      "published": "Wed, 09 Dec 2026 10:10",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "InCred Holdings",
-      "amount_label": "Rs445Cr",
-      "round_stage": "IPO",
-      "title": "InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO",
-      "summary": "KKR-backed InCred Holdings has raised Rs 445.21 crore from anchor investors ahead of its initial public offering (IPO), which is set to open on December 9.  \n  The company allotted 3.42 crore equity shares to 19 anchor i",
-      "link": "https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512",
-      "published": "Tue, 08 Dec 2026 23:01",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "EarthEn Energy",
-      "amount_label": "$4.2Mn",
-      "round_stage": "Seed",
-      "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
-      "summary": "Energy storage startup EarthEn Energy has raised $4.2 million in a seed funding round led by Transition VC, with participation from industrial families and family offices.  \n  The company will use the fresh capital to ac",
-      "link": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
-      "published": "Tue, 08 Dec 2026 20:22",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Ecozen",
-      "amount_label": "$10Mn",
-      "round_stage": "",
-      "title": "Ecozen raises over $10 Mn in debt to set up solar manufacturing facility",
-      "summary": "Indian energy technology company Ecozen Solutions has raised over $10 million in debt funding to set up a solar power electronics manufacturing facility with an annual production capacity of 3-4 GW. The 150,000 sq. ft. f",
-      "link": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454",
-      "published": "Tue, 08 Dec 2026 17:11",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Ecozen.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "$100Mn",
-      "round_stage": "",
-      "title": "slice announces $100 Mn funding at $570 Mn valuation",
-      "summary": "Digital banking startup slice has officially announced a $100 million funding round led by Goodwater Capital and Neo Group Private Equity Fund. The round was structured in two tranches. The first tranche closed in Septem",
-      "link": "https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260",
-      "published": "Tue, 08 Dec 2026 16:30",
-      "ats_status": "Market Signal",
-      "event_type": "Ecosystem News",
-      "risk_signal": "News Update (Unverified)",
-      "sector": "Fintech / Lending",
-      "predicted_roles": [
-        "Check Direct Careers",
-        "Verify Company Updates"
-      ],
-      "prep_focus": "Read the primary source article for context before reaching out.",
-      "hiring_window": "General Ecosystem News"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs100Cr",
-      "round_stage": "",
-      "title": "India Accelerator launches Guwahati hub, announces Rs 100 Cr investment",
-      "summary": "India Accelerator (IA), a fund-led startup acceleration platform, has launched a hub in Guwahati to support entrepreneurs across the Northeast. Alongside the launch, it has announced a Rs 100 crore investment pool in par",
-      "link": "https://entrackr.com/snippets/india-accelerator-launches-guwahati-hub-announces-rs-100-cr-investment-12876703",
-      "published": "Tue, 08 Dec 2026 14:25",
-      "ats_status": "Market Signal",
-      "event_type": "Ecosystem News",
-      "risk_signal": "News Update (Unverified)",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Check Direct Careers",
-        "Verify Company Updates"
-      ],
-      "prep_focus": "Read the primary source article for context before reaching out.",
-      "hiring_window": "General Ecosystem News"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs905Cr",
-      "round_stage": "IPO",
-      "title": "A91 Partners to make 14X returns as Atomberg investors line up Rs 905 Cr IPO sell-off",
-      "summary": "Consumer appliances maker Atomberg Technologies is set to deliver returns of up to 19X to some of its early investors through its upcoming initial public offering (IPO). Existing investors, including A91 Partners, Temase",
-      "link": "https://entrackr.com/news-analysis/a91-partners-to-make-14x-returns-as-atomberg-investors-line-up-rs-905-cr-ipo-sell-off-12876639",
-      "published": "Tue, 08 Dec 2026 14:06",
-      "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Curefoods",
-      "amount_label": "Rs125Cr",
-      "round_stage": "",
-      "title": "Curefoods raises Rs 125 Cr from BlackSoil",
-      "summary": "Curefoods, the cloud kitchen and food services company founded by Ankit Nagori, has raised Rs 125 crore from BlackSoil Capital to support its working capital requirements and expand its Krispy Kreme outlets across India.",
-      "link": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
-      "published": "Tue, 08 Dec 2026 13:55",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Retail Expansion Mgr",
-        "Marketplace Ops",
-        "Supply Chain",
-        "Store Analytics"
-      ],
-      "prep_focus": "Prep D2C inventory turns, city expansion playbooks, quick-commerce & omnichannel ops metrics.",
-      "hiring_window": "Omnichannel / Retail Expansion"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs300Cr",
-      "round_stage": "",
-      "title": "Venture Catalysts launches Rs 300 Cr fund, enters listed equities",
-      "summary": "Venture Catalysts has launched Ashv Holdings, a SEBI-registered Category III Alternative Investment Fund (AIF), in partnership with investor Hem Shah and InVed Research.  \n  The fund is targeting an initial corpus of Rs ",
-      "link": "https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440",
-      "published": "Tue, 08 Dec 2026 13:06",
-      "ats_status": "Market Signal",
-      "event_type": "Ecosystem News",
-      "risk_signal": "News Update (Unverified)",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Check Direct Careers",
-        "Verify Company Updates"
-      ],
-      "prep_focus": "Read the primary source article for context before reaching out.",
-      "hiring_window": "General Ecosystem News"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs120",
-      "round_stage": "IPO",
-      "title": "Atomberg sets IPO price band at Rs 120-127; eyes Rs 6,969 Cr valuation",
-      "summary": "Consumer appliances maker Atomberg Technologies has fixed the price band for its upcoming initial public offering (IPO) at Rs 120-127 per share, valuing the company at around Rs 6,969 crore at the upper end of the band. ",
-      "link": "https://entrackr.com/news/atomberg-sets-ipo-price-band-at-rs-120-127-eyes-rs-6969-cr-valuation-12876353",
-      "published": "Tue, 08 Dec 2026 12:50",
-      "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
     }
   ],
   "warnings": [

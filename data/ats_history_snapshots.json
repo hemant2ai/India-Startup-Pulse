@@ -6232,21 +6232,21 @@
   {
     "date": "2026-12-10",
     "summary": {
-      "total_entities_analyzed": 161,
-      "total_live_open_roles": 556,
-      "expansion_wave_count": 28,
-      "pre_ats_window_count": 7,
-      "pre_ipo_count": 3,
+      "total_entities_analyzed": 167,
+      "total_live_open_roles": 559,
+      "expansion_wave_count": 26,
+      "pre_ats_window_count": 11,
+      "pre_ipo_count": 4,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 28,
-        "Pre-IPO / Liquidity Track": 3,
-        "Pre-ATS Cold-Pitch Window": 7,
-        "Steady Selective Hiring": 4,
+        "Expansion Wave": 26,
+        "Pre-IPO / Liquidity Track": 4,
+        "Pre-ATS Cold-Pitch Window": 11,
+        "Steady Selective Hiring": 6,
         "Steady / Evergreen Reqs": 2,
         "ATS Link Unverified": 8,
-        "Quiet / Unconfirmed ATS": 109
+        "Quiet / Unconfirmed ATS": 110
       }
     },
     "companies": {
@@ -6295,19 +6295,24 @@
         "open_roles": 27,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Unbox Robotics": {
+        "status": "Expansion Wave",
+        "open_roles": 24,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Freshworks": {
         "status": "Expansion Wave",
         "open_roles": 23,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Unbox Robotics": {
-        "status": "Expansion Wave",
-        "open_roles": 22,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "STAGE (Shark Tank S2)": {
         "status": "Expansion Wave",
-        "open_roles": 21,
+        "open_roles": 20,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Razorpay": {
+        "status": "Expansion Wave",
+        "open_roles": 19,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Bureau": {
@@ -6325,27 +6330,12 @@
         "open_roles": 14,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Plane": {
-        "status": "Expansion Wave",
-        "open_roles": 13,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Razorpay": {
-        "status": "Expansion Wave",
-        "open_roles": 13,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Groww": {
         "status": "Expansion Wave",
         "open_roles": 11,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Bolna AI": {
-        "status": "Expansion Wave",
-        "open_roles": 10,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "CRED": {
         "status": "Expansion Wave",
         "open_roles": 10,
         "risk": "No cited caution news found (coverage is limited)"
@@ -6380,22 +6370,27 @@
         "open_roles": 5,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Composio": {
+        "status": "Expansion Wave",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "TartanHQ": {
         "status": "Expansion Wave",
         "open_roles": 4,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "TrueFoundry": {
-        "status": "Expansion Wave",
-        "open_roles": 4,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Fibe parent": {
+      "Atomberg": {
         "status": "Pre-IPO / Liquidity Track",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "InCred Holdings": {
+      "Fibe": {
+        "status": "Pre-IPO / Liquidity Track",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Fibe parent": {
         "status": "Pre-IPO / Liquidity Track",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -6405,12 +6400,17 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Basil": {
+      "AgentPhone": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Curefoods": {
+      "AtomCrest": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Consumer health brand Frido": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -6420,17 +6420,12 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "EarthEn Energy": {
+      "Freshleaf Tea": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Ecozen": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Navi": {
+      "Frido": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -6440,17 +6435,47 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "TBX": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "The Healthy Binge": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Xflow": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "ZFunds": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Plane": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 13,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "FamPay": {
         "status": "Steady Selective Hiring",
         "open_roles": 8,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Observe.AI": {
+      "CRED": {
         "status": "Steady Selective Hiring",
-        "open_roles": 5,
+        "open_roles": 6,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Composio": {
+      "Observe.AI": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 4,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "TrueFoundry": {
         "status": "Steady Selective Hiring",
         "open_roles": 4,
         "risk": "No cited caution news found (coverage is limited)"
@@ -6720,6 +6745,11 @@
         "open_roles": 0,
         "risk": "Insufficient data"
       },
+      "FrontPage": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
       "Goalteller": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
@@ -6816,36 +6846,6 @@
         "risk": "Insufficient data"
       },
       "Landeed": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Leena AI": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "M2P Fintech": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Material Depot": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Morphle Labs": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Mprofit": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "Neodocs": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"
