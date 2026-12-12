@@ -247,7 +247,7 @@
       "id": "slurrp-farm:expansion-wave:2026-10-05",
       "url": "https://slurrp.keka.com/careers/",
       "title": "[Expansion Wave] Slurrp Farm — 15 open roles",
-      "content_text": "Actively expanding (8 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-10-05T00:00:00Z",
       "tags": [
         "D2C Nutrition",
@@ -278,26 +278,9 @@
       ]
     },
     {
-      "id": "bolna-ai:expansion-wave:2026-07-03",
-      "url": "https://jobs.ashbyhq.com/bolna",
-      "title": "[Expansion Wave] Bolna AI — 10 open roles",
-      "content_text": "Actively expanding (4 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-07-03T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/bolna",
-          "title": "Careers (YC India)"
-        }
-      ]
-    },
-    {
       "id": "fampay:expansion-wave:2024-08-29",
       "url": "https://jobs.lever.co/fampay",
-      "title": "[Expansion Wave] FamPay — 9 open roles",
+      "title": "[Expansion Wave] FamPay — 10 open roles",
       "content_text": "Actively expanding (1 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
       "date_published": "2024-08-29T00:00:00Z",
       "tags": [
@@ -382,8 +365,8 @@
     {
       "id": "headout:expansion-wave:2026-12-02",
       "url": "https://jobs.ashbyhq.com/headout",
-      "title": "[Expansion Wave] Headout — 7 open roles",
-      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Headout — 6 open roles",
+      "content_text": "Actively expanding (6 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Technical Product Manager, Senior Backend / Distributed Systems. Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -431,11 +414,11 @@
       ]
     },
     {
-      "id": "atomberg:pre-ipo-liquidity-track:2026-12-11",
+      "id": "atomberg:pre-ipo-liquidity-track:2026-12-12",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-IPO / Liquidity Track] Atomberg — 0 open roles",
       "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Platform / SRE Engineer, Financial Controller / FP&A, InfoSec & SOC2 Compliance. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-11T00:00:00Z",
+      "date_published": "2026-12-12T00:00:00Z",
       "tags": [
         "D2C / Retail",
         "Pre-IPO / Liquidity Track"
@@ -448,28 +431,11 @@
       ]
     },
     {
-      "id": "fibe:pre-ipo-liquidity-track:2026-12-11",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-IPO / Liquidity Track] Fibe — 0 open roles",
-      "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Platform / SRE Engineer, Financial Controller / FP&A, InfoSec & SOC2 Compliance. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "Fintech / Lending",
-        "Pre-IPO / Liquidity Track"
-      ],
-      "_evidence": [
-        {
-          "url": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625",
-          "title": "Entrackr (Thu, 10 Dec 2026 10:48)"
-        }
-      ]
-    },
-    {
-      "id": "agentphone:pre-ats-cold-pitch-window:2026-12-11",
+      "id": "agentphone:pre-ats-cold-pitch-window:2026-12-12",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] AgentPhone — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-11T00:00:00Z",
+      "date_published": "2026-12-12T00:00:00Z",
       "tags": [
         "AI / SaaS",
         "Pre-ATS Cold-Pitch Window"
@@ -482,11 +448,11 @@
       ]
     },
     {
-      "id": "atomcrest:pre-ats-cold-pitch-window:2026-12-11",
+      "id": "atomcrest:pre-ats-cold-pitch-window:2026-12-12",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] AtomCrest — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-11T00:00:00Z",
+      "date_published": "2026-12-12T00:00:00Z",
       "tags": [
         "AI / SaaS",
         "Pre-ATS Cold-Pitch Window"
@@ -499,11 +465,11 @@
       ]
     },
     {
-      "id": "consumer-health-brand-frido:pre-ats-cold-pitch-window:2026-12-11",
+      "id": "consumer-health-brand-frido:pre-ats-cold-pitch-window:2026-12-12",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Consumer health brand Frido — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-11T00:00:00Z",
+      "date_published": "2026-12-12T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
@@ -512,6 +478,40 @@
         {
           "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
           "title": "YourStory (Fri, 11 Dec 2026 07:39:09)"
+        }
+      ]
+    },
+    {
+      "id": "freshleaf-tea:pre-ats-cold-pitch-window:2026-12-12",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Freshleaf Tea — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "D2C / Retail",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515",
+          "title": "Entrackr (Thu, 10 Dec 2026 13:18)"
+        }
+      ]
+    },
+    {
+      "id": "frido:pre-ats-cold-pitch-window:2026-12-12",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Frido — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "tags": [
+        "D2C / Retail",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
+          "title": "Entrackr (Thu, 10 Dec 2026 21:12)"
         }
       ]
     }

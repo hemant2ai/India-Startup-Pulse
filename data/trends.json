@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T00:53:49Z",
+  "generated_at": "2026-12-12T23:26:35Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 559,
-  "history_events_tracked": 1196,
+  "total_live_jobs": 560,
+  "history_events_tracked": 1208,
   "monthly_history": [
     {
       "month": "2025-10",
@@ -61,18 +61,18 @@
     },
     {
       "month": "2026-10",
-      "new_jobs": 58,
-      "mom_pct": 427.3
+      "new_jobs": 56,
+      "mom_pct": 409.1
     },
     {
       "month": "2026-11",
       "new_jobs": 130,
-      "mom_pct": 124.1
+      "mom_pct": 132.1
     },
     {
       "month": "2026-12",
-      "new_jobs": 960,
-      "mom_pct": 638.5
+      "new_jobs": 974,
+      "mom_pct": 649.2
     }
   ],
   "role_demand": [
@@ -83,33 +83,33 @@
       "sample_companies": [
         "Bosch India",
         "Scimplify",
+        "AEREO",
         "NielsenIQ India",
-        "Unbox Robotics",
-        "AEREO"
+        "Unbox Robotics"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 106,
-      "share_pct": 19.0,
+      "count": 109,
+      "share_pct": 19.5,
       "sample_companies": [
         "Bosch India",
-        "Razorpay",
-        "Scimplify",
         "NielsenIQ India",
-        "Sarvam AI"
+        "AEREO",
+        "Cohesity",
+        "Razorpay"
       ]
     },
     {
       "role_track": "Operations & People",
-      "count": 95,
-      "share_pct": 17.0,
+      "count": 96,
+      "share_pct": 17.1,
       "sample_companies": [
         "Unbox Robotics",
+        "AEREO",
         "Bosch India",
         "NielsenIQ India",
-        "Scimplify",
-        "AEREO"
+        "Scimplify"
       ]
     },
     {
@@ -119,39 +119,39 @@
       "sample_companies": [
         "Freshworks",
         "Bosch India",
+        "AEREO",
         "Composio",
-        "Scimplify",
-        "AEREO"
+        "Scimplify"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 64,
-      "share_pct": 11.4,
+      "count": 63,
+      "share_pct": 11.2,
       "sample_companies": [
+        "AEREO",
         "Dozee",
         "Bosch India",
         "NielsenIQ India",
-        "The Eplane Company",
-        "AEREO"
+        "Sarvam AI"
       ]
     },
     {
       "role_track": "Product Management",
-      "count": 35,
-      "share_pct": 6.3,
+      "count": 32,
+      "share_pct": 5.7,
       "sample_companies": [
         "Bureau",
+        "AEREO",
         "Razorpay",
         "Meesho",
-        "AEREO",
-        "Headout"
+        "NielsenIQ India"
       ]
     },
     {
       "role_track": "AI / ML & Agents",
-      "count": 25,
-      "share_pct": 4.5,
+      "count": 26,
+      "share_pct": 4.6,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
@@ -188,15 +188,15 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 250,
-      "share_pct": 44.7,
+      "role_count": 251,
+      "share_pct": 44.8,
       "dominant_stage": "Series A / B",
       "companies": [
         "Bosch India",
         "Scimplify",
         "Unbox Robotics",
-        "NielsenIQ India",
         "AEREO",
+        "NielsenIQ India",
         "Sarvam AI"
       ],
       "sample_roles": [
@@ -241,22 +241,40 @@
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 115,
-      "share_pct": 20.6,
+      "role_count": 118,
+      "share_pct": 21.1,
       "dominant_stage": "Series A / B",
       "companies": [
         "Bosch India",
-        "Razorpay",
-        "Scimplify",
         "NielsenIQ India",
-        "Sarvam AI",
-        "Rubrik India"
+        "AEREO",
+        "Cohesity",
+        "Razorpay",
+        "Scimplify"
       ],
       "sample_roles": [
         {
           "company": "Bosch India",
           "title": "Content Artist (3D), Testing & Technical Deployment Consultant",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166652518",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Sales & Commission Data Governance Analyst",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434",
+          "city": "Pune"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern- Sales Development (QC08308)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/UHGZB7sT7-8aqyk4J1kbWzrp4b9xdYT7Z2sKORQrlQw=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Cohesity",
+          "title": "Technical Writer (Content Engineer)",
+          "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Technical-Writer--Documentation-and-AI-Content_R05327",
           "city": "Bengaluru"
         },
         {
@@ -270,39 +288,21 @@
           "title": "Manager - Supply Marketing",
           "url": "https://scimplify.keka.com/careers/jobdetails/100071",
           "city": "Bengaluru"
-        },
-        {
-          "company": "Scimplify",
-          "title": "Senior Manager Manufacturing & Strategic Partnership - Techno-Commercial (CASE)",
-          "url": "https://scimplify.keka.com/careers/jobdetails/100068",
-          "city": "Unspecified"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Digital Content & Learning Technology Specialist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166302571",
-          "city": "Pune"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Sr. Customer Support Analyst",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166125569",
-          "city": "Pune"
         }
       ]
     },
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 98,
-      "share_pct": 17.5,
+      "role_count": 99,
+      "share_pct": 17.7,
       "dominant_stage": "Series A / B",
       "companies": [
         "Unbox Robotics",
+        "AEREO",
         "Bosch India",
         "NielsenIQ India",
         "Scimplify",
-        "AEREO",
         "Sarvam AI"
       ],
       "sample_roles": [
@@ -313,33 +313,33 @@
           "city": "Pune"
         },
         {
+          "company": "AEREO",
+          "title": "Assistant Manager-Finance (QC08851)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/ba6hNlGX1j9ccIfBYVsdAc4JhFh9O-0Md5Hyxh48mTw=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern- Talent Acquisition (QC09099)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/6ALfNgjj-awE9lgzQiX9Qo5xX7Ep_sHXfCebyVLxeDQ=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Lead - Flight Operations (QC09077)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/v75wWw2nSqRY7wktpbfa728JTqLBznXawABcxg-aICo=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern-Flight Operations Support (QC09044)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/oOcba9TsmpQHHBWV9I3FWeYMhUs9CX3Lr1vrzITMUWg=",
+          "city": "Bengaluru"
+        },
+        {
           "company": "Bosch India",
           "title": "Mechanical Design Engineer (Specialist) - Design of an Industrial welding controller",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166449174",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "IN_Bosch Rexroth India_Executive / Assistant Manager_Manufacturing, Operations & Engineering",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166423489",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "HR Shared Service Employee Experience Specialist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166531069",
-          "city": "Pune"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Indirect Tax Senior Analyst",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166520907",
-          "city": "Pune"
-        },
-        {
-          "company": "Scimplify",
-          "title": "International Business Operations Manager - Supply Chain, Logistics, and Compliance",
-          "url": "https://scimplify.keka.com/careers/jobdetails/100091",
           "city": "Bengaluru"
         }
       ]
@@ -353,9 +353,9 @@
       "companies": [
         "Freshworks",
         "Bosch India",
+        "AEREO",
         "Composio",
         "Scimplify",
-        "AEREO",
         "Plane"
       ],
       "sample_roles": [
@@ -369,6 +369,12 @@
           "company": "Bosch India",
           "title": "Senior Engineer -  Hardware (Audio Power Amplifier)",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166652948",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern- UAV Systems Engineer (QC08268)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/Nc2RPXMYpZWUr6NkvgLTY4cMJT_cmTwY-P4QYUXKOuI=",
           "city": "Bengaluru"
         },
         {
@@ -388,30 +394,36 @@
           "title": "Senior High Speed Hardware Engineer",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166426799",
           "city": "Bengaluru"
-        },
-        {
-          "company": "Scimplify",
-          "title": "Export-Import Analyst cum MIS (Management Information Systems) Executive",
-          "url": "https://scimplify.keka.com/careers/jobdetails/100090",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
-      "role_count": 69,
-      "share_pct": 12.3,
-      "dominant_stage": "Series A / B",
+      "role_count": 68,
+      "share_pct": 12.1,
+      "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "AEREO",
         "Dozee",
         "Bosch India",
         "NielsenIQ India",
-        "The Eplane Company",
-        "AEREO",
-        "Sarvam AI"
+        "Sarvam AI",
+        "Headout"
       ],
       "sample_roles": [
+        {
+          "company": "AEREO",
+          "title": "Software Development Engineer - IV (QC08966)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/GFGY8fKQ-R1KfJWYOvxmO2Q1mbRBMg7La3wdaSyYPLo=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "GIS Developer (QC09016)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/88IWLPtC3oGVCN17FzkcmU1HKv_JLcyFTCwgHnrrlG8=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Dozee",
           "title": "Mechanical Design Engineer",
@@ -435,18 +447,6 @@
           "title": "Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing)",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166460470",
           "city": "Chennai"
-        },
-        {
-          "company": "The Eplane Company",
-          "title": "Manufacturing engineer - Composites",
-          "url": "https://eplane.zohorecruit.in/jobs/Careers/211173000010557176/Manufacturing-engineer---Composites?source=CareerSite",
-          "city": "Chennai"
-        },
-        {
-          "company": "AEREO",
-          "title": "Software Development Engineer - IV (QC08966)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/8Zig6XF7Qae2yLv0gahC-0RGiGE0pIxuOPYkSyh9L_g=",
-          "city": "Bengaluru"
         }
       ]
     },
@@ -454,15 +454,15 @@
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
       "role_count": 68,
-      "share_pct": 12.2,
+      "share_pct": 12.1,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
         "Bosch India",
+        "AEREO",
         "Razorpay",
         "Dozee",
-        "Meesho",
-        "NielsenIQ India"
+        "Meesho"
       ],
       "sample_roles": [
         {
@@ -484,21 +484,21 @@
           "city": "Bengaluru"
         },
         {
+          "company": "AEREO",
+          "title": "Senior Product Manager (QC09100)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/BVWOEk6VkAXCHcRqMOa72OP4XOPNJMG8tkX2ZCADy2w=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Motion Graphics Designer (QC09085)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/8arVPd46tx4_nicf41YYQQ4hEqvYuQIBxQNpmO6T4BE=",
+          "city": "Bengaluru"
+        },
+        {
           "company": "Razorpay",
           "title": "Product Manager II",
           "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Dozee",
-          "title": "Mechanical Design Engineer",
-          "url": "https://jobs.lever.co/dozee/477b7e16-b914-4b19-baf2-4ae141a791c2",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Meesho",
-          "title": "Product Manager II - Voice AI",
-          "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
           "city": "Bengaluru"
         }
       ]
@@ -506,8 +506,8 @@
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 32,
-      "share_pct": 5.7,
+      "role_count": 33,
+      "share_pct": 5.9,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Meesho",
@@ -559,9 +559,9 @@
     {
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
-      "role_count": 26,
-      "share_pct": 4.7,
-      "dominant_stage": "Series A / B",
+      "role_count": 28,
+      "share_pct": 5.0,
+      "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
         "NielsenIQ India",
@@ -576,6 +576,12 @@
           "title": "Product Data & Change Management specialist (Power tools)",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166595459",
           "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Sales & Commission Data Governance Analyst",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434",
+          "city": "Pune"
         },
         {
           "company": "NielsenIQ India",
@@ -600,12 +606,6 @@
           "title": "Data Scientist",
           "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
           "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Learning Analytics & Adoption Consultant",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166297570",
-          "city": "Pune"
         }
       ]
     },
@@ -652,40 +652,40 @@
   "seniority_mix": [
     {
       "tier": "Senior / Manager",
-      "count": 206,
-      "share_pct": 36.9
+      "count": 203,
+      "share_pct": 36.2
     },
     {
       "tier": "Mid-Level / Core IC",
-      "count": 192,
-      "share_pct": 34.3
+      "count": 193,
+      "share_pct": 34.5
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 95,
-      "share_pct": 17.0
+      "count": 96,
+      "share_pct": 17.1
     },
     {
       "tier": "Entry / Associate / Intern",
-      "count": 66,
-      "share_pct": 11.8
+      "count": 68,
+      "share_pct": 12.1
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 28,
+      "total_roles": 29,
       "top_tracks": [
         {
           "track": "Systems & Infra",
           "count": 6
         },
         {
-          "track": "AI / ML & Agents",
-          "count": 4
+          "track": "GTM & Growth",
+          "count": 5
         },
         {
-          "track": "GTM & Growth",
+          "track": "AI / ML & Agents",
           "count": 4
         },
         {
@@ -700,7 +700,7 @@
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 73
+          "count": 74
         },
         {
           "track": "Generalist / Ops",
@@ -708,11 +708,11 @@
         },
         {
           "track": "Operations & People",
-          "count": 56
+          "count": 57
         },
         {
           "track": "Product & Full-Stack",
-          "count": 32
+          "count": 31
         }
       ]
     },
@@ -733,7 +733,7 @@
           "count": 35
         },
         {
-          "track": "Product & Full-Stack",
+          "track": "GTM & Growth",
           "count": 30
         }
       ]
@@ -742,13 +742,13 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 344,
-      "share_pct": 61.5
+      "count": 346,
+      "share_pct": 61.8
     },
     {
       "city": "Delhi NCR",
       "count": 59,
-      "share_pct": 10.6
+      "share_pct": 10.5
     },
     {
       "city": "India",
@@ -757,16 +757,16 @@
     },
     {
       "city": "Pune",
-      "count": 34,
-      "share_pct": 6.1
-    },
-    {
-      "city": "Chennai",
-      "count": 30,
-      "share_pct": 5.4
+      "count": 35,
+      "share_pct": 6.2
     },
     {
       "city": "Mumbai",
+      "count": 28,
+      "share_pct": 5.0
+    },
+    {
+      "city": "Chennai",
       "count": 27,
       "share_pct": 4.8
     },
@@ -778,7 +778,7 @@
     {
       "city": "Unspecified",
       "count": 7,
-      "share_pct": 1.3
+      "share_pct": 1.2
     },
     {
       "city": "Coimbatore",
@@ -812,7 +812,7 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 534,
+    "Onsite": 535,
     "Hybrid": 3,
     "Remote": 22
   }
