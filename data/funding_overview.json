@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T07:50:33Z",
+  "generated_at": "2026-12-12T00:53:49Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 167,
-    "total_open_roles": 559,
+    "total_startups": 163,
+    "total_open_roles": 547,
     "by_maturity": [
       {
         "maturity": "early",
         "startups": 73,
-        "open_roles": 95
+        "open_roles": 90
       },
       {
         "maturity": "growth",
@@ -17,23 +17,23 @@
       },
       {
         "maturity": "series_b_plus",
-        "startups": 13,
-        "open_roles": 210
+        "startups": 12,
+        "open_roles": 211
       },
       {
         "maturity": "seed",
-        "startups": 10,
-        "open_roles": 0
-      },
-      {
-        "maturity": "pre_ipo",
-        "startups": 4,
+        "startups": 9,
         "open_roles": 0
       },
       {
         "maturity": "series_a",
         "startups": 2,
-        "open_roles": 51
+        "open_roles": 43
+      },
+      {
+        "maturity": "pre_ipo",
+        "startups": 2,
+        "open_roles": 0
       },
       {
         "maturity": "late_stage",
@@ -44,8 +44,8 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 80,
-        "open_roles": 452
+        "startups": 76,
+        "open_roles": 448
       },
       {
         "city": "India",
@@ -55,7 +55,7 @@
       {
         "city": "Delhi NCR",
         "startups": 27,
-        "open_roles": 53
+        "open_roles": 52
       },
       {
         "city": "Mumbai",
@@ -70,7 +70,7 @@
       {
         "city": "Chennai",
         "startups": 3,
-        "open_roles": 30
+        "open_roles": 31
       },
       {
         "city": "Gujarat",
@@ -80,7 +80,7 @@
       {
         "city": "Pune",
         "startups": 1,
-        "open_roles": 24
+        "open_roles": 16
       },
       {
         "city": "Jaipur",
@@ -102,21 +102,11 @@
       {
         "sector": "AI / Fintech / SaaS",
         "startups": 28,
-        "open_roles": 392
+        "open_roles": 390
       },
       {
         "sector": "B2B",
         "startups": 6,
-        "open_roles": 0
-      },
-      {
-        "sector": "D2C / Retail",
-        "startups": 4,
-        "open_roles": 0
-      },
-      {
-        "sector": "AI / SaaS",
-        "startups": 4,
         "open_roles": 0
       },
       {
@@ -130,7 +120,12 @@
         "open_roles": 0
       },
       {
-        "sector": "Fintech / Lending",
+        "sector": "D2C / Retail",
+        "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / SaaS",
         "startups": 3,
         "open_roles": 0
       },
@@ -180,14 +175,14 @@
         "open_roles": 35
       },
       {
-        "sector": "Warehouse Robotics",
-        "startups": 1,
-        "open_roles": 24
-      },
-      {
         "sector": "Regional OTT Tech",
         "startups": 1,
-        "open_roles": 20
+        "open_roles": 19
+      },
+      {
+        "sector": "Warehouse Robotics",
+        "startups": 1,
+        "open_roles": 16
       },
       {
         "sector": "D2C Nutrition",
@@ -197,7 +192,7 @@
       {
         "sector": "EdFin / Fee Payments",
         "startups": 1,
-        "open_roles": 10
+        "open_roles": 9
       },
       {
         "sector": "B2B Procurement SaaS",
@@ -218,6 +213,11 @@
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 4
+      },
+      {
+        "sector": "Fintech / Lending",
+        "startups": 1,
+        "open_roles": 0
       },
       {
         "sector": "Indian Tech Startup",
@@ -503,7 +503,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 102,
+      "tracked_startups": 101,
       "live_open_roles": 24,
       "avg_open_roles": 0.2
     },
@@ -520,8 +520,8 @@
         "DevOps / Security Engineer"
       ],
       "tracked_startups": 18,
-      "live_open_roles": 202,
-      "avg_open_roles": 11.2
+      "live_open_roles": 193,
+      "avg_open_roles": 10.7
     },
     {
       "stage_key": "series_b_plus",
@@ -535,9 +535,9 @@
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
       ],
-      "tracked_startups": 43,
-      "live_open_roles": 333,
-      "avg_open_roles": 7.7
+      "tracked_startups": 42,
+      "live_open_roles": 330,
+      "avg_open_roles": 7.9
     },
     {
       "stage_key": "pre_ipo",
@@ -551,52 +551,12 @@
         "FP&A / Investor Relations Lead",
         "Corporate Legal Counsel"
       ],
-      "tracked_startups": 4,
+      "tracked_startups": 2,
       "live_open_roles": 0,
       "avg_open_roles": 0.0
     }
   ],
   "funding_role_predictions": [
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 3",
-      "sector": "Fintech & Payments",
-      "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 06:13:40",
-      "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
-      "link": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Risk & Credit Underwriting Lead",
-        "Compliance / RBI Regulatory Lead",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs 100 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Thu, 10 Dec 2026 06:50:37",
-      "title": "Northeast-led Red Vanda Partners’ Senhri Investment Fund’s Rs 100 Cr maiden scheme hits first close to back tech startups and non-metro founders",
-      "link": "https://yourstory.com/2026/12/red-vanda-senhri-100-cr-maiden-scheme-first-close",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
@@ -618,23 +578,43 @@
       "career_url": ""
     },
     {
-      "company": "Fibe parent",
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
-      "amount_label": "Rs 424 Cr",
-      "sector": "Indian Tech Startup",
+      "amount_label": "Rs 3",
+      "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Thu, 10 Dec 2026 07:35:17",
-      "title": "Fibe parent secures Rs 424 Cr from anchor investors; IPO to open on Dec 10",
-      "link": "https://yourstory.com/2026/12/fibe-parent-rs-424-cr-from-anchor-investors-ipo-to-open-on-dec-10-",
+      "published": "Fri, 11 Dec 2026 08:16:18",
+      "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
+      "link": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance",
-        "Corporate Legal Counsel"
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 13:21:03",
+      "title": "Oyo IPO subscribed 40% on day one of bidding",
+      "link": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -678,23 +658,23 @@
       "career_url": ""
     },
     {
-      "company": "TBX",
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "Series C",
-      "amount_label": "$30M",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$100M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 05:53:10",
-      "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
-      "link": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+      "published": "Fri, 11 Dec 2026 14:23:14",
+      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -715,6 +695,186 @@
         "First GTM / Founder's Office"
       ],
       "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs 3",
+      "sector": "Fintech & Payments",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 06:13:40",
+      "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
+      "link": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Risk & Credit Underwriting Lead",
+        "Compliance / RBI Regulatory Lead",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 14:16:40",
+      "title": "ConfirmTkt founders to bootstrap new venture outside travel after ixigo exit",
+      "link": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "TBX",
+      "event_type": "Funding Round",
+      "round_stage": "Series C",
+      "amount_label": "$30M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 05:53:10",
+      "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+      "link": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "QpiAI",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs50Cr",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 14:50",
+      "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+      "link": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs131Cr",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 12:29",
+      "title": "Navi swings to Rs 131 Cr profit in H1 FY27, revenue doubles",
+      "link": "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs3",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 11:25",
+      "title": "Navi files DRHP for Rs 3,000 Cr IPO; to infuse Rs 1,200 Cr into lending arm",
+      "link": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Series C",
+      "amount_label": "$30Mn",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 10:57",
+      "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+      "link": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue",
+        "Financial Controller / Compliance Lead",
+        "City / Category Operations Lead"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Series A",
+      "amount_label": "Rs50Cr",
+      "sector": "Fintech / Lending",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 10:43",
+      "title": "Elevation Capital leads Rs 50 Cr Series A round in wealthtech startup ZFunds",
+      "link": "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)",
+        "Enterprise AE / Performance Marketing",
+        "DevOps / Security Engineer"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 173.90",
+      "sector": "Indian Tech Startup",
+      "source": "Entrackr",
+      "published": "Fri, 11 Dec 2026 10:40",
+      "title": "FabHotels parent Travelstack Tech makes muted debut, lists at 0.6% discount",
+      "link": "https://entrackr.com/news/fabhotels-parent-travelstack-tech-makes-muted-debut-lists-at-06-discount-12897810",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
+      ],
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -875,126 +1035,6 @@
         "Product Engineer"
       ],
       "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Fibe",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs424Cr",
-      "sector": "Fintech / Lending",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 10:48",
-      "title": "Fibe raises Rs 424 Cr from anchor investors",
-      "link": "https://entrackr.com/news/fibe-raises-rs-424-cr-from-anchor-investors-12882625",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Staff Platform / SRE Engineer",
-        "Financial Controller / FP&A",
-        "InfoSec & SOC2 Compliance",
-        "Corporate Legal Counsel"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Curium",
-      "event_type": "Funding Round",
-      "round_stage": "Seed",
-      "amount_label": "$9Mn",
-      "sector": "AI / SaaS",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 10:25",
-      "title": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners",
-      "link": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Oolka",
-      "event_type": "Funding Round",
-      "round_stage": "Series B",
-      "amount_label": "$45Mn",
-      "sector": "AI / SaaS",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 09:17",
-      "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
-      "link": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "The Healthy Binge",
-      "event_type": "Funding Round",
-      "round_stage": "Seed",
-      "amount_label": "Rs7.5Cr",
-      "sector": "D2C / Retail",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 09:07",
-      "title": "The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
-      "link": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Xflow",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "",
-      "sector": "Fintech / Lending",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 06:00",
-      "title": "Xflow secures Visa principal membership to issue foreign currency cards from GIFT City",
-      "link": "https://entrackr.com/snippets/xflow-secures-visa-principal-membership-to-issue-foreign-currency-cards-from-gift-city-12893011",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "Pre-Series A",
-      "amount_label": "Rs 15.78 crore",
-      "sector": "Indian Tech Startup",
-      "source": "Entrackr",
-      "published": "Wed, 09 Dec 2026 16:20",
-      "title": "Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
-      "link": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Senior Backend / Infra Engineer",
-        "Product Manager (Core)",
-        "Enterprise AE / Performance Marketing",
-        "DevOps / Security Engineer"
-      ],
-      "tracked_in_ats": false,
       "career_url": ""
     }
   ]
