@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T23:26:35Z",
+  "generated_at": "2026-12-13T10:24:21Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 161,
+    "total_startups": 160,
     "total_open_roles": 547,
     "by_maturity": [
       {
@@ -22,7 +22,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 9,
+        "startups": 8,
         "open_roles": 0
       },
       {
@@ -44,7 +44,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 74,
+        "startups": 73,
         "open_roles": 448
       },
       {
@@ -135,11 +135,6 @@
         "open_roles": 0
       },
       {
-        "sector": "AI / Agents & Infra",
-        "startups": 2,
-        "open_roles": 0
-      },
-      {
         "sector": "Indian Tech Startup",
         "startups": 2,
         "open_roles": 0
@@ -218,6 +213,11 @@
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 4
+      },
+      {
+        "sector": "AI / Agents & Infra",
+        "startups": 1,
+        "open_roles": 0
       },
       {
         "sector": "HealthTech",
@@ -498,7 +498,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 101,
+      "tracked_startups": 100,
       "live_open_roles": 24,
       "avg_open_roles": 0.2
     },
@@ -575,19 +575,19 @@
     {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "$100M",
-      "sector": "AI / Agents & Infra",
+      "round_stage": "Series A",
+      "amount_label": "Rs 80 Cr",
+      "sector": "EV, Climate & Deeptech",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 14:23:14",
-      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
-      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
+      "published": "Sun, 13 Dec 2026 02:15:00",
+      "title": "How Basil grew to Rs 80 Cr revenue building a kids’ brand",
+      "link": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Embedded / Firmware Engineer",
+        "Manufacturing & Supply Ops Lead",
+        "Senior Backend / Infra Engineer",
+        "Product Manager (Core)"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -602,6 +602,26 @@
       "published": "Sat, 12 Dec 2026 13:07:13",
       "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
       "link": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$100M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 14:23:14",
+      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
@@ -636,12 +656,12 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "IPO / Public Track",
       "round_stage": "IPO",
-      "amount_label": "Rs 131 crore",
+      "amount_label": "Rs 3",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 06:40:28",
-      "title": "Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles",
-      "link": "https://yourstory.com/2026/12/sachin-bansals-navi-turns-profitable-ahead-of-ipo-as-revenue-doubles",
+      "published": "Sat, 12 Dec 2026 03:00:00",
+      "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
+      "link": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
@@ -673,26 +693,6 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 3",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Sat, 12 Dec 2026 03:00:00",
-      "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
-      "link": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
       "company": "Consumer health brand Frido",
       "event_type": "Funding Round",
       "round_stage": "Reported in News",
@@ -713,23 +713,23 @@
       "career_url": ""
     },
     {
-      "company": "ZFunds",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 50 Cr",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 06:24:48",
-      "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
-      "link": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "Rs50Cr",
+      "sector": "HealthTech / MedTech",
+      "source": "Entrackr",
+      "published": "Sat, 12 Dec 2026 17:53",
+      "title": "Marriott joins OYO parent PRISM’s IPO with Rs 50 Cr investment",
+      "link": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -988,26 +988,6 @@
         "VP / Head of Sales & Revenue",
         "Financial Controller / Compliance Lead",
         "City / Category Operations Lead"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "Rs6Cr",
-      "sector": "Aero / EV / Hardware",
-      "source": "Entrackr",
-      "published": "Thu, 10 Dec 2026 15:26",
-      "title": "YourNest invests Rs 6 Cr in battery materials startup GroKalp H2CNT",
-      "link": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "Founding Product / Growth Lead",
-        "Founder's Office (Generalist)"
       ],
       "tracked_in_ats": false,
       "career_url": ""
