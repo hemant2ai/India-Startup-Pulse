@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T10:24:21Z",
+  "generated_at": "2026-12-14T05:57:34Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 160,
+    "total_startups": 159,
     "total_open_roles": 547,
     "by_maturity": [
       {
@@ -22,7 +22,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 8,
+        "startups": 7,
         "open_roles": 0
       },
       {
@@ -44,7 +44,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 73,
+        "startups": 72,
         "open_roles": 448
       },
       {
@@ -213,11 +213,6 @@
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 4
-      },
-      {
-        "sector": "AI / Agents & Infra",
-        "startups": 1,
-        "open_roles": 0
       },
       {
         "sector": "HealthTech",
@@ -498,7 +493,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 100,
+      "tracked_startups": 99,
       "live_open_roles": 24,
       "avg_open_roles": 0.2
     },
@@ -554,26 +549,6 @@
   "funding_role_predictions": [
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
-      "amount_label": "Rs 3",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 08:16:18",
-      "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
-      "link": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Series A",
       "amount_label": "Rs 80 Cr",
@@ -614,6 +589,26 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 11 Dec 2026 13:21:03",
+      "title": "Oyo IPO subscribed 40% on day one of bidding",
+      "link": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
       "amount_label": "$100M",
@@ -634,20 +629,40 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
+      "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
       "amount_label": "",
-      "sector": "AI / Agents & Infra",
+      "sector": "Fintech & Payments",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 14:16:40",
-      "title": "ConfirmTkt founders to bootstrap new venture outside travel after ixigo exit",
-      "link": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit",
+      "published": "Mon, 14 Dec 2026 05:18:52",
+      "title": "94% of digital payment users surveyed want to block transactions within minutes of suspected fraud",
+      "link": "https://yourstory.com/2026/12/94-of-digital-payment-users-surveyed-block-transactions-minutes-suspected-fraud",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
+        "Risk & Credit Underwriting Lead",
+        "Compliance / RBI Regulatory Lead",
         "Staff Software / Data Platform Engineer",
         "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
+      "amount_label": "",
+      "sector": "Indian Tech Startup",
+      "source": "YourStory",
+      "published": "Sun, 13 Dec 2026 11:29:07",
+      "title": "OYO-parent PRISM to focus on organic growth and debt cut over buyouts post-IPO: Ritesh Agarwal",
+      "link": "https://yourstory.com/2026/12/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager",
+        "FP&A / Investor Relations Lead",
+        "Corporate Legal Counsel"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -674,42 +689,42 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 13:21:03",
-      "title": "Oyo IPO subscribed 40% on day one of bidding",
-      "link": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding",
+      "published": "Fri, 11 Dec 2026 14:16:40",
+      "title": "ConfirmTkt founders to bootstrap new venture outside travel after ixigo exit",
+      "link": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
         "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""
     },
     {
-      "company": "Consumer health brand Frido",
+      "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 250 Cr",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "$403M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Fri, 11 Dec 2026 07:39:09",
-      "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
-      "link": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+      "published": "Mon, 14 Dec 2026 02:00:00",
+      "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
+      "link": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {

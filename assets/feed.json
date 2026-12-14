@@ -6,11 +6,11 @@
   "description": "Open-source predictive hiring signals for Indian startups. Heuristic estimates only.",
   "items": [
     {
-      "id": "bosch-india:expansion-wave:2026-12-07",
+      "id": "bosch-india:expansion-wave:2026-12-13",
       "url": "https://careers.smartrecruiters.com/BoschGroup",
       "title": "[Expansion Wave] Bosch India — 35 open roles",
-      "content_text": "Actively expanding (35 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Staff Software Engineer, ML / Data Platform Engineer. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-07T00:00:00Z",
+      "content_text": "Actively expanding (35 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Software Engineer, ML / Data Platform Engineer, Category / Regional Ops Lead. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-13T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
         "Expansion Wave"
@@ -444,23 +444,6 @@
         {
           "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
           "title": "Entrackr (Thu, 10 Dec 2026 13:20)"
-        }
-      ]
-    },
-    {
-      "id": "consumer-health-brand-frido:pre-ats-cold-pitch-window:2026-12-13",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] Consumer health brand Frido — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-13T00:00:00Z",
-      "tags": [
-        "AI / Agents & Infra",
-        "Pre-ATS Cold-Pitch Window"
-      ],
-      "_evidence": [
-        {
-          "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
-          "title": "YourStory (Fri, 11 Dec 2026 07:39:09)"
         }
       ]
     },

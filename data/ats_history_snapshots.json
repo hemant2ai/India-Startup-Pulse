@@ -8101,17 +8101,17 @@
   {
     "date": "2026-12-13",
     "summary": {
-      "total_entities_analyzed": 160,
+      "total_entities_analyzed": 159,
       "total_live_open_roles": 547,
       "expansion_wave_count": 23,
-      "pre_ats_window_count": 6,
+      "pre_ats_window_count": 5,
       "pre_ipo_count": 1,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
         "Expansion Wave": 23,
         "Pre-IPO / Liquidity Track": 1,
-        "Pre-ATS Cold-Pitch Window": 6,
+        "Pre-ATS Cold-Pitch Window": 5,
         "Steady Selective Hiring": 9,
         "Steady / Evergreen Reqs": 2,
         "ATS Link Unverified": 8,
@@ -8245,11 +8245,6 @@
         "risk": "No cited caution news found (coverage is limited)"
       },
       "AtomCrest": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Consumer health brand Frido": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -8715,6 +8710,11 @@
         "risk": "Insufficient data"
       },
       "NullPointer": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Octopus Energy": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"
