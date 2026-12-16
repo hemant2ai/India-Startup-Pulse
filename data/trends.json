@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:08:48Z",
+  "generated_at": "2026-12-16T03:16:19Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 568,
-  "history_events_tracked": 1299,
+  "total_live_jobs": 571,
+  "history_events_tracked": 1369,
   "monthly_history": [
     {
       "month": "2025-10",
@@ -71,87 +71,87 @@
     },
     {
       "month": "2026-12",
-      "new_jobs": 1070,
-      "mom_pct": 723.1
+      "new_jobs": 1140,
+      "mom_pct": 776.9
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
-      "count": 133,
-      "share_pct": 23.4,
+      "count": 139,
+      "share_pct": 24.3,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
         "AssetPlus",
         "Scimplify",
-        "3one4 Capital"
+        "The Eplane Company"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 108,
-      "share_pct": 19.0,
+      "count": 110,
+      "share_pct": 19.3,
       "sample_companies": [
-        "Freshworks",
-        "3one4 Capital",
-        "AEREO",
-        "NielsenIQ India",
-        "Razorpay"
+        "DevRev",
+        "Razorpay",
+        "Rubrik India",
+        "Slurrp Farm",
+        "Scimplify"
       ]
     },
     {
       "role_track": "Operations & People",
-      "count": 97,
-      "share_pct": 17.1,
+      "count": 98,
+      "share_pct": 17.2,
       "sample_companies": [
         "Zscaler India",
         "Meesho",
-        "Bosch India",
-        "NielsenIQ India",
-        "Jodo"
+        "Jodo",
+        "AEREO",
+        "Pismo"
       ]
     },
     {
       "role_track": "Systems & Infra",
-      "count": 81,
-      "share_pct": 14.3,
+      "count": 80,
+      "share_pct": 14.0,
       "sample_companies": [
+        "Zscaler India",
         "Bosch India",
         "NielsenIQ India",
         "AEREO",
-        "Freshworks",
-        "Composio"
+        "Freshworks"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 69,
-      "share_pct": 12.1,
+      "count": 70,
+      "share_pct": 12.3,
       "sample_companies": [
-        "Razorpay",
         "Bosch India",
-        "NielsenIQ India",
-        "Zscaler India",
-        "AEREO"
+        "Unbox Robotics",
+        "Plane",
+        "Razorpay",
+        "Zscaler India"
       ]
     },
     {
       "role_track": "Product Management",
-      "count": 36,
-      "share_pct": 6.3,
+      "count": 32,
+      "share_pct": 5.6,
       "sample_companies": [
         "Headout",
-        "Bosch India",
         "AEREO",
         "Bureau",
-        "Razorpay"
+        "Razorpay",
+        "Meesho"
       ]
     },
     {
       "role_track": "AI / ML & Agents",
-      "count": 23,
-      "share_pct": 4.0,
+      "count": 22,
+      "share_pct": 3.9,
       "sample_companies": [
         "NielsenIQ India",
         "Bolna AI",
@@ -162,14 +162,14 @@
     },
     {
       "role_track": "Design & UX",
-      "count": 11,
-      "share_pct": 1.9,
+      "count": 10,
+      "share_pct": 1.8,
       "sample_companies": [
-        "Kuku Fm",
         "Meesho",
         "TartanHQ",
         "Jupiter Money",
-        "CRED"
+        "CRED",
+        "Headout"
       ]
     },
     {
@@ -187,52 +187,52 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 243,
-      "share_pct": 42.8,
+      "role_count": 250,
+      "share_pct": 43.8,
       "dominant_stage": "Series A / B",
       "companies": [
-        "Zscaler India",
-        "Meesho",
         "Bosch India",
         "NielsenIQ India",
+        "Zscaler India",
+        "Meesho",
         "Jodo",
         "AssetPlus"
       ],
       "sample_roles": [
         {
-          "company": "Zscaler India",
-          "title": "Staff Analyst, Business Operations",
-          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324078007",
-          "city": "Delhi NCR"
-        },
-        {
-          "company": "Meesho",
-          "title": "Manager / Senior Manager : HRBP",
-          "url": "https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255",
+          "company": "Bosch India",
+          "title": "C++_Tech Lead_EBH",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167115248",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "HRIT_SME_Ban",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166921499",
+          "title": "Emb_C++_Linux_ Developer_EBH",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167114330",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "HRITApplicationSpecialist_SME_Ban",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166921439",
+          "title": "EBH1_Embedded Testing_3 to 6Y_OEM Testing-(R)",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167093850",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Senior Business Accountant- Cash and Bank",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166916945",
+          "title": "Senior C++ Software Integrator for Virtualization",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095551",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Software Engineer_Full_Stack",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166910799",
+          "title": "CSW Integration Specialist",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167092809",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bosch India",
+          "title": "CSW Integration Specialist",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167092758",
           "city": "Bengaluru"
         }
       ]
@@ -240,69 +240,69 @@
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 117,
-      "share_pct": 20.6,
+      "role_count": 119,
+      "share_pct": 20.8,
       "dominant_stage": "Series A / B",
       "companies": [
-        "Freshworks",
-        "3one4 Capital",
-        "AEREO",
-        "NielsenIQ India",
+        "DevRev",
         "Razorpay",
-        "Scimplify"
+        "Rubrik India",
+        "Slurrp Farm",
+        "Scimplify",
+        "SigNoz"
       ],
       "sample_roles": [
         {
-          "company": "Freshworks",
-          "title": "Manager - Inside Sales",
-          "url": "https://jobs.smartrecruiters.com/Freshworks/744000166877309",
+          "company": "DevRev",
+          "title": "Sales Development Representative",
+          "url": "https://job-boards.greenhouse.io/devrev/jobs/6286138004",
           "city": "Bengaluru"
-        },
-        {
-          "company": "3one4 Capital",
-          "title": "Graphic Design Intern - Marketing & Communications",
-          "url": "https://jobs.3one4capital.com/companies/3one4-capital-2/jobs/102871003-graphic-design-intern-marketing-communications",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Intern- Sales Development (QC08308)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/rsdenN0CUAk66uC30OWcA7G9dstiYUjm2ByqYCDO8xY=",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Sales & Commission Data Governance Analyst",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434",
-          "city": "Pune"
         },
         {
           "company": "Razorpay",
-          "title": "Manager,Growth Marketing",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760744005",
+          "title": "Senior Product Marketing Manager",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005",
           "city": "Bengaluru"
         },
         {
+          "company": "Rubrik India",
+          "title": "Senior Sales Engineer, Mumbai",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8403210?gh_jid=8403210",
+          "city": "Mumbai"
+        },
+        {
+          "company": "Slurrp Farm",
+          "title": "Brand Manager",
+          "url": "https://slurrp.keka.com/careers/jobdetails/150113",
+          "city": "Delhi NCR"
+        },
+        {
           "company": "Scimplify",
-          "title": "Manager - Supply Marketing",
-          "url": "https://scimplify.keka.com/careers/jobdetails/100071",
+          "title": "Manager / Senior Manager – Business Development & New Ventures",
+          "url": "https://scimplify.keka.com/careers/jobdetails/100534",
           "city": "Bengaluru"
+        },
+        {
+          "company": "SigNoz",
+          "title": "Senior SDR (Sales Dev Representative)",
+          "url": "https://jobs.ashbyhq.com/SigNoz/28341f92-b282-43ad-ab86-a023d421e0a6",
+          "city": "India"
         }
       ]
     },
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 100,
-      "share_pct": 17.6,
+      "role_count": 101,
+      "share_pct": 17.7,
       "dominant_stage": "Series A / B",
       "companies": [
         "Zscaler India",
         "Meesho",
-        "Bosch India",
         "NielsenIQ India",
         "Jodo",
-        "AEREO"
+        "AEREO",
+        "Pismo"
       ],
       "sample_roles": [
         {
@@ -313,14 +313,14 @@
         },
         {
           "company": "Meesho",
-          "title": "Manager / Senior Manager : HRBP",
-          "url": "https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255",
+          "title": "Key Account Manager - Seller Management (Kirana Club)",
+          "url": "https://jobs.lever.co/meesho/3b8f325c-fbb1-450e-9d77-7164707965ba",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Senior Business Accountant- Cash and Bank",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166916945",
+          "company": "Meesho",
+          "title": "Manager / Senior Manager : HRBP",
+          "url": "https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255",
           "city": "Bengaluru"
         },
         {
@@ -330,15 +330,15 @@
           "city": "Pune"
         },
         {
-          "company": "NielsenIQ India",
-          "title": "Market HR Partner",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166870639",
-          "city": "Delhi NCR"
-        },
-        {
           "company": "Jodo",
           "title": "Operations Specialist",
           "url": "https://jodo.keka.com/careers/jobdetails/173279",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Assistant Manager-Finance (QC08851)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/F4TUFpjqTw8fewFcsbbp5LoLVXTAL8ddMKlG7t2Hcvo=",
           "city": "Bengaluru"
         }
       ]
@@ -346,52 +346,52 @@
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 96,
-      "share_pct": 16.9,
+      "role_count": 94,
+      "share_pct": 16.5,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "Zscaler India",
         "Bosch India",
         "NielsenIQ India",
         "AEREO",
         "Freshworks",
-        "Composio",
-        "Scimplify"
+        "Composio"
       ],
       "sample_roles": [
         {
-          "company": "Bosch India",
-          "title": "Network Engineer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166913364",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Data Engineer",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166889399",
-          "city": "Chennai"
-        },
-        {
-          "company": "Bosch India",
-          "title": "Senior Hardware Technical lead",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830398",
+          "company": "Zscaler India",
+          "title": "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324364007",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Embedded software developer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+          "title": "[BD] DevOps / Platform Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167116495",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bosch India",
+          "title": "Devops - CI/CD Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095498",
           "city": "Coimbatore"
         },
         {
           "company": "Bosch India",
-          "title": "Embedded software developer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198",
+          "title": "Devops - CI/CD Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095418",
+          "city": "Coimbatore"
+        },
+        {
+          "company": "Bosch India",
+          "title": "Devops - CI/CD Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095240",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Senior Technical lead for microcontroller/SoC hardware application development",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829424",
+          "title": "Devops - CI/CD Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167094478",
           "city": "Bengaluru"
         }
       ]
@@ -399,52 +399,52 @@
     {
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
-      "role_count": 73,
-      "share_pct": 12.9,
+      "role_count": 75,
+      "share_pct": 13.1,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
-        "Razorpay",
         "Bosch India",
-        "NielsenIQ India",
+        "Unbox Robotics",
+        "Plane",
+        "Razorpay",
         "Zscaler India",
-        "AEREO",
-        "Dozee"
+        "NielsenIQ India"
       ],
       "sample_roles": [
         {
-          "company": "Razorpay",
-          "title": "Lead Software Development Engineer",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+          "company": "Bosch India",
+          "title": "Full-Stack Automation Developer:",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167117062",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Advanced C++ Senior Developer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166922798",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing)",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166884500",
-          "city": "Chennai"
-        },
-        {
-          "company": "Zscaler India",
-          "title": "Sr. Staff Software Development Engineer - Go + Microservices",
-          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5312770007",
+          "title": "IN_RBIN_Senior Engineer - Fire Safety Officer_NaP/HSE",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167100069",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "EAD2-JD003 Drive Software Developer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829988",
+          "title": "ADAS C++ Android Developer - Surround View Systems",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167091548",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "EAD2-JD004 Senior Drive Software Engineer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829858",
+          "title": "Senior C++ Software Engineer - ADAS Simulation",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090534",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bosch India",
+          "title": "PLC Automation Engineer-ECF2",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bosch India",
+          "title": "PLC Automation Engineer-ECF2",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087219",
           "city": "Bengaluru"
         }
       ]
@@ -452,52 +452,52 @@
     {
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
-      "role_count": 67,
-      "share_pct": 11.8,
+      "role_count": 61,
+      "share_pct": 10.7,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
-        "3one4 Capital",
         "Bosch India",
+        "Unbox Robotics",
+        "NielsenIQ India",
         "AEREO",
-        "Kuku Fm",
         "Bureau",
         "Razorpay"
       ],
       "sample_roles": [
         {
-          "company": "3one4 Capital",
-          "title": "Graphic Design Intern - Marketing & Communications",
-          "url": "https://jobs.3one4capital.com/companies/3one4-capital-2/jobs/102871003-graphic-design-intern-marketing-communications",
+          "company": "Bosch India",
+          "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Senior Power electronics design engineer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828928",
+          "company": "Unbox Robotics",
+          "title": "Solution Design Engineer (Electronic)",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/147767",
+          "city": "Pune"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Senior Research Specialist (Night Shift) (Market Research)",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166967550",
+          "city": "Delhi NCR"
+        },
+        {
+          "company": "AEREO",
+          "title": "Senior Product Manager (QC09100)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/K50-7TeBGDaBbrnvTIw7Uk9yD94_yq3nhn9qaOOzf5E=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Senior Power Electronics Hardware Design Engineer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828650",
+          "company": "AEREO",
+          "title": "Motion Graphics Designer (QC09085)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/3dmSLYEbqYb2j-YmLhpySkUl0u2sN8_wNQp0BC4ob-s=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Senior EMC Design Engineer (MS/ENX)",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828688",
-          "city": "Coimbatore"
-        },
-        {
-          "company": "Bosch India",
-          "title": "Senior EMC Design Engineer (MS/ENX1)",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828648",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "Senior EMC design Engineer",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828549",
+          "company": "Bureau",
+          "title": "Product Manager (RASP)",
+          "url": "https://jobs.ashbyhq.com/bureau/bc97c429-c6d2-46d5-a5a8-addc8d6e7576",
           "city": "Bengaluru"
         }
       ]
@@ -505,30 +505,18 @@
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 30,
-      "share_pct": 5.3,
+      "role_count": 28,
+      "share_pct": 4.9,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
-        "NielsenIQ India",
-        "Kuku Fm",
         "Meesho",
+        "NielsenIQ India",
         "Bolna AI",
         "Sarvam AI",
-        "Atlan"
+        "Atlan",
+        "Razorpay"
       ],
       "sample_roles": [
-        {
-          "company": "NielsenIQ India",
-          "title": "Data Scientist (ML models, Python, Statistics)",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166892229",
-          "city": "Pune"
-        },
-        {
-          "company": "Kuku Fm",
-          "title": "AI Video Editor",
-          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=441380&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
-          "city": "Mumbai"
-        },
         {
           "company": "Meesho",
           "title": "Product Manager II - Voice AI",
@@ -552,29 +540,41 @@
           "title": "Lead Data Scientist",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166375070",
           "city": "Pune"
+        },
+        {
+          "company": "Bolna AI",
+          "title": "Data Scientist",
+          "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Sarvam AI",
+          "title": "Enterprise Sales Specialist, Document AI",
+          "url": "https://jobs.ashbyhq.com/sarvam/bb8bcab4-3981-4b0b-b03f-100fb3d52c31",
+          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
-      "role_count": 26,
-      "share_pct": 4.6,
-      "dominant_stage": "Growth / Scaleup / Late",
+      "role_count": 25,
+      "share_pct": 4.4,
+      "dominant_stage": "Series A / B",
       "companies": [
+        "Bosch India",
         "NielsenIQ India",
         "Bolna AI",
         "Headout",
         "STAGE (Shark Tank S2)",
-        "Rubrik India",
-        "Sarvam AI"
+        "Rubrik India"
       ],
       "sample_roles": [
         {
-          "company": "NielsenIQ India",
-          "title": "Data Scientist (ML models, Python, Statistics)",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166892229",
-          "city": "Pune"
+          "company": "Bosch India",
+          "title": "Cloud Data Architect",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167084744",
+          "city": "Bengaluru"
         },
         {
           "company": "NielsenIQ India",
@@ -643,56 +643,56 @@
   ],
   "seniority_mix": [
     {
-      "tier": "Senior / Manager",
+      "tier": "Mid-Level / Core IC",
       "count": 204,
-      "share_pct": 35.9
+      "share_pct": 35.7
     },
     {
-      "tier": "Mid-Level / Core IC",
-      "count": 190,
-      "share_pct": 33.5
+      "tier": "Senior / Manager",
+      "count": 204,
+      "share_pct": 35.7
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 105,
-      "share_pct": 18.5
+      "count": 97,
+      "share_pct": 17.0
     },
     {
       "tier": "Entry / Associate / Intern",
-      "count": 69,
-      "share_pct": 12.1
+      "count": 66,
+      "share_pct": 11.6
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 32,
+      "total_roles": 31,
       "top_tracks": [
+        {
+          "track": "Operations & People",
+          "count": 6
+        },
         {
           "track": "Systems & Infra",
           "count": 6
         },
         {
           "track": "Generalist / Ops",
-          "count": 5
+          "count": 4
         },
         {
-          "track": "GTM & Growth",
-          "count": 5
-        },
-        {
-          "track": "Design & UX",
+          "track": "AI / ML & Agents",
           "count": 4
         }
       ]
     },
     {
       "stage": "Series A / B",
-      "total_roles": 285,
+      "total_roles": 288,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 75
+          "count": 77
         },
         {
           "track": "Generalist / Ops",
@@ -703,18 +703,18 @@
           "count": 56
         },
         {
-          "track": "Systems & Infra",
-          "count": 31
+          "track": "Product & Full-Stack",
+          "count": 33
         }
       ]
     },
     {
       "stage": "Growth / Scaleup / Late",
-      "total_roles": 251,
+      "total_roles": 252,
       "top_tracks": [
         {
           "track": "Generalist / Ops",
-          "count": 67
+          "count": 74
         },
         {
           "track": "Systems & Infra",
@@ -722,11 +722,11 @@
         },
         {
           "track": "Operations & People",
-          "count": 37
+          "count": 36
         },
         {
           "track": "Product & Full-Stack",
-          "count": 36
+          "count": 35
         }
       ]
     }
@@ -734,28 +734,28 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 353,
-      "share_pct": 62.1
+      "count": 352,
+      "share_pct": 61.6
     },
     {
       "city": "Delhi NCR",
-      "count": 61,
-      "share_pct": 10.7
+      "count": 62,
+      "share_pct": 10.9
     },
     {
       "city": "India",
-      "count": 35,
-      "share_pct": 6.2
+      "count": 37,
+      "share_pct": 6.5
     },
     {
       "city": "Pune",
-      "count": 34,
-      "share_pct": 6.0
+      "count": 33,
+      "share_pct": 5.8
     },
     {
       "city": "Chennai",
-      "count": 29,
-      "share_pct": 5.1
+      "count": 31,
+      "share_pct": 5.4
     },
     {
       "city": "Mumbai",
@@ -764,8 +764,8 @@
     },
     {
       "city": "Hyderabad",
-      "count": 11,
-      "share_pct": 1.9
+      "count": 12,
+      "share_pct": 2.1
     },
     {
       "city": "Unspecified",
@@ -779,8 +779,8 @@
     },
     {
       "city": "Kolkata",
-      "count": 3,
-      "share_pct": 0.5
+      "count": 2,
+      "share_pct": 0.4
     },
     {
       "city": "Gujarat",
@@ -804,8 +804,8 @@
     }
   ],
   "work_mode_mix": {
+    "Onsite": 545,
     "Remote": 22,
-    "Onsite": 543,
-    "Hybrid": 3
+    "Hybrid": 4
   }
 }

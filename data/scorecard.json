@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:08:48Z",
-  "total_predictions": 204,
+  "generated_at": "2026-12-16T03:16:19Z",
+  "total_predictions": 218,
   "total_resolved": 20,
-  "total_pending": 184,
+  "total_pending": 198,
   "overall_hit_rate": 0.0,
   "min_n_for_scorecard": 30,
   "note": "not_enough_data",
