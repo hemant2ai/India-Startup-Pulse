@@ -26,7 +26,7 @@
       "id": "meesho:expansion-wave:2026-09-25",
       "url": "https://jobs.lever.co/meesho",
       "title": "[Expansion Wave] Meesho — 35 open roles",
-      "content_text": "Actively expanding (12 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (13 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
       "date_published": "2026-09-25T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -144,8 +144,8 @@
     {
       "id": "dozee:expansion-wave:2026-12-02",
       "url": "https://jobs.lever.co/dozee",
-      "title": "[Expansion Wave] Dozee — 26 open roles",
-      "content_text": "Actively expanding (26 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Dozee — 27 open roles",
+      "content_text": "Actively expanding (27 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -161,8 +161,8 @@
     {
       "id": "freshworks:expansion-wave:2026-12-02",
       "url": "https://careers.smartrecruiters.com/Freshworks",
-      "title": "[Expansion Wave] Freshworks — 26 open roles",
-      "content_text": "Actively expanding (26 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Staff Software Engineer, ML / Data Platform Engineer. Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Freshworks — 25 open roles",
+      "content_text": "Actively expanding (25 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Staff Software Engineer, ML / Data Platform Engineer. Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -172,6 +172,40 @@
         {
           "url": "https://careers.smartrecruiters.com/Freshworks",
           "title": "Careers (Scaleup / SaaS)"
+        }
+      ]
+    },
+    {
+      "id": "razorpay:expansion-wave:2026-10-19",
+      "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+      "title": "[Expansion Wave] Razorpay — 22 open roles",
+      "content_text": "Actively expanding (17 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-10-19T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+          "title": "Careers (Scaleup / Fintech)"
+        }
+      ]
+    },
+    {
+      "id": "slurrp-farm:expansion-wave:2026-10-05",
+      "url": "https://slurrp.keka.com/careers/",
+      "title": "[Expansion Wave] Slurrp Farm — 20 open roles",
+      "content_text": "Actively expanding (12 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "date_published": "2026-10-05T00:00:00Z",
+      "tags": [
+        "D2C Nutrition",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://slurrp.keka.com/careers/",
+          "title": "Careers (VC Backed)"
         }
       ]
     },
@@ -193,23 +227,6 @@
       ]
     },
     {
-      "id": "razorpay:expansion-wave:2026-10-19",
-      "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-      "title": "[Expansion Wave] Razorpay — 18 open roles",
-      "content_text": "Actively expanding (13 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-10-19T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
-          "title": "Careers (Scaleup / Fintech)"
-        }
-      ]
-    },
-    {
       "id": "bureau:expansion-wave:2025-10-24",
       "url": "https://jobs.ashbyhq.com/bureau",
       "title": "[Expansion Wave] Bureau — 17 open roles",
@@ -223,23 +240,6 @@
         {
           "url": "https://jobs.ashbyhq.com/bureau",
           "title": "Careers (VC / Fintech)"
-        }
-      ]
-    },
-    {
-      "id": "slurrp-farm:expansion-wave:2026-10-05",
-      "url": "https://slurrp.keka.com/careers/",
-      "title": "[Expansion Wave] Slurrp Farm — 16 open roles",
-      "content_text": "Actively expanding (8 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
-      "date_published": "2026-10-05T00:00:00Z",
-      "tags": [
-        "D2C Nutrition",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://slurrp.keka.com/careers/",
-          "title": "Careers (VC Backed)"
         }
       ]
     },
@@ -261,10 +261,27 @@
       ]
     },
     {
+      "id": "cred:expansion-wave:2026-08-21",
+      "url": "https://jobs.lever.co/cred",
+      "title": "[Expansion Wave] CRED — 11 open roles",
+      "content_text": "Actively expanding (6 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-08-21T00:00:00Z",
+      "tags": [
+        "AI / Fintech / SaaS",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://jobs.lever.co/cred",
+          "title": "Careers (Scaleup / Fintech)"
+        }
+      ]
+    },
+    {
       "id": "groww:expansion-wave:2026-09-14",
       "url": "https://boards.greenhouse.io/groww",
-      "title": "[Expansion Wave] Groww — 10 open roles",
-      "content_text": "Actively expanding (5 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "title": "[Expansion Wave] Groww — 11 open roles",
+      "content_text": "Actively expanding (6 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
       "date_published": "2026-09-14T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -308,23 +325,6 @@
         {
           "url": "https://assetplus.keka.com/careers/",
           "title": "Careers (Zerodha Rainmatter)"
-        }
-      ]
-    },
-    {
-      "id": "cred:expansion-wave:2026-08-21",
-      "url": "https://jobs.lever.co/cred",
-      "title": "[Expansion Wave] CRED — 8 open roles",
-      "content_text": "Actively expanding (3 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-08-21T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.lever.co/cred",
-          "title": "Careers (Scaleup / Fintech)"
         }
       ]
     },
@@ -414,41 +414,33 @@
       ]
     },
     {
-      "id": "nykaa:expansion-wave:2026-12-16",
-      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Expansion Wave] Nykaa — 0 open roles",
-      "content_text": "Actively expanding (0 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "id": "smallest-ai:expansion-wave:2026-10-22",
+      "url": "https://jobs.ashbyhq.com/smallest",
+      "title": "[Expansion Wave] Smallest.ai — 2 open roles",
+      "content_text": "Actively expanding (1 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-10-22T00:00:00Z",
       "tags": [
-        "Indian Tech Startup",
+        "AI / Fintech / SaaS",
         "Expansion Wave"
       ],
       "_evidence": [
         {
-          "url": "https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore",
-          "title": "YourStory (Wed, 16 Dec 2026 07:37:45)"
-        },
-        {
-          "url": "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280",
-          "title": "Entrackr (Wed, 16 Dec 2026 01:11)"
+          "url": "https://jobs.ashbyhq.com/smallest",
+          "title": "Careers (Peak XV Surge)"
         }
       ]
     },
     {
-      "id": "aktoria-robotics:pre-ats-cold-pitch-window:2026-12-16",
+      "id": "aktoria-robotics:pre-ats-cold-pitch-window:2026-12-17",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Aktoria Robotics — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-17T00:00:00Z",
       "tags": [
-        "AI / Agents & Infra",
+        "Aero / EV / Hardware",
         "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
-        {
-          "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
-          "title": "YourStory (Wed, 16 Dec 2026 08:18:33)"
-        },
         {
           "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
           "title": "Entrackr (Wed, 16 Dec 2026 11:17)"
@@ -456,45 +448,45 @@
       ]
     },
     {
-      "id": "astrm-intelligence-labs:pre-ats-cold-pitch-window:2026-12-16",
+      "id": "artha-venture-fund:pre-ats-cold-pitch-window:2026-12-17",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] ASTRM Intelligence Labs — 0 open roles",
-      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "title": "[Pre-ATS Cold-Pitch Window] Artha Venture Fund — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-17T00:00:00Z",
       "tags": [
-        "Aero / EV / Hardware",
+        "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
         {
-          "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817",
-          "title": "Entrackr (Tue, 15 Dec 2026 13:04)"
+          "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
+          "title": "YourStory (Thu, 17 Dec 2026 10:24:02)"
         }
       ]
     },
     {
-      "id": "country-delight:pre-ats-cold-pitch-window:2026-12-16",
+      "id": "artha-venture-fund-ii:pre-ats-cold-pitch-window:2026-12-17",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] Country Delight — 0 open roles",
+      "title": "[Pre-ATS Cold-Pitch Window] Artha Venture Fund II — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "date_published": "2026-12-17T00:00:00Z",
       "tags": [
         "Indian Tech Startup",
         "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
         {
-          "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
-          "title": "Entrackr (Tue, 15 Dec 2026 12:37)"
+          "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
+          "title": "Entrackr (Thu, 17 Dec 2026 11:53)"
         }
       ]
     },
     {
-      "id": "dynolt:pre-ats-cold-pitch-window:2026-12-16",
+      "id": "dynolt:pre-ats-cold-pitch-window:2026-12-17",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Dynolt — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "date_published": "2026-12-17T00:00:00Z",
       "tags": [
         "Indian Tech Startup",
         "Pre-ATS Cold-Pitch Window"
@@ -503,19 +495,15 @@
         {
           "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
           "title": "Entrackr (Wed, 16 Dec 2026 11:57)"
-        },
-        {
-          "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
-          "title": "YourStory (Wed, 16 Dec 2026 06:46)"
         }
       ]
     },
     {
-      "id": "ex-peak-xv-trio:pre-ats-cold-pitch-window:2026-12-16",
+      "id": "ex-peak-xv-trio:pre-ats-cold-pitch-window:2026-12-17",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Ex-Peak XV trio — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-16T00:00:00Z",
+      "date_published": "2026-12-17T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
