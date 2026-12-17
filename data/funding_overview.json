@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:41:14Z",
+  "generated_at": "2026-12-17T20:04:43Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 162,
@@ -613,15 +613,15 @@
       "career_url": ""
     },
     {
-      "company": "Ex-Peak XV trio",
+      "company": "FincFriends",
       "event_type": "Funding Round",
       "round_stage": "Reported in News",
-      "amount_label": "$335M",
+      "amount_label": "Rs 393 Cr",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Thu, 17 Dec 2026 02:00:00",
-      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "published": "Thu, 17 Dec 2026 06:36:23",
+      "title": "FincFriends raises Rs 393 Cr in debt",
+      "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
@@ -633,15 +633,15 @@
       "career_url": ""
     },
     {
-      "company": "FincFriends",
+      "company": "Ex-Peak XV trio",
       "event_type": "Funding Round",
       "round_stage": "Reported in News",
-      "amount_label": "Rs 393 Cr",
+      "amount_label": "$335M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Thu, 17 Dec 2026 06:36:23",
-      "title": "FincFriends raises Rs 393 Cr in debt",
-      "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
+      "published": "Thu, 17 Dec 2026 02:00:00",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
