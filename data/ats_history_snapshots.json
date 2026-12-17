@@ -9969,17 +9969,17 @@
   {
     "date": "2026-12-16",
     "summary": {
-      "total_entities_analyzed": 165,
+      "total_entities_analyzed": 166,
       "total_live_open_roles": 555,
-      "expansion_wave_count": 27,
-      "pre_ats_window_count": 12,
+      "expansion_wave_count": 25,
+      "pre_ats_window_count": 13,
       "pre_ipo_count": 0,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 27,
-        "Pre-ATS Cold-Pitch Window": 12,
-        "Steady Selective Hiring": 6,
+        "Expansion Wave": 25,
+        "Pre-ATS Cold-Pitch Window": 13,
+        "Steady Selective Hiring": 8,
         "Steady / Evergreen Reqs": 2,
         "ATS Link Unverified": 8,
         "Quiet / Unconfirmed ATS": 110
@@ -10051,11 +10051,6 @@
         "open_roles": 17,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "SigNoz": {
-        "status": "Expansion Wave",
-        "open_roles": 16,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Slurrp Farm": {
         "status": "Expansion Wave",
         "open_roles": 16,
@@ -10064,11 +10059,6 @@
       "Unbox Robotics": {
         "status": "Expansion Wave",
         "open_roles": 16,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Bolna AI": {
-        "status": "Expansion Wave",
-        "open_roles": 11,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Groww": {
@@ -10141,6 +10131,11 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Ex-Peak XV trio": {
+        "status": "Pre-ATS Cold-Pitch Window",
+        "open_roles": 0,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "GenWorks Health": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
@@ -10181,9 +10176,19 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "SigNoz": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 16,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Plane": {
         "status": "Steady Selective Hiring",
         "open_roles": 14,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Bolna AI": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 11,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "FamPay": {
@@ -10577,11 +10582,6 @@
         "risk": "Insufficient data"
       },
       "Leena AI": {
-        "status": "Quiet / Unconfirmed ATS",
-        "open_roles": 0,
-        "risk": "Insufficient data"
-      },
-      "M2P Fintech": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

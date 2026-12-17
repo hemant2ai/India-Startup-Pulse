@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T18:28:29Z",
+  "generated_at": "2026-12-17T03:37:27Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 579,
+  "total_live_jobs": 571,
   "history_events_tracked": 1459,
   "monthly_history": [
     {
@@ -79,7 +79,7 @@
     {
       "role_track": "Generalist / Ops",
       "count": 143,
-      "share_pct": 24.7,
+      "share_pct": 25.0,
       "sample_companies": [
         "Groww",
         "Bosch India",
@@ -91,7 +91,7 @@
     {
       "role_track": "GTM & Growth",
       "count": 112,
-      "share_pct": 19.3,
+      "share_pct": 19.6,
       "sample_companies": [
         "Bolna AI",
         "SigNoz",
@@ -102,74 +102,74 @@
     },
     {
       "role_track": "Operations & People",
-      "count": 93,
-      "share_pct": 16.1,
+      "count": 91,
+      "share_pct": 15.9,
       "sample_companies": [
         "Freshworks",
         "Bosch India",
         "AEREO",
-        "The Eplane Company",
-        "Origin"
+        "Zscaler India",
+        "Meesho"
       ]
     },
     {
       "role_track": "Systems & Infra",
-      "count": 77,
+      "count": 76,
       "share_pct": 13.3,
       "sample_companies": [
         "Freshworks",
         "Bosch India",
         "Scimplify",
         "AEREO",
-        "Origin"
+        "Zscaler India"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 71,
+      "count": 70,
       "share_pct": 12.3,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
         "Kuku Fm",
         "AEREO",
-        "Origin"
+        "Razorpay"
       ]
     },
     {
       "role_track": "Product Management",
-      "count": 36,
-      "share_pct": 6.2,
+      "count": 34,
+      "share_pct": 6.0,
       "sample_companies": [
         "Razorpay",
         "AEREO",
-        "Origin",
         "Scimplify",
-        "Headout"
+        "Headout",
+        "Bureau"
       ]
     },
     {
       "role_track": "AI / ML & Agents",
-      "count": 26,
-      "share_pct": 4.5,
+      "count": 25,
+      "share_pct": 4.4,
       "sample_companies": [
         "Kuku Fm",
-        "The Eplane Company",
         "NielsenIQ India",
         "Bolna AI",
-        "Sarvam AI"
+        "Sarvam AI",
+        "Atlan"
       ]
     },
     {
       "role_track": "Design & UX",
-      "count": 13,
-      "share_pct": 2.2,
+      "count": 12,
+      "share_pct": 2.1,
       "sample_companies": [
         "Kuku Fm",
-        "Mindtickle",
         "Meesho",
         "TartanHQ",
-        "Jupiter Money"
+        "Jupiter Money",
+        "CRED"
       ]
     },
     {
@@ -187,8 +187,8 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 247,
-      "share_pct": 42.7,
+      "role_count": 245,
+      "share_pct": 42.9,
       "dominant_stage": "Series A / B",
       "companies": [
         "Groww",
@@ -241,7 +241,7 @@
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
       "role_count": 122,
-      "share_pct": 21.1,
+      "share_pct": 21.4,
       "dominant_stage": "Series A / B",
       "companies": [
         "Bolna AI",
@@ -293,16 +293,16 @@
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 96,
-      "share_pct": 16.6,
+      "role_count": 94,
+      "share_pct": 16.5,
       "dominant_stage": "Series A / B",
       "companies": [
         "Freshworks",
         "Bosch India",
         "AEREO",
-        "The Eplane Company",
-        "Origin",
-        "Zscaler India"
+        "Zscaler India",
+        "Meesho",
+        "NielsenIQ India"
       ],
       "sample_roles": [
         {
@@ -346,16 +346,16 @@
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 91,
-      "share_pct": 15.7,
+      "role_count": 90,
+      "share_pct": 15.8,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Freshworks",
         "Bosch India",
         "Scimplify",
         "AEREO",
-        "Origin",
-        "Zscaler India"
+        "Zscaler India",
+        "Composio"
       ],
       "sample_roles": [
         {
@@ -383,15 +383,15 @@
           "city": "Bengaluru"
         },
         {
-          "company": "Origin",
-          "title": "Senior Embedded Hardware Engineer",
-          "url": "https://apply.workable.com/j/A4F2F2D285",
+          "company": "Zscaler India",
+          "title": "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324364007",
           "city": "Bengaluru"
         },
         {
           "company": "Zscaler India",
-          "title": "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)",
-          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324364007",
+          "title": "Staff Integration Engineer (Security Platform and Data Pipelines)",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267233007",
           "city": "Bengaluru"
         }
       ]
@@ -399,7 +399,7 @@
     {
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
-      "role_count": 75,
+      "role_count": 74,
       "share_pct": 13.0,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
@@ -407,8 +407,8 @@
         "NielsenIQ India",
         "Kuku Fm",
         "AEREO",
-        "Origin",
-        "Razorpay"
+        "Razorpay",
+        "Unbox Robotics"
       ],
       "sample_roles": [
         {
@@ -452,8 +452,8 @@
     {
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
-      "role_count": 65,
-      "share_pct": 11.2,
+      "role_count": 63,
+      "share_pct": 11.0,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Razorpay",
@@ -461,7 +461,7 @@
         "NielsenIQ India",
         "Kuku Fm",
         "AEREO",
-        "Mindtickle"
+        "Unbox Robotics"
       ],
       "sample_roles": [
         {
@@ -505,16 +505,16 @@
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 33,
-      "share_pct": 5.7,
+      "role_count": 32,
+      "share_pct": 5.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bolna AI",
         "Kuku Fm",
-        "The Eplane Company",
         "NielsenIQ India",
         "Meesho",
-        "Sarvam AI"
+        "Sarvam AI",
+        "Atlan"
       ],
       "sample_roles": [
         {
@@ -528,12 +528,6 @@
           "title": "AI Sound Engineer",
           "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443196&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
           "city": "Bengaluru"
-        },
-        {
-          "company": "The Eplane Company",
-          "title": "Machine Learning Engineer - Engineering Models",
-          "url": "https://eplane.zohorecruit.in/jobs/Careers/211173000010212688/Machine-Learning-Engineer---Engineering-Models?source=CareerSite",
-          "city": "Chennai"
         },
         {
           "company": "NielsenIQ India",
@@ -552,6 +546,12 @@
           "title": "Product Manager II - Voice AI",
           "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
           "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Data Scientist",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376773",
+          "city": "Bengaluru"
         }
       ]
     },
@@ -559,7 +559,7 @@
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
       "role_count": 25,
-      "share_pct": 4.3,
+      "share_pct": 4.4,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "NielsenIQ India",
@@ -644,51 +644,51 @@
   "seniority_mix": [
     {
       "tier": "Mid-Level / Core IC",
-      "count": 212,
+      "count": 209,
       "share_pct": 36.6
     },
     {
       "tier": "Senior / Manager",
-      "count": 205,
-      "share_pct": 35.4
+      "count": 200,
+      "share_pct": 35.0
     },
     {
       "tier": "Founding / Staff / Lead",
       "count": 95,
-      "share_pct": 16.4
+      "share_pct": 16.6
     },
     {
       "tier": "Entry / Associate / Intern",
       "count": 67,
-      "share_pct": 11.6
+      "share_pct": 11.7
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 38,
+      "total_roles": 32,
       "top_tracks": [
         {
           "track": "Systems & Infra",
-          "count": 7
+          "count": 6
         },
         {
           "track": "GTM & Growth",
           "count": 5
         },
         {
-          "track": "Design & UX",
+          "track": "AI / ML & Agents",
           "count": 5
         },
         {
-          "track": "AI / ML & Agents",
-          "count": 5
+          "track": "Design & UX",
+          "count": 4
         }
       ]
     },
     {
       "stage": "Series A / B",
-      "total_roles": 287,
+      "total_roles": 285,
       "top_tracks": [
         {
           "track": "GTM & Growth",
@@ -700,7 +700,7 @@
         },
         {
           "track": "Operations & People",
-          "count": 55
+          "count": 54
         },
         {
           "track": "Systems & Infra",
@@ -734,28 +734,28 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 354,
+      "count": 349,
       "share_pct": 61.1
     },
     {
       "city": "Delhi NCR",
       "count": 64,
-      "share_pct": 11.1
+      "share_pct": 11.2
     },
     {
       "city": "India",
       "count": 38,
-      "share_pct": 6.6
+      "share_pct": 6.7
     },
     {
       "city": "Pune",
-      "count": 34,
-      "share_pct": 5.9
+      "count": 33,
+      "share_pct": 5.8
     },
     {
       "city": "Chennai",
-      "count": 32,
-      "share_pct": 5.5
+      "count": 30,
+      "share_pct": 5.3
     },
     {
       "city": "Mumbai",
@@ -775,17 +775,17 @@
     {
       "city": "Coimbatore",
       "count": 6,
-      "share_pct": 1.0
+      "share_pct": 1.1
     },
     {
       "city": "Kolkata",
       "count": 2,
-      "share_pct": 0.3
+      "share_pct": 0.4
     },
     {
       "city": "Gujarat",
       "count": 2,
-      "share_pct": 0.3
+      "share_pct": 0.4
     },
     {
       "city": "Remote India",
@@ -804,7 +804,7 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 553,
+    "Onsite": 545,
     "Hybrid": 4,
     "Remote": 22
   }

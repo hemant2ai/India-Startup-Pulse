@@ -227,23 +227,6 @@
       ]
     },
     {
-      "id": "signoz:expansion-wave:2025-11-20",
-      "url": "https://jobs.ashbyhq.com/signoz",
-      "title": "[Expansion Wave] SigNoz — 16 open roles",
-      "content_text": "Actively expanding (2 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2025-11-20T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/signoz",
-          "title": "Careers (YC India)"
-        }
-      ]
-    },
-    {
       "id": "slurrp-farm:expansion-wave:2026-10-05",
       "url": "https://slurrp.keka.com/careers/",
       "title": "[Expansion Wave] Slurrp Farm — 16 open roles",
@@ -274,23 +257,6 @@
         {
           "url": "https://unboxrobotics.keka.com/careers/",
           "title": "Careers (3one4 Portfolio)"
-        }
-      ]
-    },
-    {
-      "id": "bolna-ai:expansion-wave:2026-07-03",
-      "url": "https://jobs.ashbyhq.com/bolna",
-      "title": "[Expansion Wave] Bolna AI — 11 open roles",
-      "content_text": "Actively expanding (2 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-07-03T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.ashbyhq.com/bolna",
-          "title": "Careers (YC India)"
         }
       ]
     },
@@ -520,6 +486,44 @@
         {
           "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
           "title": "Entrackr (Tue, 15 Dec 2026 12:37)"
+        }
+      ]
+    },
+    {
+      "id": "dynolt:pre-ats-cold-pitch-window:2026-12-16",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Dynolt — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "Indian Tech Startup",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
+          "title": "Entrackr (Wed, 16 Dec 2026 11:57)"
+        },
+        {
+          "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
+          "title": "YourStory (Wed, 16 Dec 2026 06:46)"
+        }
+      ]
+    },
+    {
+      "id": "ex-peak-xv-trio:pre-ats-cold-pitch-window:2026-12-16",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Ex-Peak XV trio — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "AI / Agents & Infra",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+          "title": "YourStory (Thu, 17 Dec 2026 02:00:00)"
         }
       ]
     }

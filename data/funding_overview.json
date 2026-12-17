@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:28:29Z",
+  "generated_at": "2026-12-17T03:37:27Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 165,
+    "total_startups": 166,
     "total_open_roles": 555,
     "by_maturity": [
       {
@@ -17,7 +17,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 14,
+        "startups": 15,
         "open_roles": 0
       },
       {
@@ -39,7 +39,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 79,
+        "startups": 80,
         "open_roles": 452
       },
       {
@@ -106,7 +106,7 @@
       },
       {
         "sector": "Indian Tech Startup",
-        "startups": 4,
+        "startups": 5,
         "open_roles": 0
       },
       {
@@ -508,7 +508,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 106,
+      "tracked_startups": 107,
       "live_open_roles": 24,
       "avg_open_roles": 0.2
     },
@@ -564,20 +564,20 @@
   "funding_role_predictions": [
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
+      "event_type": "IPO / Public Track",
+      "round_stage": "IPO",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 15:33:42",
-      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
-      "link": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
+      "published": "Wed, 16 Dec 2026 13:44:01",
+      "title": "Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in",
+      "link": "https://yourstory.com/2026/12/phonepe-operating-leverage-ai-automation-house-servers",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
         "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
+        "Principal Platform / SRE Engineer",
+        "InfoSec & Compliance Manager"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -604,40 +604,40 @@
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "IPO / Public Track",
-      "round_stage": "IPO",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 13:44:01",
-      "title": "Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in",
-      "link": "https://yourstory.com/2026/12/phonepe-operating-leverage-ai-automation-house-servers",
+      "published": "Wed, 16 Dec 2026 15:33:42",
+      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
+      "link": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI / LLM Engineer",
         "MLOps / Inference Engineer",
-        "Principal Platform / SRE Engineer",
-        "InfoSec & Compliance Manager"
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""
     },
     {
       "company": "Ecosystem / Multi-Startup",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "$335M",
-      "sector": "Indian Tech Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "D2C & Quick Commerce",
       "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 05:36:58",
-      "title": "Former Peak XV trio launch Mettle Capital with $335M fund",
-      "link": "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund",
+      "published": "Wed, 16 Dec 2026 12:31:32",
+      "title": "Rapido's Ownly enters seven new cities, onboards one lakh restaurants",
+      "link": "https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "Founding Product / Growth Lead",
-        "Founder's Office (Generalist)"
+        "Supply Chain & Dark Store Ops Lead",
+        "Brand / Performance Marketer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -663,15 +663,35 @@
       "career_url": ""
     },
     {
-      "company": "Dynolt",
+      "company": "Ex-Peak XV trio",
       "event_type": "Funding Round",
-      "round_stage": "pre-Series A",
-      "amount_label": "$5M",
+      "round_stage": "Reported in News",
+      "amount_label": "$335M",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 06:46:46",
-      "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
-      "link": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
+      "published": "Thu, 17 Dec 2026 02:00:00",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "Aktoria Robotics",
+      "event_type": "Funding Round",
+      "round_stage": "seed",
+      "amount_label": "$6M",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Wed, 16 Dec 2026 08:18:33",
+      "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+      "link": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",
@@ -698,66 +718,6 @@
         "Applied AI / ML Builder",
         "First GTM / Founder's Office",
         "Product Engineer"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "D2C & Quick Commerce",
-      "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 12:31:32",
-      "title": "Rapido's Ownly enters seven new cities, onboards one lakh restaurants",
-      "link": "https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Supply Chain & Dark Store Ops Lead",
-        "Brand / Performance Marketer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 07:25:54",
-      "title": "Tinder launches Events in India, partners with District to help singles meet offline",
-      "link": "https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI / LLM Engineer",
-        "MLOps / Inference Engineer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Aktoria Robotics",
-      "event_type": "Funding Round",
-      "round_stage": "seed",
-      "amount_label": "$6M",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Wed, 16 Dec 2026 08:18:33",
-      "title": "Aktoria Robotics raises $6M in seed round led by Accel",
-      "link": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
       ],
       "tracked_in_ats": true,
       "career_url": ""
@@ -834,10 +794,10 @@
       "link": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ],
       "tracked_in_ats": true,
       "career_url": ""
