@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-18T02:51:10Z",
-  "upstream_hub_generated_at": "2026-12-17T21:44:01Z",
+  "generated_at": "2026-12-18T14:28:14Z",
+  "upstream_hub_generated_at": "2026-12-18T11:53:20Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 162,
-    "total_live_open_roles": 565,
-    "expansion_wave_count": 17,
-    "pre_ats_window_count": 12,
+    "total_entities_analyzed": 160,
+    "total_live_open_roles": 562,
+    "expansion_wave_count": 18,
+    "pre_ats_window_count": 9,
     "pre_ipo_count": 0,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 17,
-      "Pre-ATS Cold-Pitch Window": 12,
-      "Steady Selective Hiring": 16,
+      "Expansion Wave": 18,
+      "Pre-ATS Cold-Pitch Window": 9,
+      "Steady Selective Hiring": 15,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
-      "Quiet / Unconfirmed ATS": 108
+      "Quiet / Unconfirmed ATS": 109
     }
   },
   "sector_macro": [
     {
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
-      "open_roles": 406,
+      "open_roles": 402,
       "expansion_count": 13,
       "caution_count": 0,
       "top_roles": [
-        "Founding AI Engineer",
         "Technical Product Manager",
         "Staff Software Engineer",
-        "ML / Data Platform Engineer"
+        "ML / Data Platform Engineer",
+        "Category / Regional Ops Lead"
       ]
     },
     {
       "sector": "Indian Tech Startup",
-      "startups": 5,
+      "startups": 4,
       "open_roles": 0,
-      "expansion_count": 5,
+      "expansion_count": 4,
       "caution_count": 0,
       "top_roles": [
         "Founding Full-Stack Engineer",
@@ -61,16 +61,16 @@
       ]
     },
     {
-      "sector": "Aero / EV / Hardware",
-      "startups": 2,
+      "sector": "AI / SaaS",
+      "startups": 3,
       "open_roles": 0,
-      "expansion_count": 2,
+      "expansion_count": 3,
       "caution_count": 0,
       "top_roles": [
+        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "First GTM / Founder's Office"
       ]
     },
     {
@@ -102,7 +102,7 @@
     {
       "sector": "Warehouse Robotics",
       "startups": 1,
-      "open_roles": 16,
+      "open_roles": 17,
       "expansion_count": 1,
       "caution_count": 0,
       "top_roles": [
@@ -145,65 +145,65 @@
       "right_of_reply_url": "",
       "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 4 hub(s)."
+        "35 fresh role(s) added in last 14 days across 5 hub(s)."
       ],
       "open_roles": 35,
       "fresh_roles_14d": 35,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
-        "Founding AI Engineer",
         "Technical Product Manager",
         "Staff Software Engineer",
-        "ML / Data Platform Engineer"
+        "ML / Data Platform Engineer",
+        "Category / Regional Ops Lead"
       ],
       "predicted_hubs": [
         "Bengaluru",
-        "Coimbatore",
-        "Mumbai"
+        "Chennai",
+        "Coimbatore"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://careers.smartrecruiters.com/BoschGroup",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "SAP HR ABAP Functional consultant",
+          "title": "Senior Technical lead for microcontroller/SoC hardware application development",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167864638",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "Product Certification Engineer – Power tools",
+          "track": "Product & Full-Stack",
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167862639",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "IN_RBIN_ Senior Engineer Quality Management System",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167821570",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "ServiceNow AI Developer",
+          "track": "AI / ML & Agents",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808616",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "ServiceNow Developer – IT Operations Management (ITOM)",
           "track": "Operations & People",
           "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167652379",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "2026/03: HW Developer (PS-DC Projects)",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167649028",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "SAP System Landscape & RISE Transformation Architect",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167626210",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "Senior Data Analyst / Business Analyst (Power BI & Power Platform) for LEADS Activities",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167611390",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "Senior EMC Design Engineer (MS/ENX)",
-          "track": "Product & Full-Stack",
-          "city": "Coimbatore",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560",
-          "posted": "2026-12-17"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807859",
+          "posted": "2026-12-18"
         }
       ],
       "sources": [
@@ -255,18 +255,18 @@
       "vc_backers": "Elevation / Peak XV / SoftBank",
       "city_hub": "Bengaluru",
       "signal_status": "Expansion Wave",
-      "first_seen": "2026-09-25",
+      "first_seen": "2026-10-01",
       "confidence": "Medium",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (9 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (10 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "9 fresh role(s) added in last 14 days across 4 hub(s)."
+        "10 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 9,
-      "stale_roles_45d": 9,
+      "fresh_roles_14d": 10,
+      "stale_roles_45d": 8,
       "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
@@ -282,12 +282,19 @@
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
         "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 9 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+        "I noticed 8 opening(s) listed for 45+ days—is the team actively interviewing right now?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://jobs.lever.co/meesho",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
+        {
+          "title": "Senior Manager Control Tower",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95",
+          "posted": "2026-12-17"
+        },
         {
           "title": "Manager / Senior Manager : HRBP",
           "track": "Operations & People",
@@ -315,13 +322,6 @@
           "city": "Bengaluru",
           "url": "https://jobs.lever.co/meesho/50cc1796-0481-4067-a569-239298e67907",
           "posted": "2026-12-12"
-        },
-        {
-          "title": "Deputy Manager - Treasury",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962",
-          "posted": "2026-12-09"
         }
       ],
       "sources": [
@@ -335,14 +335,14 @@
         "company": "meesho",
         "type": "expansion_wave",
         "state": "active",
-        "first_seen": "2026-09-25",
+        "first_seen": "2026-10-01",
         "rule_id": "expansion_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 9,
-            "baseline_open": 26,
+            "net_new_30d": 10,
+            "baseline_open": 25,
             "source": "Lever"
           }
         ],
@@ -408,39 +408,39 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
-          "title": "Principal Data Engineer",
-          "track": "Systems & Infra",
-          "city": "Chennai",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167708201",
-          "posted": "2026-12-17"
+          "title": "Senior Expert, Communication & Engagement",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167863299",
+          "posted": "2026-12-18"
         },
         {
           "title": "Senior Manager, Engineering",
           "track": "Generalist / Ops",
           "city": "Chennai",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167659138",
-          "posted": "2026-12-17"
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167861688",
+          "posted": "2026-12-18"
         },
         {
-          "title": "Associate Manager - Catalogue",
-          "track": "Generalist / Ops",
+          "title": "Software Engineer",
+          "track": "Product & Full-Stack",
           "city": "Chennai",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167614149",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167821139",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "Program Manager",
+          "track": "Product Management",
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167815218",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "Principal Data Engineer",
+          "track": "Systems & Infra",
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167708201",
           "posted": "2026-12-17"
-        },
-        {
-          "title": "Senior Research Specialist (Night Shift) (Market Research)",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167422156",
-          "posted": "2026-12-16"
-        },
-        {
-          "title": "Senior Associate -T&E",
-          "track": "Generalist / Ops",
-          "city": "Pune",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167198681",
-          "posted": "2026-12-15"
         }
       ],
       "sources": [
@@ -521,6 +521,13 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
+          "title": "Senior Payroll Specialist - EMEA",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8500174?gh_jid=8500174",
+          "posted": "2026-12-18"
+        },
+        {
           "title": "Orders & Installed Base Specialist",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
@@ -547,13 +554,6 @@
           "city": "Bengaluru",
           "url": "https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194",
           "posted": "2026-12-04"
-        },
-        {
-          "title": "Software Engineer - Enterprise Apps",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
-          "posted": "2026-12-03"
         }
       ],
       "sources": [
@@ -610,13 +610,13 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (10 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (11 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "10 fresh role(s) added in last 14 days across 3 hub(s)."
+        "11 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 10,
-      "stale_roles_45d": 11,
+      "fresh_roles_14d": 11,
+      "stale_roles_45d": 12,
       "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
@@ -632,7 +632,7 @@
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
         "How will success for a Senior Backend / Distributed Systems be measured in the first 90 days?",
-        "I noticed 11 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+        "I noticed 12 opening(s) listed for 45+ days—is the team actively interviewing right now?"
       ],
       "direct_jobs_available": true,
       "career_url": "https://jobs.ashbyhq.com/sarvam",
@@ -691,8 +691,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 10,
-            "baseline_open": 25,
+            "net_new_30d": 11,
+            "baseline_open": 24,
             "source": "Ashby"
           }
         ],
@@ -1423,14 +1423,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "3 fresh role(s) added in last 14 days across 2 hub(s)."
+        "5 fresh role(s) added in last 14 days across 2 hub(s)."
       ],
-      "open_roles": 17,
-      "fresh_roles_14d": 3,
+      "open_roles": 19,
+      "fresh_roles_14d": 5,
       "stale_roles_45d": 9,
-      "hiring_delta": 0,
+      "hiring_delta": 2,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1451,6 +1451,20 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
+          "title": "Security Research Engineer – Android RASP",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bureau/9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+          "posted": "2026-12-18"
+        },
+        {
+          "title": "Security Research Engineer - iOS RASP",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/bureau/5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+          "posted": "2026-12-18"
+        },
+        {
           "title": "Product Manager (RASP)",
           "track": "Product Management",
           "city": "Bengaluru",
@@ -1470,27 +1484,13 @@
           "city": "Bengaluru",
           "url": "https://jobs.ashbyhq.com/bureau/2f153653-450a-49ba-b6d2-c090c6427b39",
           "posted": "2026-12-04"
-        },
-        {
-          "title": "Sales Lead (NBFC)",
-          "track": "GTM & Growth",
-          "city": "Mumbai",
-          "url": "https://jobs.ashbyhq.com/bureau/fbb139a4-6cf1-42d9-99d6-1efafedebefd",
-          "posted": "2026-11-30"
-        },
-        {
-          "title": "Sales Support Executive",
-          "track": "GTM & Growth",
-          "city": "Mumbai",
-          "url": "https://jobs.ashbyhq.com/bureau/a0a110d0-efce-4058-908a-f02b3e24f8a9",
-          "posted": "2026-11-30"
         }
       ],
       "sources": [
         {
           "label": "Careers (VC / Fintech)",
           "url": "https://jobs.ashbyhq.com/bureau",
-          "headline": "17 public openings"
+          "headline": "19 public openings"
         }
       ],
       "signal": {
@@ -1503,7 +1503,7 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 3,
+            "net_new_30d": 5,
             "baseline_open": 14,
             "source": "Ashby"
           }
@@ -1542,14 +1542,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (15 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (16 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "15 fresh role(s) added in last 14 days across 1 hub(s)."
+        "16 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
-      "open_roles": 16,
-      "fresh_roles_14d": 15,
+      "open_roles": 17,
+      "fresh_roles_14d": 16,
       "stale_roles_45d": 0,
-      "hiring_delta": 0,
+      "hiring_delta": 1,
       "predicted_next_roles": [
         "Technical Product Manager",
         "Senior Backend / Distributed Systems",
@@ -1567,6 +1567,13 @@
       "career_url": "https://unboxrobotics.keka.com/careers/",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
+        {
+          "title": "Sr Engineer- Procurement (R&D)",
+          "track": "Operations & People",
+          "city": "Pune",
+          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148721",
+          "posted": "2026-12-18"
+        },
         {
           "title": "Solution Design Engineer (Electronic)",
           "track": "Product & Full-Stack",
@@ -1594,20 +1601,13 @@
           "city": "Pune",
           "url": "https://unboxrobotics.keka.com/careers/jobdetails/149421",
           "posted": "2026-12-10"
-        },
-        {
-          "title": "Systems Engineering",
-          "track": "Systems & Infra",
-          "city": "Pune",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/143626",
-          "posted": "2026-12-03"
         }
       ],
       "sources": [
         {
           "label": "Careers (3one4 Portfolio)",
           "url": "https://unboxrobotics.keka.com/careers/",
-          "headline": "16 public openings"
+          "headline": "17 public openings"
         }
       ],
       "signal": {
@@ -1620,7 +1620,7 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 15,
+            "net_new_30d": 16,
             "baseline_open": 1,
             "source": "Keka"
           }
@@ -1657,14 +1657,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (6 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "6 fresh role(s) added in last 14 days across 4 hub(s)."
+        "7 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
-      "open_roles": 11,
-      "fresh_roles_14d": 6,
+      "open_roles": 12,
+      "fresh_roles_14d": 7,
       "stale_roles_45d": 3,
-      "hiring_delta": 0,
+      "hiring_delta": 1,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1685,6 +1685,13 @@
       "career_url": "https://jobs.lever.co/cred",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
+        {
+          "title": "influencer marketing",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
+          "posted": "2026-12-18"
+        },
         {
           "title": "CRED store- growth and traffic",
           "track": "GTM & Growth",
@@ -1712,20 +1719,13 @@
           "city": "Hyderabad",
           "url": "https://jobs.lever.co/cred/2dc58a94-343a-4938-859a-3b7c81863e58",
           "posted": "2026-12-10"
-        },
-        {
-          "title": "regional collection manager (Delhi) - flows",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
-          "posted": "2026-12-08"
         }
       ],
       "sources": [
         {
           "label": "Careers (Scaleup / Fintech)",
           "url": "https://jobs.lever.co/cred",
-          "headline": "11 public openings"
+          "headline": "12 public openings"
         }
       ],
       "signal": {
@@ -1738,7 +1738,7 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 6,
+            "net_new_30d": 7,
             "baseline_open": 5,
             "source": "Lever"
           }
@@ -1781,14 +1781,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (6 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "6 fresh role(s) added in last 14 days across 2 hub(s)."
+        "5 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
-      "open_roles": 11,
-      "fresh_roles_14d": 6,
+      "open_roles": 10,
+      "fresh_roles_14d": 5,
       "stale_roles_45d": 4,
-      "hiring_delta": 0,
+      "hiring_delta": -1,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1796,8 +1796,7 @@
         "Product Engineer"
       ],
       "predicted_hubs": [
-        "Bengaluru",
-        "Mumbai"
+        "Bengaluru"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
@@ -1837,18 +1836,18 @@
           "posted": "2026-12-08"
         },
         {
-          "title": "Surveillance Associate",
-          "track": "Generalist / Ops",
-          "city": "Mumbai",
-          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
-          "posted": "2026-12-08"
+          "title": "Associate - Influencer Marketing",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
+          "posted": "2026-12-02"
         }
       ],
       "sources": [
         {
           "label": "Careers (Scaleup / Fintech)",
           "url": "https://boards.greenhouse.io/groww",
-          "headline": "11 public openings"
+          "headline": "10 public openings"
         }
       ],
       "signal": {
@@ -1861,7 +1860,7 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 6,
+            "net_new_30d": 5,
             "baseline_open": 5,
             "source": "Greenhouse"
           }
@@ -2028,10 +2027,10 @@
       "reasons": [
         "3 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
-      "open_roles": 7,
+      "open_roles": 6,
       "fresh_roles_14d": 3,
       "stale_roles_45d": 0,
-      "hiring_delta": 0,
+      "hiring_delta": -1,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Senior Backend / Distributed Systems",
@@ -2090,7 +2089,7 @@
         {
           "label": "Careers (VC Backed)",
           "url": "https://jobs.ashbyhq.com/headout",
-          "headline": "7 public openings"
+          "headline": "6 public openings"
         }
       ],
       "signal": {
@@ -2104,7 +2103,7 @@
           {
             "kind": "ats_diff",
             "net_new_30d": 3,
-            "baseline_open": 4,
+            "baseline_open": 3,
             "source": "Ashby"
           }
         ],
@@ -2121,41 +2120,41 @@
       }
     },
     {
-      "company": "Aktoria Robotics",
-      "slug": "aktoria-robotics",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Seed",
+      "company": "Truecaller to",
+      "slug": "truecaller-to",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "Aero / EV / Hardware",
-      "vc_backers": "$6Mn",
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Reported Signal",
       "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "signal_status": "Expansion Wave",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
+      "layman_summary": "Actively expanding (0 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
+        "Backed by recent capital inflow or market expansion coverage."
       ],
       "open_roles": 0,
       "fresh_roles_14d": 0,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
+        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "First GTM / Founder's Office"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
       ],
       "due_diligence_questions": [
         "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
       ],
       "direct_jobs_available": false,
       "career_url": "",
@@ -2163,24 +2162,36 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 16 Dec 2026 11:17)",
-          "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
-          "headline": "Aktoria Robotics raises $6 Mn seed round led by Accel"
+          "label": "YourStory (Fri, 18 Dec 2026 12:22:19)",
+          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+          "headline": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin"
+        },
+        {
+          "label": "Entrackr (Fri, 18 Dec 2026 14:01)",
+          "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+          "headline": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin"
         }
       ],
       "signal": {
-        "company": "aktoria-robotics",
-        "type": "pre_ats_window",
+        "company": "truecaller-to",
+        "type": "expansion_wave",
         "state": "active",
-        "first_seen": "2026-12-17",
-        "rule_id": "pre_ats_v2",
+        "first_seen": "2026-12-18",
+        "rule_id": "expansion_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
-            "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
-            "published_at": "Wed, 16 Dec 2026 11:17",
+            "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+            "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+            "published_at": "Fri, 18 Dec 2026 12:22:19",
+            "outlet": "YourStory"
+          },
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+            "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+            "published_at": "Fri, 18 Dec 2026 14:01",
             "outlet": "Entrackr"
           }
         ],
@@ -2203,11 +2214,11 @@
       "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 619 Cr",
+      "sector": "AI / SaaS",
+      "vc_backers": "Rs619Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2239,7 +2250,7 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Thu, 17 Dec 2026 10:24:02)",
+          "label": "YourStory (Thu, 17 Dec 2026 10:24)",
           "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
           "headline": "Artha Venture Fund closes Fund II at Rs 619 Cr"
         }
@@ -2248,7 +2259,7 @@
         "company": "artha-venture-fund",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -2256,7 +2267,7 @@
             "kind": "news",
             "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
             "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
-            "published_at": "Thu, 17 Dec 2026 10:24:02",
+            "published_at": "Thu, 17 Dec 2026 10:24",
             "outlet": "YourStory"
           }
         ],
@@ -2283,7 +2294,7 @@
       "vc_backers": "Rs619Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2324,7 +2335,7 @@
         "company": "artha-venture-fund-ii",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -2349,17 +2360,17 @@
       }
     },
     {
-      "company": "Dynolt",
-      "slug": "dynolt",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Pre-Series A",
+      "company": "Atomberg shares",
+      "slug": "atomberg-shares",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
       "sector": "Indian Tech Startup",
-      "vc_backers": "$5Mn",
+      "vc_backers": "Rs 164.90",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2391,25 +2402,25 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 16 Dec 2026 11:57)",
-          "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
-          "headline": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC"
+          "label": "YourStory (Fri, 18 Dec 2026 12:59:03)",
+          "url": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
+          "headline": "Atomberg shares close 40% higher after strong market debut"
         }
       ],
       "signal": {
-        "company": "dynolt",
+        "company": "atomberg-shares",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
-            "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
-            "published_at": "Wed, 16 Dec 2026 11:57",
-            "outlet": "Entrackr"
+            "url": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
+            "title": "Atomberg shares close 40% higher after strong market debut",
+            "published_at": "Fri, 18 Dec 2026 12:59:03",
+            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -2425,17 +2436,17 @@
       }
     },
     {
-      "company": "Ex-Peak XV trio",
-      "slug": "ex-peak-xv-trio",
+      "company": "Blume Ventures",
+      "slug": "blume-ventures",
       "ecosystem": "News Radar (YourStory)",
       "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
       "sector": "AI / Agents & Infra",
-      "vc_backers": "$335M",
+      "vc_backers": "Rs 2",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2467,176 +2478,36 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "YourStory (Thu, 17 Dec 2026 02:00:00)",
-          "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-          "headline": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026"
-        }
-      ],
-      "signal": {
-        "company": "ex-peak-xv-trio",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-17",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-            "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-            "published_at": "Thu, 17 Dec 2026 02:00:00",
-            "outlet": "YourStory"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "FincFriends",
-      "slug": "fincfriends",
-      "ecosystem": "News Radar (YourStory)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Rs 393 Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
+          "label": "YourStory (Fri, 18 Dec 2026 11:00:28)",
+          "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+          "headline": "Blume Ventures closes Fund V at Rs 2,400 Cr"
+        },
         {
-          "label": "YourStory (Thu, 17 Dec 2026 06:36:23)",
-          "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
-          "headline": "FincFriends raises Rs 393 Cr in debt"
+          "label": "Entrackr (Fri, 18 Dec 2026 11:18)",
+          "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+          "headline": "Blume Ventures closes fifth fund at $260 Mn"
         }
       ],
       "signal": {
-        "company": "fincfriends",
+        "company": "blume-ventures",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "news",
-            "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
-            "title": "FincFriends raises Rs 393 Cr in debt",
-            "published_at": "Thu, 17 Dec 2026 06:36:23",
+            "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+            "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+            "published_at": "Fri, 18 Dec 2026 11:00:28",
             "outlet": "YourStory"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "GenWorks Health",
-      "slug": "genworks-health",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "HealthTech / MedTech",
-      "vc_backers": "Rs65Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Wed, 16 Dec 2026 14:59)",
-          "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-          "headline": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare"
-        }
-      ],
-      "signal": {
-        "company": "genworks-health",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-17",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
+          },
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-            "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
-            "published_at": "Wed, 16 Dec 2026 14:59",
+            "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+            "title": "Blume Ventures closes fifth fund at $260 Mn",
+            "published_at": "Fri, 18 Dec 2026 11:18",
             "outlet": "Entrackr"
           }
         ],
@@ -2663,7 +2534,7 @@
       "vc_backers": "Reported Signal",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2704,7 +2575,7 @@
         "company": "incore-semiconductors",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -2739,7 +2610,7 @@
       "vc_backers": "Rs12.5Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2780,7 +2651,7 @@
         "company": "plutas-ai",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -2815,7 +2686,7 @@
       "vc_backers": "Rs41Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2856,7 +2727,7 @@
         "company": "rio-innobev-set-to",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
@@ -2881,17 +2752,17 @@
       }
     },
     {
-      "company": "SpaceRelays",
-      "slug": "spacerelays",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Pre-Seed",
+      "company": "Sugar.fit",
+      "slug": "sugar-fit",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "Aero / EV / Hardware",
-      "vc_backers": "Rs8.58Cr",
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "$17M",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2905,10 +2776,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
+        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "First GTM / Founder's Office"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -2923,24 +2794,36 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 16 Dec 2026 13:21)",
-          "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
-          "headline": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund"
+          "label": "YourStory (Fri, 18 Dec 2026 04:30:30)",
+          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+          "headline": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments"
+        },
+        {
+          "label": "Entrackr (Fri, 18 Dec 2026 10:38)",
+          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+          "headline": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India"
         }
       ],
       "signal": {
-        "company": "spacerelays",
+        "company": "sugar-fit",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
-            "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
-            "published_at": "Wed, 16 Dec 2026 13:21",
+            "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+            "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+            "published_at": "Fri, 18 Dec 2026 04:30:30",
+            "outlet": "YourStory"
+          },
+          {
+            "kind": "news",
+            "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+            "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+            "published_at": "Fri, 18 Dec 2026 10:38",
             "outlet": "Entrackr"
           }
         ],
@@ -2957,17 +2840,17 @@
       }
     },
     {
-      "company": "VyomIC set to",
-      "slug": "vyomic-set-to",
+      "company": "WealthQ",
+      "slug": "wealthq",
       "ecosystem": "News Radar (Entrackr)",
-      "stage": "Reported in News",
+      "stage": "Seed",
       "maturity": "",
       "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Rs106Cr",
+      "sector": "AI / SaaS",
+      "vc_backers": "Rs22Cr",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
@@ -2981,10 +2864,10 @@
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
+        "Founding AI Engineer",
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
+        "First GTM / Founder's Office"
       ],
       "predicted_hubs": [
         "Bengaluru / Pan-India"
@@ -2999,24 +2882,24 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Wed, 16 Dec 2026 11:57)",
-          "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128",
-          "headline": "Exclusive: VyomIC set to raise Rs 106 Cr led by Rainmatter at Rs 560 Cr valuation"
+          "label": "Entrackr (Fri, 18 Dec 2026 14:53)",
+          "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+          "headline": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures"
         }
       ],
       "signal": {
-        "company": "vyomic-set-to",
+        "company": "wealthq",
         "type": "pre_ats_window",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "pre_ats_v2",
         "rules_version": "2.1",
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128",
-            "title": "Exclusive: VyomIC set to raise Rs 106 Cr led by Rainmatter at Rs 560 Cr valuation",
-            "published_at": "Wed, 16 Dec 2026 11:57",
+            "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+            "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+            "published_at": "Fri, 18 Dec 2026 14:53",
             "outlet": "Entrackr"
           }
         ],
@@ -4231,233 +4114,6 @@
       }
     },
     {
-      "company": "Composio",
-      "slug": "composio",
-      "ecosystem": "VC / AI",
-      "stage": "Seed",
-      "maturity": "early",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Elevation / Lightspeed",
-      "city_hub": "Bengaluru",
-      "signal_status": "Steady Selective Hiring",
-      "first_seen": "2026-05-08",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Healthy steady hiring (4 open roles); no restructuring flags spotted in open data.",
-      "reasons": [
-        "4 active ATS posting(s) sustained cleanly."
-      ],
-      "open_roles": 4,
-      "fresh_roles_14d": 1,
-      "stale_roles_45d": 3,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?",
-        "I noticed 3 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/composio",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Member Technical Staff - Cloud Infrastructure",
-          "track": "Systems & Infra",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/composio/fd88d7d4-6ccc-438c-985e-d20ab833593a",
-          "posted": "2026-12-10"
-        },
-        {
-          "title": "Product  Ops Intern",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
-          "posted": "2026-10-30"
-        },
-        {
-          "title": "Member Technical Staff - Applied AI Engineer (US Timing)",
-          "track": "AI / ML & Agents",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/a4046674-59ee-41fd-9045-2a7058a467e1",
-          "posted": "2026-09-07"
-        },
-        {
-          "title": "Member of Technical Staff - Enterprise Platform",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
-          "posted": "2026-05-08"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC / AI)",
-          "url": "https://jobs.ashbyhq.com/composio",
-          "headline": "4 public openings"
-        }
-      ],
-      "signal": {
-        "company": "composio",
-        "type": "steady",
-        "state": "active",
-        "first_seen": "2026-05-08",
-        "rule_id": "steady_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 1,
-            "baseline_open": 3,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "fintech::early::unknown",
-        "peer_count": 25,
-        "peer_matched": 20,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 20 peers in cohort: fintech::early::unknown"
-      }
-    },
-    {
-      "company": "Observe.AI",
-      "slug": "observe-ai",
-      "ecosystem": "VC / AI",
-      "stage": "Series C",
-      "maturity": "late_stage",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "SoftBank / Nexus / Scale",
-      "city_hub": "Bengaluru",
-      "signal_status": "Steady Selective Hiring",
-      "first_seen": "2026-10-06",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Healthy steady hiring (4 open roles); no restructuring flags spotted in open data.",
-      "reasons": [
-        "4 active ATS posting(s) sustained cleanly."
-      ],
-      "open_roles": 4,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 2,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Staff Software Engineer",
-        "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 2 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://boards.greenhouse.io/observeai",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Director, Accounting",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://www.observe.ai/position?gh_jid=5469707008",
-          "posted": "2026-11-02"
-        },
-        {
-          "title": "Technical Support Engineer - 3",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://www.observe.ai/position?gh_jid=5457986008",
-          "posted": "2026-11-02"
-        },
-        {
-          "title": "GSI Partner Lead",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://www.observe.ai/position?gh_jid=5444783008",
-          "posted": "2026-10-06"
-        },
-        {
-          "title": "Interaction Designer",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://www.observe.ai/position?gh_jid=5409244008",
-          "posted": "2026-09-02"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC / AI)",
-          "url": "https://boards.greenhouse.io/observeai",
-          "headline": "4 public openings"
-        }
-      ],
-      "signal": {
-        "company": "observe-ai",
-        "type": "steady",
-        "state": "active",
-        "first_seen": "2026-10-06",
-        "rule_id": "steady_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 0,
-            "baseline_open": 4,
-            "source": "Greenhouse"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": [
-          "late_stage_company"
-        ]
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Insufficient peer data (n=0, need 8)"
-      }
-    },
-    {
       "company": "TartanHQ",
       "slug": "tartanhq",
       "ecosystem": "VC / Fintech",
@@ -4568,6 +4224,110 @@
         ],
         "source": "peer_group",
         "note": "Based on 47 peers in cohort: fintech::growth::unknown"
+      }
+    },
+    {
+      "company": "Observe.AI",
+      "slug": "observe-ai",
+      "ecosystem": "VC / AI",
+      "stage": "Series C",
+      "maturity": "late_stage",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "SoftBank / Nexus / Scale",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-11-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (3 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "3 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 3,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 1,
+      "hiring_delta": -1,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?",
+        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://boards.greenhouse.io/observeai",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Director, Accounting",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://www.observe.ai/position?gh_jid=5469707008",
+          "posted": "2026-11-02"
+        },
+        {
+          "title": "Technical Support Engineer - 3",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://www.observe.ai/position?gh_jid=5457986008",
+          "posted": "2026-11-02"
+        },
+        {
+          "title": "Interaction Designer",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://www.observe.ai/position?gh_jid=5409244008",
+          "posted": "2026-09-02"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC / AI)",
+          "url": "https://boards.greenhouse.io/observeai",
+          "headline": "3 public openings"
+        }
+      ],
+      "signal": {
+        "company": "observe-ai",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-11-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 3,
+            "source": "Greenhouse"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": [
+          "late_stage_company"
+        ]
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Insufficient peer data (n=0, need 8)"
       }
     },
     {
@@ -5010,7 +4770,7 @@
       "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
       "city_hub": "Bengaluru",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5051,7 +4811,7 @@
         "company": "bloom-rehab-wtfund",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5080,7 +4840,7 @@
       "vc_backers": "Fashion Entrepreneur Fund (FEF)",
       "city_hub": "Mumbai",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5121,7 +4881,7 @@
         "company": "dmodot",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5151,7 +4911,7 @@
       "vc_backers": "Aman / Vineeta / Ashneer",
       "city_hub": "Mumbai",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5192,7 +4952,7 @@
         "company": "get-a-whey-shark-tank-s1",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5221,7 +4981,7 @@
       "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
       "city_hub": "Delhi NCR",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5262,7 +5022,7 @@
         "company": "innergize-wtfund",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5292,7 +5052,7 @@
       "vc_backers": "SoftBank / Alpha Wave / Peyush Bansal",
       "city_hub": "Delhi NCR",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5333,7 +5093,7 @@
         "company": "lenskart-peyush-bansal",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5368,7 +5128,7 @@
       "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
       "city_hub": "Bengaluru",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5409,7 +5169,7 @@
         "company": "o3-security-wtfund",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5438,7 +5198,7 @@
       "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
       "city_hub": "Bengaluru",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5479,7 +5239,7 @@
         "company": "prava-wtfund",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5514,7 +5274,7 @@
       "vc_backers": "WTFund ₹20L Non-Dilutive Grant",
       "city_hub": "Bengaluru",
       "signal_status": "ATS Link Unverified",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5555,7 +5315,7 @@
         "company": "turocrates-ai-wtfund",
         "type": "ats_unverified",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "link_unverified_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5593,7 +5353,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5628,7 +5388,7 @@
         "company": "actlogica",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5663,7 +5423,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5704,7 +5464,7 @@
         "company": "adalat-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5739,7 +5499,7 @@
       "vc_backers": "Vineeta Singh",
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5780,7 +5540,7 @@
         "company": "adilqadri-fragrances-shark-tank-s3",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5809,7 +5569,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5850,7 +5610,7 @@
         "company": "algouniversity",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5885,7 +5645,7 @@
       "vc_backers": "Bharat Ke Super Founders (MX Player)",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -5926,7 +5686,7 @@
         "company": "aloe-ecell",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -5961,7 +5721,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6002,7 +5762,7 @@
         "company": "apollo",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6037,7 +5797,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6078,7 +5838,7 @@
         "company": "aravolta",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6114,7 +5874,7 @@
       "vc_backers": "Accel / Peak XV / Storm",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6155,7 +5915,7 @@
         "company": "atomicwork",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6190,7 +5950,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6231,7 +5991,7 @@
         "company": "betterhalf",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6266,7 +6026,7 @@
       "vc_backers": "Aman Gupta / Ashneer + Nabventures",
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6307,7 +6067,7 @@
         "company": "beyond-snack-shark-tank-s1",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6339,7 +6099,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6374,7 +6134,7 @@
         "company": "beyondirr",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6409,7 +6169,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6450,7 +6210,7 @@
         "company": "binks",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6486,7 +6246,7 @@
       "vc_backers": "Aman / Ritesh Agarwal",
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6527,7 +6287,7 @@
         "company": "blix-shark-tank-s3",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6559,7 +6319,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6594,7 +6354,7 @@
         "company": "blostem",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6630,7 +6390,7 @@
       "vc_backers": "A91 Partners / Anicut / Peak XV",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6671,7 +6431,7 @@
         "company": "blue-tokai-coffee",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6707,7 +6467,7 @@
       "vc_backers": "Accel / BOND",
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6748,7 +6508,7 @@
         "company": "browserstack",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6783,7 +6543,7 @@
       "vc_backers": "Aman Gupta / Namita Thapar + Fluid Ventures",
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6824,7 +6584,7 @@
         "company": "bummer-shark-tank-s1",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6853,7 +6613,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6894,7 +6654,7 @@
         "company": "businessonbot",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -6932,7 +6692,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -6967,7 +6727,7 @@
         "company": "capitalmind",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7005,7 +6765,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7040,7 +6800,7 @@
         "company": "card91",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7075,7 +6835,7 @@
       "vc_backers": "Peak XV / Hillhouse / Amit Jain",
       "city_hub": "Jaipur",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7116,7 +6876,7 @@
         "company": "cardekho-group-amit-jain",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7151,7 +6911,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7192,7 +6952,7 @@
         "company": "cashfree-payments",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7230,7 +6990,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7265,7 +7025,7 @@
         "company": "castler",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7300,7 +7060,7 @@
       "vc_backers": "Aman Gupta",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7341,7 +7101,7 @@
         "company": "cinnamon-kitchen-shark-tank-s3",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7370,7 +7130,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7411,7 +7171,7 @@
         "company": "cityfurnish",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7446,7 +7206,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Gujarat",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7487,7 +7247,7 @@
         "company": "clickpe",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7522,7 +7282,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7563,7 +7323,7 @@
         "company": "clinikally",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7592,7 +7352,7 @@
       "vc_backers": "Fashion Entrepreneur Fund (FEF)",
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7633,7 +7393,7 @@
         "company": "cloudtailor",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7668,7 +7428,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7709,7 +7469,7 @@
         "company": "codingal",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7732,6 +7492,91 @@
       }
     },
     {
+      "company": "Composio",
+      "slug": "composio",
+      "ecosystem": "VC / AI",
+      "stage": "Seed",
+      "maturity": "early",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Elevation / Lightspeed",
+      "city_hub": "Bengaluru",
+      "signal_status": "Quiet / Unconfirmed ATS",
+      "first_seen": "2026-12-18",
+      "confidence": "Low",
+      "layoff_freeze_risk": "Insufficient data",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Tracked startup currently showing 0 automated ATS roles (may hire via referrals or unindexed portals).",
+      "reasons": [
+        "No active ATS job postings matched on tracked boards (may hire via referrals, LinkedIn, or direct outreach)."
+      ],
+      "open_roles": 0,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": -4,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": false,
+      "career_url": "https://jobs.ashbyhq.com/composio",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [],
+      "sources": [
+        {
+          "label": "Careers (VC / AI)",
+          "url": "https://jobs.ashbyhq.com/composio",
+          "headline": "0 public openings"
+        }
+      ],
+      "signal": {
+        "company": "composio",
+        "type": "quiet",
+        "state": "active",
+        "first_seen": "2026-12-18",
+        "rule_id": "quiet_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 0,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 20,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 20 peers in cohort: fintech::early::unknown"
+      }
+    },
+    {
       "company": "Conscious Chemist (Shark Tank)",
       "slug": "conscious-chemist-shark-tank",
       "ecosystem": "Shark Tank India",
@@ -7744,7 +7589,7 @@
       "vc_backers": "D2C Beauty Skincare",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7785,7 +7630,7 @@
         "company": "conscious-chemist-shark-tank",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7814,7 +7659,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7855,7 +7700,7 @@
         "company": "coulomb-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7890,7 +7735,7 @@
       "vc_backers": "Bharat Ke Super Founders (MX Player)",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -7931,7 +7776,7 @@
         "company": "craste",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -7969,7 +7814,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8004,7 +7849,7 @@
         "company": "digio",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8039,7 +7884,7 @@
       "vc_backers": "Bharat Ke Super Founders (MX Player)",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8080,7 +7925,7 @@
         "company": "digital-labour-chowk",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8118,7 +7963,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8153,7 +7998,7 @@
         "company": "ditto",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8188,7 +8033,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8229,7 +8074,7 @@
         "company": "drip-capital",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8264,7 +8109,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8305,7 +8150,7 @@
         "company": "enerjazz",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8337,7 +8182,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8372,7 +8217,7 @@
         "company": "epifi",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8407,7 +8252,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8448,7 +8293,7 @@
         "company": "explorex",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8485,7 +8330,7 @@
       "vc_backers": "Peak XV / Ribbit",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8526,7 +8371,7 @@
         "company": "fi-money",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8564,7 +8409,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8599,7 +8444,7 @@
         "company": "fold",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8634,7 +8479,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8675,7 +8520,7 @@
         "company": "frontpage",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8713,7 +8558,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8748,7 +8593,7 @@
         "company": "goalteller",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8786,7 +8631,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8821,7 +8666,7 @@
         "company": "goldenpi",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8856,7 +8701,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8897,7 +8742,7 @@
         "company": "gosats",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -8932,7 +8777,7 @@
       "vc_backers": "Aman Gupta (boAt)",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -8973,7 +8818,7 @@
         "company": "hammer-lifestyle-shark-tank-s1",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9002,7 +8847,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9043,7 +8888,7 @@
         "company": "helloverify",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9081,7 +8926,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9116,7 +8961,7 @@
         "company": "hissa",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9151,7 +8996,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9192,7 +9037,7 @@
         "company": "imt-care",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9224,7 +9069,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9259,7 +9104,7 @@
         "company": "indiadatahub",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9297,7 +9142,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9332,7 +9177,7 @@
         "company": "indiagold",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9370,7 +9215,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9405,7 +9250,7 @@
         "company": "indus",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9440,7 +9285,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9481,7 +9326,7 @@
         "company": "infer",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9516,7 +9361,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9557,7 +9402,7 @@
         "company": "infinity",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9592,7 +9437,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9633,7 +9478,7 @@
         "company": "inito",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9665,7 +9510,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9700,7 +9545,7 @@
         "company": "jupiter",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9735,7 +9580,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9776,7 +9621,7 @@
         "company": "kalam-labs",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9808,7 +9653,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9843,7 +9688,7 @@
         "company": "kalpi",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9881,7 +9726,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9916,7 +9761,7 @@
         "company": "kambala",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -9951,7 +9796,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -9992,7 +9837,7 @@
         "company": "kodo",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10027,7 +9872,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10068,7 +9913,7 @@
         "company": "landeed",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10103,7 +9948,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10144,7 +9989,7 @@
         "company": "leena-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10182,7 +10027,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10217,7 +10062,7 @@
         "company": "m2p-fintech",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10252,7 +10097,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10293,7 +10138,7 @@
         "company": "material-depot",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10329,7 +10174,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10370,7 +10215,7 @@
         "company": "morphle-labs",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10402,7 +10247,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10437,7 +10282,7 @@
         "company": "mprofit",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10472,7 +10317,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10513,7 +10358,7 @@
         "company": "neodocs",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10543,7 +10388,7 @@
       "vc_backers": "Z47 (Matrix) / Nexus / NTT",
       "city_hub": "Mumbai",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10584,7 +10429,7 @@
         "company": "neysa-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10622,7 +10467,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10657,7 +10502,7 @@
         "company": "nullpointer",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10695,7 +10540,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10730,7 +10575,7 @@
         "company": "oneassure",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10765,7 +10610,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10806,7 +10651,7 @@
         "company": "onefin",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10841,7 +10686,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10882,7 +10727,7 @@
         "company": "optifye-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10920,7 +10765,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -10955,7 +10800,7 @@
         "company": "pensionbox",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -10990,7 +10835,7 @@
       "vc_backers": "Vineeta / Peyush / Namita + Sauce.vc",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11031,7 +10876,7 @@
         "company": "perfora-shark-tank-s2",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11060,7 +10905,7 @@
       "vc_backers": "Fashion Entrepreneur Fund (FEF)",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11101,7 +10946,7 @@
         "company": "philocaly",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11128,7 +10973,7 @@
       "vc_backers": "Peak XV / Tiger Global / Lightrock",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11169,7 +11014,7 @@
         "company": "porter",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11201,7 +11046,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11236,7 +11081,7 @@
         "company": "prime-investor",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11271,7 +11116,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11312,7 +11157,7 @@
         "company": "primevault",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11350,7 +11195,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11385,7 +11230,7 @@
         "company": "quicko",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11418,7 +11263,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11459,7 +11304,7 @@
         "company": "ramain",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11491,7 +11336,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11526,7 +11371,7 @@
         "company": "ria",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11561,7 +11406,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11602,7 +11447,7 @@
         "company": "rivia-ai",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11638,7 +11483,7 @@
       "vc_backers": "Matrix / 8VC / Nexus",
       "city_hub": "Chennai",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11679,7 +11524,7 @@
         "company": "rocketlane",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11714,7 +11559,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11755,7 +11600,7 @@
         "company": "rocketsdr",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11790,7 +11635,7 @@
       "vc_backers": "Ritesh Agarwal / Vineeta",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11831,7 +11676,7 @@
         "company": "rodbez-shark-tank-s3",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11869,7 +11714,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11904,7 +11749,7 @@
         "company": "rupeeflo",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -11942,7 +11787,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -11977,7 +11822,7 @@
         "company": "sensibull",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12010,7 +11855,7 @@
       "vc_backers": "Public Enterprise Cloud",
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12051,7 +11896,7 @@
         "company": "servicenow-india",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12080,7 +11925,7 @@
       "vc_backers": "Lightspeed / Falcon Edge",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12121,7 +11966,7 @@
         "company": "setu-pine-labs",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12150,7 +11995,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12191,7 +12036,7 @@
         "company": "shortloop",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12226,7 +12071,7 @@
       "vc_backers": "All Sharks (S1) + Hysea",
       "city_hub": "Hyderabad",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12267,7 +12112,7 @@
         "company": "skippi-ice-pops-shark-tank-s1",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12298,7 +12143,7 @@
       "vc_backers": "Tiger Global / Blume",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12339,7 +12184,7 @@
         "company": "slice",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12377,7 +12222,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12412,7 +12257,7 @@
         "company": "smallcase",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12448,7 +12293,7 @@
       "vc_backers": "Accel / Elevation / Blume",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12489,7 +12334,7 @@
         "company": "sprinto",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12527,7 +12372,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12562,7 +12407,7 @@
         "company": "streak",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12597,7 +12442,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12638,7 +12483,7 @@
         "company": "superkalam",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12675,7 +12520,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12716,7 +12561,7 @@
         "company": "surebright",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12751,7 +12596,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12792,7 +12637,7 @@
         "company": "swadesh",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12830,7 +12675,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12865,7 +12710,7 @@
         "company": "the-financialist",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12903,7 +12748,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -12938,7 +12783,7 @@
         "company": "tijori",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -12973,7 +12818,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13014,7 +12859,7 @@
         "company": "vahan",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13052,7 +12897,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13087,7 +12932,7 @@
         "company": "valuenable",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13122,7 +12967,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13163,7 +13008,7 @@
         "company": "weekday",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13198,7 +13043,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13239,7 +13084,7 @@
         "company": "wifi-dabba-inc",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13277,7 +13122,7 @@
       "vc_backers": "Zerodha Rainmatter",
       "city_hub": "India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13312,7 +13157,7 @@
         "company": "wint-wealth",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13347,7 +13192,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Bengaluru",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13388,7 +13233,7 @@
         "company": "xpay",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13423,7 +13268,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Delhi NCR",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13464,7 +13309,7 @@
         "company": "ziffyhomes",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13499,7 +13344,7 @@
       "vc_backers": "Y Combinator",
       "city_hub": "Remote India",
       "signal_status": "Quiet / Unconfirmed ATS",
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "confidence": "Low",
       "layoff_freeze_risk": "Insufficient data",
       "founder_verified": false,
@@ -13540,7 +13385,7 @@
         "company": "zuddl",
         "type": "quiet",
         "state": "active",
-        "first_seen": "2026-12-17",
+        "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
         "evidence": [],
@@ -13566,6 +13411,84 @@
   "news_digest": [
     {
       "source": "YourStory",
+      "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
+      "link": "https://yourstory.com/2026/11/iit-madras-shaastra-defence-intelligence-summit-2027",
+      "published": "Fri, 18 Dec 2026 07:56:51",
+      "summary": "IIT Madras will host the Defence Intelligence Summit 2027 from January 2–4, exploring deep tech, cyber intelligence, and security.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "B2B SaaS & DevTools"
+    },
+    {
+      "source": "YourStory",
+      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
+      "link": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu",
+      "published": "Fri, 18 Dec 2026 10:08:11",
+      "summary": "Users can also dictate text in those five languages, as well as in Bengali, Gujarati, Punjabi, Malayalam and Assamese, the company said in a statement. ​ The new languages are in beta, or test phase, and are available on all plans.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Startup news and updates: daily roundup (December 18, 2026)",
+      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
+      "published": "Fri, 18 Dec 2026 11:46:25",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Friday, December 18, 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "EV market sees record sales in 2026 driven by legacy brands, but speed bumps persist",
+      "link": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
+      "published": "Fri, 18 Dec 2026 10:55:06",
+      "summary": "India sold a record number of EVs between January and November 2026, with large established brands TVS, Bajaj, Hero, Tata and Mahindra taking a chunk of the share. As the market matures, automakers will face heightened pressure to secure supply chains, meet lo",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "7 Techniques to understand difficult books without giving up",
+      "link": "https://yourstory.com/2026/12/7-techniques-to-understand-difficult-books-without-giving-up",
+      "published": "Fri, 18 Dec 2026 12:30:00",
+      "summary": "Discover seven practical techniques to understand difficult books, grasp complex ideas and improve your reading experience without giving up.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "EV, Climate & Deeptech"
+    },
+    {
+      "source": "YourStory",
+      "title": "6 Free Indian websites to learn new skills online",
+      "link": "https://yourstory.com/2026/12/6-free-indian-websites-to-learn-new-skills-online",
+      "published": "Fri, 18 Dec 2026 11:50:00",
+      "summary": "Discover 6 free websites offering courses, tutorials and learning resources to help you develop new skills and expand your knowledge every day.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "EV, Climate & Deeptech"
+    },
+    {
+      "source": "YourStory",
       "title": "5 Best Christmas gift ideas to make this season special",
       "link": "https://yourstory.com/2026/12/christmas-gift-ideas",
       "published": "Thu, 17 Dec 2026 13:38:21",
@@ -13579,10 +13502,23 @@
     },
     {
       "source": "YourStory",
-      "title": "Delhivery opens 4,580 centres across India for walk-in bookings",
-      "link": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
-      "published": "Thu, 17 Dec 2026 11:15:56",
-      "summary": "These centres accept bookings for parcels and documents to 99.5% of pincodes across India, shipments to buyers, family and friends abroad as part of the international courier service, and heavier loads and bulk consignments, among others.",
+      "title": "Aditya Birla Group-led consortium completes acquisition of RCB; Aryaman Birla named chairman",
+      "link": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
+      "published": "Fri, 18 Dec 2026 11:54:37",
+      "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Cashfree CEO Akash Sinha says company is not for sale",
+      "link": "https://yourstory.com/2026/12/cashfree-ceo-akash-sinha-company-is-not-for-sale-no-acquisition-deal-signed",
+      "published": "Fri, 18 Dec 2026 05:42:31",
+      "summary": "Cashfree CEO Akash Sinha says the company is not for sale and has signed no acquisition agreement, calling the repeated takeover reports \"motivated\".",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -13592,68 +13528,68 @@
     },
     {
       "source": "YourStory",
-      "title": "India-EU FTA opens $3.5B clean-tech trade opportunity, reshapes auto, manufacturing landscape",
-      "link": "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
-      "published": "Thu, 17 Dec 2026 11:13:33",
-      "summary": "The automotive industry is among the sectors expected to see significant changes under the agreement, with opportunities emerging across vehicle imports, component exports, manufacturing partnerships and technology collaboration.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "$3.5B",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Why stock market orders get delayed during volatile trading sessions",
-      "link": "https://yourstory.com/2026/09/why-stock-market-orders-get-delayed-during-volatile-trading-sessions",
-      "published": "Thu, 17 Dec 2026 05:40:34",
-      "summary": "Strapline: High trading volumes, rapid price movements, and technical issues can affect order processing. Here's why delays occur and what investors should do when an order remains pending. A sharp rise or fall in share prices can bring a large number of inves",
+      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+      "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+      "published": "Fri, 18 Dec 2026 03:00:00",
+      "summary": "Recent experiments with OpenAI’s latest flagship model, GPT-6.3 Astra, suggest it may be capable of both, raising fresh privacy concerns.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
+      "event_type": "Layoff / Caution",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "India and EU seal historic FTA after nearly two decades",
-      "link": "https://yourstory.com/2026/12/india-and-eu-seal-historic-fta-after-nearly-two-decades",
-      "published": "Thu, 17 Dec 2026 07:50:53",
-      "summary": "India and the EU have signed a $25 trillion trade pact after nearly 20 years of talks, opening new opportunities across exports, services, manufacturing and professional mobility.",
+      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
+      "link": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
+      "published": "Fri, 18 Dec 2026 10:51:39",
+      "summary": "The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs 159 Cr",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
-      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
-      "link": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
-      "published": "Wed, 16 Dec 2026 15:33:42",
-      "summary": "MapmyIndia has launched Mappls World, an AI-powered 3D world platform with city environments, real-time navigation and developer APIs, now open through an invite-only beta.",
+      "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
+      "link": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
+      "published": "Fri, 18 Dec 2026 12:29:47",
+      "summary": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs 25",
       "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "AI / Agents & Infra"
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
-      "title": "More than a diagnosis: The many dimensions of Vinayana Khurana",
-      "link": "https://yourstory.com/2026/12/more-than-a-diagnosis-the-many-dimensions-of-vinayana-khurana",
-      "published": "Thu, 17 Dec 2026 03:30:00",
-      "summary": "An educator, writer, influencer, researcher, and disability activist, Vinayana Khurana believes people with disabilities deserve to be seen in all their complexity",
+      "title": "Atomberg shares close 40% higher after strong market debut",
+      "link": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
+      "published": "Fri, 18 Dec 2026 12:59:03",
+      "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE.",
+      "categories": [],
+      "company_hint": "Atomberg shares",
+      "amount_label": "Rs 164.90",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP",
+      "link": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp",
+      "published": "Fri, 18 Dec 2026 09:13:38",
+      "summary": "The growth capital firm sees RCB as a digital media asset rather than only a cricket team, one that combines sport, content and audience engagement.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "Rs 100 Cr",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
+      "sector": "Healthtech & Bio"
     },
     {
       "source": "YourStory",
@@ -13670,119 +13606,28 @@
     },
     {
       "source": "YourStory",
-      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
-      "link": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
-      "published": "Thu, 17 Dec 2026 02:15:00",
-      "summary": "Building customer loyalty is essential for long-term business viability. Loyalty should be viewed as an economic advantage rather than merely a measure of customer satisfaction.",
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "link": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+      "published": "Fri, 18 Dec 2026 04:30:30",
+      "summary": "The fresh capital will be deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and accelerating its geographical expansion a",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis",
-      "link": "https://yourstory.com/2026/12/who-are-sonny-baker-and-siddharth-joon-meet-ipls-new-crorepatis",
-      "published": "Wed, 16 Dec 2026 14:30:41",
-      "summary": "Sonny Baker and Siddharth Joon emerged among the biggest buys at the IPL 2027 auction. Here's a look at their cricketing journeys, performances and record-breaking contracts.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "How India shopped on Swiggy Instamart in 2026",
-      "link": "https://yourstory.com/2026/12/how-india-shopped-on-swiggy-instamart-in-2026",
-      "published": "Thu, 17 Dec 2026 06:55:53",
-      "summary": "Instamart’s year-end report reveals the country’s unusual shopping habits, from seven smartphones in a single cart to a shopper ordering 222 pages of printouts at 4:24 AM. Here's how India shopped in 2026!",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
-      "link": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
-      "published": "Thu, 17 Dec 2026 10:24:02",
-      "summary": "Fund II will allocate 60% of its corpus to deeptech, spacetech, and applied AI. The remaining 40% will be invested in fintech infrastructure and premium consumption.",
-      "categories": [],
-      "company_hint": "Artha Venture Fund",
-      "amount_label": "Rs 619 Cr",
+      "company_hint": "Sugar.fit",
+      "amount_label": "$17M",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
-      "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
-      "published": "Thu, 17 Dec 2026 03:55:38",
-      "summary": "The deal values the DSG Consumer Partners-backed ice cream startup at Rs 600 crore on a pre-money basis. Go Zero expects its turnover to more than double to up to Rs 220 crore in FY27.",
+      "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "link": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+      "published": "Fri, 18 Dec 2026 11:00:28",
+      "summary": "Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V.",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 430 Cr",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "D2C & Quick Commerce"
-    },
-    {
-      "source": "YourStory",
-      "title": "5 digital astrology platforms competing with JioAstro",
-      "link": "https://yourstory.com/2026/12/astrotalk-astrosage-jioastro-five-astrology-platforms",
-      "published": "Thu, 17 Dec 2026 07:09:14",
-      "summary": "Explore five JioAstro competitors, including AstroTalk, AstroSage, VAMA, iMeUsWe and GaneshaSpeaks, offering AI astrology and consultations.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Strings, screens, startups: how this festival in Goa is a platform for creativity",
-      "link": "https://yourstory.com/2026/12/serendipity-arts-festival-creativity-goa-photography",
-      "published": "Thu, 17 Dec 2026 06:57:09",
-      "summary": "In this photo essay series, we feature highlights and curatorial insights from the 11th edition of the Serendipity Arts Festival in Goa.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-      "published": "Thu, 17 Dec 2026 02:00:00",
-      "summary": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
-      "categories": [],
-      "company_hint": "Ex-Peak XV trio",
-      "amount_label": "$335M",
+      "company_hint": "Blume Ventures",
+      "amount_label": "Rs 2",
       "round_stage": "",
       "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Amazon Pay India CEO Vikas Bansal steps down",
-      "link": "https://yourstory.com/2026/12/amazon-pay-ceo-vikas-bansal-steps-down",
-      "published": "Thu, 17 Dec 2026 12:04:17",
-      "summary": "Amazon Pay did not name a successor, but said Mahendra Nerurkar, VP, Payments IES, will remain closely involved with the Amazon Pay team to ensure continuity.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13800,29 +13645,227 @@
     },
     {
       "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (December 17, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026",
-      "published": "Thu, 17 Dec 2026 07:32:31",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 17, 2026",
+      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+      "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+      "published": "Fri, 18 Dec 2026 12:22:19",
+      "summary": "The purchase could complement Truecaller’s caller-identification and spam-protection services. The company reported 500 million monthly active users in March 2026 and identified 68 billion spam and fraud calls in 2025.",
       "categories": [],
-      "company_hint": "",
+      "company_hint": "Truecaller to",
       "amount_label": "",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
+      "event_type": "Expansion / M&A",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "FincFriends raises Rs 393 Cr in debt",
-      "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
-      "published": "Thu, 17 Dec 2026 06:36:23",
-      "summary": "FincFriends said it will use the funds to grow its loan portfolio, expand credit access for RupeeRedee borrowers, strengthen operations, and meet working capital requirements.",
+      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+      "link": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+      "published": "Fri, 18 Dec 2026 10:05:48",
+      "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
       "categories": [],
-      "company_hint": "FincFriends",
-      "amount_label": "Rs 393 Cr",
+      "company_hint": "",
+      "amount_label": "Rs 330 Cr",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "WealthQ",
+      "amount_label": "Rs22Cr",
+      "round_stage": "Seed",
+      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+      "summary": "AI-powered wealthtech platform WealthQ has raised Rs 22 crore (approximately $2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.  \n  The board of WealthQ AI Pvt Ltd,",
+      "link": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+      "published": "Fri, 18 Dec 2026 14:53",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Founding Engineer",
+        "Full-Stack Builder",
+        "Founder's Office",
+        "First GTM Hire"
+      ],
+      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
+      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs2",
+      "round_stage": "",
+      "title": "CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
+      "summary": "Fintech unicorn CRED reported operating revenue of Rs 2,846 crore in FY26, registering 4% year-on-year growth. The company also reduced its operating losses by 46% to Rs 159 crore during the fiscal year, according to a p",
+      "link": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+      "published": "Fri, 18 Dec 2026 14:06",
+      "ats_status": "Market Signal",
+      "event_type": "Revenue / Update",
+      "risk_signal": "Company Update",
+      "sector": "Fintech / Lending",
+      "predicted_roles": [
+        "Backend Payments / Core",
+        "Credit Risk & Data",
+        "Collections Tech",
+        "RBI Compliance"
+      ],
+      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
+      "hiring_window": "Early Fintech Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Truecaller to",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+      "summary": "Truecaller has entered into an agreement to acquire 100% of the shares in TaskGenie, an India-based AI startup that develops the AI-powered call assistant application hiRobin. The proposed acquisition will expand Truecal",
+      "link": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+      "published": "Fri, 18 Dec 2026 14:01",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Acquisition",
+      "risk_signal": "M&A Integration",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Truecaller to.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "rs3",
+      "round_stage": "",
+      "title": "Jungle Ventures' Atomberg bet delivers 3.34X return; partner Arpit Beri explains the bet",
+      "summary": "Jungle Ventures has secured a 3.34X return on its investment in Atomberg, as the consumer appliances company entered the public markets. The Singapore-based venture capital firm invested around $30 million in the company",
+      "link": "https://entrackr.com/interview/jungle-ventures-atomberg-bet-delivers-334x-return-partner-arpit-beri-explains-the-bet-12920657",
+      "published": "Fri, 18 Dec 2026 11:38",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Blume Ventures",
+      "amount_label": "$260Mn",
+      "round_stage": "",
+      "title": "Blume Ventures closes fifth fund at $260 Mn",
+      "summary": "Early-stage venture capital firm Blume Ventures has closed its fifth flagship fund at Rs 2,400 crore ($260 million), taking its total assets under management to around $900 million.  \n  The new fund will invest in 30-35 ",
+      "link": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+      "published": "Fri, 18 Dec 2026 11:18",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Blume Ventures.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs 13.50",
+      "round_stage": "IPO",
+      "title": "OYO parent PRISM shares list at 3.85% premium to IPO price",
+      "summary": "PRISM, the parent company of OYO, made a positive debut on the stock exchanges on Friday. Its shares are listed at a 3.85% premium over the IPO price.  \n  The shares opened at Rs 13.50 per share on both the National Stoc",
+      "link": "https://entrackr.com/news/oyo-parent-prism-shares-list-at-385-premium-to-ipo-price-12920550",
+      "published": "Fri, 18 Dec 2026 11:05",
+      "ats_status": "Market Signal",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs 166",
+      "round_stage": "IPO",
+      "title": "Atomberg shares list at 31% premium to IPO price",
+      "summary": "Consumer appliance maker Atomberg Technologies made a strong debut on the stock exchanges on Friday, with its shares listing at a premium of around 31% over the IPO issue price.  \n  The shares opened at Rs 166 on the Nat",
+      "link": "https://entrackr.com/news/atomberg-shares-list-at-31-premium-to-ipo-price-12920543",
+      "published": "Fri, 18 Dec 2026 11:03",
+      "ats_status": "Market Signal",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "",
+      "amount_label": "Rs330Cr",
+      "round_stage": "Series C",
+      "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
+      "summary": "Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore ($35.8 million) in its Series C funding round led by global consumer-focused investment firm L Catterton. Oister Global also participated in",
+      "link": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+      "published": "Fri, 18 Dec 2026 10:58",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "D2C / Retail",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Entrackr",
+      "company_hint": "Sugar.fit",
+      "amount_label": "$17Mn",
+      "round_stage": "Series B",
+      "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+      "summary": "Bengaluru-based metabolic healthcare startup Sugar.fit has raised $17 million in its Series B funding round led by Bertelsmann India Investments (BII).  \n  Existing investors, including Tanglin Venture Partners and B Cap",
+      "link": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+      "published": "Fri, 18 Dec 2026 10:38",
+      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "HealthTech / MedTech",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Sugar.fit.",
+      "hiring_window": "Series A / Growth Round"
     },
     {
       "source": "Entrackr",
@@ -13955,204 +13998,6 @@
       ],
       "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
       "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs600Cr",
-      "round_stage": "",
-      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
-      "summary": "Ice cream maker Kwality Wall’s (India) Limited has entered into definitive agreements to acquire a 63.7% stake in SKKY Desserts, the parent company of wellness ice cream brand Go Zero, at a pre-money valuation of Rs 600 ",
-      "link": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
-      "published": "Thu, 17 Dec 2026 10:44",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "$3.9Mn",
-      "round_stage": "Series A",
-      "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
-      "summary": "Lab-grown diamond jewellery brand Jewelbox has raised $3.9 million in a Series A funding round led by Physis Capital. Midamas Jewellery, IPV and existing investor V3 Ventures also participated in the round.  \n  Prior to ",
-      "link": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
-      "published": "Thu, 17 Dec 2026 09:00",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs575Cr",
-      "round_stage": "Series A",
-      "title": "Decoding: Green Aero’s valuation surges nearly 6X to Rs 575 Cr in Series A; founder stake falls below 50%",
-      "summary": "Aerospace startup Green Aero has raised Rs 135.69 crore in its Series A funding round led by Crane Ventures, with participation from 3one4 Capital existing investors pi Ventures and Antler, among others.   \n To understan",
-      "link": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
-      "published": "Wed, 16 Dec 2026 16:00",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Aero / EV / Hardware",
-      "predicted_roles": [
-        "Embedded / Firmware",
-        "Controls / Robotics",
-        "Mechanical / CAD",
-        "Test Systems Eng"
-      ],
-      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
-      "hiring_window": "Hardware / DeepTech Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "GenWorks Health",
-      "amount_label": "Rs65Cr",
-      "round_stage": "",
-      "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
-      "summary": "Bengaluru-based healthcare technology platform GenWorks Health has raised Rs 65 crore in a fresh equity funding round led by existing investors Somerset Indus Capital Partners and Evolvence Equity Partners, with particip",
-      "link": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-      "published": "Wed, 16 Dec 2026 14:59",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "HealthTech / MedTech",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "SpaceRelays",
-      "amount_label": "Rs8.58Cr",
-      "round_stage": "Pre-Seed",
-      "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
-      "summary": "Spacetech startup SpaceRelays has raised Rs 8.58 crore in a pre-seed funding round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also participated in the round.  \n  The fresh funds will be use",
-      "link": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
-      "published": "Wed, 16 Dec 2026 13:21",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Aero / EV / Hardware",
-      "predicted_roles": [
-        "Embedded / Firmware",
-        "Controls / Robotics",
-        "Mechanical / CAD",
-        "Test Systems Eng"
-      ],
-      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
-      "hiring_window": "Hardware / DeepTech Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Dynolt",
-      "amount_label": "$5Mn",
-      "round_stage": "Pre-Series A",
-      "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
-      "summary": "Bengaluru-based power electronics design and manufacturing startup Dynolt has raised $5 million in a pre-Series A funding round led by existing investor Transition VC. The round comprises a mix of equity and debt, with T",
-      "link": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
-      "published": "Wed, 16 Dec 2026 11:57",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Dynolt.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "VyomIC set to",
-      "amount_label": "Rs106Cr",
-      "round_stage": "",
-      "title": "Exclusive: VyomIC set to raise Rs 106 Cr led by Rainmatter at Rs 560 Cr valuation",
-      "summary": "Deep-tech startup VyomIC is raising Rs 106 crore ($11 million) in a fresh funding round led by Rainmatter Investments, with participation from Speciale Invest's funds, GVFL Emerging Enterprise Venture Fund, BYT Capital F",
-      "link": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128",
-      "published": "Wed, 16 Dec 2026 11:57",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Aktoria Robotics",
-      "amount_label": "$6Mn",
-      "round_stage": "Seed",
-      "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
-      "summary": "Robotics startup Aktoria Robotics has raised $6 million in a seed funding round led by Accel, with participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors.  \n  The fresh capital will be u",
-      "link": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
-      "published": "Wed, 16 Dec 2026 11:17",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Aero / EV / Hardware",
-      "predicted_roles": [
-        "Embedded / Firmware",
-        "Controls / Robotics",
-        "Mechanical / CAD",
-        "Test Systems Eng"
-      ],
-      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
-      "hiring_window": "Hardware / DeepTech Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "$3.71Mn",
-      "round_stage": "Seed",
-      "title": "Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
-      "summary": "Bengaluru-based AI recruiting startup Kello has raised $3.71 million (around Rs 33 crore) in a seed funding round led by Peak XV, with participation from Kunal Shah and Day Zero Ventures.  \n  The fresh capital will be us",
-      "link": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
-      "published": "Wed, 16 Dec 2026 10:50",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "AI / SaaS",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
     }
   ],
   "warnings": [
