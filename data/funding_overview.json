@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:04:43Z",
+  "generated_at": "2026-12-18T02:51:10Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
     "total_startups": 162,
@@ -165,19 +165,9 @@
         "open_roles": 35
       },
       {
-        "sector": "D2C Fashion Tech",
-        "startups": 1,
-        "open_roles": 35
-      },
-      {
         "sector": "D2C Nutrition",
         "startups": 1,
         "open_roles": 20
-      },
-      {
-        "sector": "Regional OTT Tech",
-        "startups": 1,
-        "open_roles": 19
       },
       {
         "sector": "Warehouse Robotics",
@@ -185,14 +175,34 @@
         "open_roles": 16
       },
       {
-        "sector": "B2B Procurement SaaS",
-        "startups": 1,
-        "open_roles": 9
-      },
-      {
         "sector": "WealthTech SaaS",
         "startups": 1,
         "open_roles": 8
+      },
+      {
+        "sector": "HealthTech / MedTech",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / SaaS",
+        "startups": 1,
+        "open_roles": 0
+      },
+      {
+        "sector": "D2C Fashion Tech",
+        "startups": 1,
+        "open_roles": 35
+      },
+      {
+        "sector": "Regional OTT Tech",
+        "startups": 1,
+        "open_roles": 19
+      },
+      {
+        "sector": "B2B Procurement SaaS",
+        "startups": 1,
+        "open_roles": 9
       },
       {
         "sector": "Digital Banking / Fintech",
@@ -208,16 +218,6 @@
         "sector": "Payroll & Consent APIs",
         "startups": 1,
         "open_roles": 4
-      },
-      {
-        "sector": "HealthTech / MedTech",
-        "startups": 1,
-        "open_roles": 0
-      },
-      {
-        "sector": "AI / SaaS",
-        "startups": 1,
-        "open_roles": 0
       },
       {
         "sector": "HealthTech",
@@ -573,26 +573,6 @@
       "career_url": ""
     },
     {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "Rs 430 Cr",
-      "sector": "D2C & Quick Commerce",
-      "source": "YourStory",
-      "published": "Thu, 17 Dec 2026 03:55:38",
-      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
-      "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Supply Chain & Dark Store Ops Lead",
-        "Brand / Performance Marketer",
-        "Staff Software / Data Platform Engineer",
-        "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
       "company": "Artha Venture Fund",
       "event_type": "Funding Round",
       "round_stage": "Reported in News",
@@ -613,23 +593,23 @@
       "career_url": ""
     },
     {
-      "company": "FincFriends",
-      "event_type": "Funding Round",
-      "round_stage": "Reported in News",
-      "amount_label": "Rs 393 Cr",
-      "sector": "AI / Agents & Infra",
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "Rs 430 Cr",
+      "sector": "D2C & Quick Commerce",
       "source": "YourStory",
-      "published": "Thu, 17 Dec 2026 06:36:23",
-      "title": "FincFriends raises Rs 393 Cr in debt",
-      "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
+      "published": "Thu, 17 Dec 2026 03:55:38",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
+        "Supply Chain & Dark Store Ops Lead",
+        "Brand / Performance Marketer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
       ],
-      "tracked_in_ats": true,
+      "tracked_in_ats": false,
       "career_url": ""
     },
     {
@@ -642,6 +622,26 @@
       "published": "Thu, 17 Dec 2026 02:00:00",
       "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
       "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
+      "career_url": ""
+    },
+    {
+      "company": "FincFriends",
+      "event_type": "Funding Round",
+      "round_stage": "Reported in News",
+      "amount_label": "Rs 393 Cr",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Thu, 17 Dec 2026 06:36:23",
+      "title": "FincFriends raises Rs 393 Cr in debt",
+      "link": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
       "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
       "predicted_roles": [
         "Founding AI Engineer",

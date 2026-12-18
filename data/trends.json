@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T20:04:43Z",
+  "generated_at": "2026-12-18T02:51:10Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 581,
-  "history_events_tracked": 1483,
+  "total_live_jobs": 584,
+  "history_events_tracked": 1504,
   "monthly_history": [
     {
       "month": "2025-10",
@@ -71,39 +71,39 @@
     },
     {
       "month": "2026-12",
-      "new_jobs": 1256,
-      "mom_pct": 866.2
+      "new_jobs": 1277,
+      "mom_pct": 882.3
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
       "count": 152,
-      "share_pct": 26.2,
+      "share_pct": 26.0,
       "sample_companies": [
         "Razorpay",
+        "Rubrik India",
         "Bosch India",
         "NielsenIQ India",
-        "Slurrp Farm",
-        "Groww"
+        "Slurrp Farm"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 112,
-      "share_pct": 19.3,
+      "count": 111,
+      "share_pct": 19.0,
       "sample_companies": [
+        "AEREO",
         "Bolna AI",
         "SigNoz",
         "Freshworks",
-        "AEREO",
         "DevRev"
       ]
     },
     {
       "role_track": "Operations & People",
-      "count": 94,
-      "share_pct": 16.2,
+      "count": 95,
+      "share_pct": 16.3,
       "sample_companies": [
         "Sarvam AI",
         "Groww",
@@ -114,26 +114,26 @@
     },
     {
       "role_track": "Systems & Infra",
-      "count": 74,
-      "share_pct": 12.7,
+      "count": 75,
+      "share_pct": 12.8,
       "sample_companies": [
         "Smallest.ai",
         "Zscaler India",
         "Dozee",
         "Bosch India",
-        "Freshworks"
+        "NielsenIQ India"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 69,
-      "share_pct": 11.9,
+      "count": 70,
+      "share_pct": 12.0,
       "sample_companies": [
         "Bosch India",
-        "Kuku Fm",
+        "Ayr Energy",
         "AEREO",
-        "Razorpay",
-        "Unbox Robotics"
+        "Plex Systems, Inc.",
+        "Razorpay"
       ]
     },
     {
@@ -141,8 +141,8 @@
       "count": 35,
       "share_pct": 6.0,
       "sample_companies": [
-        "Razorpay",
         "AEREO",
+        "Razorpay",
         "Scimplify",
         "Headout",
         "Meesho"
@@ -162,8 +162,8 @@
     },
     {
       "role_track": "Design & UX",
-      "count": 11,
-      "share_pct": 1.9,
+      "count": 12,
+      "share_pct": 2.1,
       "sample_companies": [
         "Kuku Fm",
         "Meesho",
@@ -188,15 +188,15 @@
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
       "role_count": 258,
-      "share_pct": 44.4,
+      "share_pct": 44.2,
       "dominant_stage": "Series A / B",
       "companies": [
         "Sarvam AI",
         "Groww",
         "Razorpay",
+        "Rubrik India",
         "Bosch India",
-        "NielsenIQ India",
-        "Snitch (Shark Tank S2)"
+        "NielsenIQ India"
       ],
       "sample_roles": [
         {
@@ -224,34 +224,40 @@
           "city": "Mumbai"
         },
         {
-          "company": "Bosch India",
-          "title": "SAP HR ABAP Functional consultant",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167652379",
+          "company": "Rubrik India",
+          "title": "Orders & Installed Base Specialist",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525",
           "city": "Bengaluru"
         },
         {
           "company": "Bosch India",
-          "title": "Scrum Master_ECT",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167589589",
-          "city": "Coimbatore"
+          "title": "SAP HR ABAP Functional consultant",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167652379",
+          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 120,
-      "share_pct": 20.7,
+      "role_count": 119,
+      "share_pct": 20.4,
       "dominant_stage": "Series A / B",
       "companies": [
+        "AEREO",
         "Bolna AI",
         "SigNoz",
         "Freshworks",
         "Bosch India",
-        "AEREO",
         "DevRev"
       ],
       "sample_roles": [
+        {
+          "company": "AEREO",
+          "title": "Intern- Sales Development (QC08308)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/OYqhKOeLYmpKiJ1bZDD9P6vkBfFvYPa-viGptNTBOek=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Bolna AI",
           "title": "AI Deployment Strategist",
@@ -277,12 +283,6 @@
           "city": "Mumbai"
         },
         {
-          "company": "AEREO",
-          "title": "Intern- Sales Development (QC08308)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/PFKfbfbN_D6Ts1NStaS1b8HkU8vjnOdkiPVL6Igwd9w=",
-          "city": "Bengaluru"
-        },
-        {
           "company": "DevRev",
           "title": "Sales Development Representative",
           "url": "https://job-boards.greenhouse.io/devrev/jobs/6286138004",
@@ -293,8 +293,8 @@
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 97,
-      "share_pct": 16.7,
+      "role_count": 98,
+      "share_pct": 16.8,
       "dominant_stage": "Series A / B",
       "companies": [
         "Sarvam AI",
@@ -302,7 +302,7 @@
         "Razorpay",
         "Bosch India",
         "Slurrp Farm",
-        "Freshworks"
+        "AEREO"
       ],
       "sample_roles": [
         {
@@ -336,9 +336,9 @@
           "city": "Delhi NCR"
         },
         {
-          "company": "Freshworks",
-          "title": "Senior Manager - Advisory Account Management (North America)",
-          "url": "https://jobs.smartrecruiters.com/Freshworks/744000167427269",
+          "company": "AEREO",
+          "title": "Assistant Manager-Finance (QC08851)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/HhP48HEeJBWEyg8f_6Q-bjsXbWjj-eH5F15AdWcJhv4=",
           "city": "Bengaluru"
         }
       ]
@@ -346,16 +346,16 @@
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 88,
-      "share_pct": 15.1,
+      "role_count": 89,
+      "share_pct": 15.2,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Smallest.ai",
         "Zscaler India",
         "Dozee",
         "Bosch India",
-        "Freshworks",
-        "Scimplify"
+        "NielsenIQ India",
+        "AEREO"
       ],
       "sample_roles": [
         {
@@ -389,9 +389,9 @@
           "city": "Bengaluru"
         },
         {
-          "company": "Freshworks",
-          "title": "Lead - Business Analyst",
-          "url": "https://jobs.smartrecruiters.com/Freshworks/744000167468489",
+          "company": "NielsenIQ India",
+          "title": "Principal Data Engineer",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167708201",
           "city": "Chennai"
         }
       ]
@@ -399,16 +399,16 @@
     {
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
-      "role_count": 73,
-      "share_pct": 12.6,
+      "role_count": 74,
+      "share_pct": 12.7,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
-        "Kuku Fm",
+        "Ayr Energy",
         "AEREO",
+        "Plex Systems, Inc.",
         "Razorpay",
-        "Unbox Robotics",
-        "Plane"
+        "Unbox Robotics"
       ],
       "sample_roles": [
         {
@@ -430,21 +430,21 @@
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167435188",
+          "company": "Ayr Energy",
+          "title": "Control Engineer",
+          "url": "https://ats.rippling.com/ayr-careers/jobs/2ca52a5c-93e9-4f78-908a-f1f45549a197",
+          "city": "Hyderabad"
+        },
+        {
+          "company": "AEREO",
+          "title": "Software Development Engineer - IV (QC08966)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/bSU2w0V8XTqEGEYPzNkWaaivqqLvJU-3HXntUYW-3v4=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "iOS Developer_EPT",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167360549",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "Android Mobile App Developer_EPT",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167360509",
+          "company": "AEREO",
+          "title": "GIS Developer (QC09016)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/E_gJa56gdWO_2t5pmow0XoCjzao8DwXmsdR9qeW53Vw=",
           "city": "Bengaluru"
         }
       ]
@@ -452,16 +452,16 @@
     {
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
-      "role_count": 67,
-      "share_pct": 11.5,
+      "role_count": 68,
+      "share_pct": 11.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
         "Slurrp Farm",
-        "Razorpay",
-        "NielsenIQ India",
+        "AEREO",
         "Kuku Fm",
-        "AEREO"
+        "Razorpay",
+        "NielsenIQ India"
       ],
       "sample_roles": [
         {
@@ -483,34 +483,34 @@
           "city": "Delhi NCR"
         },
         {
-          "company": "Razorpay",
-          "title": "Product Manager II",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+          "company": "AEREO",
+          "title": "Senior Product Manager (QC09100)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/yogT3UkM7zo5JBLuTj8R9s-vfhf_mIh9taHSqQgqzPk=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167435188",
+          "company": "AEREO",
+          "title": "Motion Graphics Designer (QC09085)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/aX19Hh1uzvjnQmS_uQO81H7EbkYxfxJWC76AL4f4mj8=",
           "city": "Bengaluru"
         },
         {
-          "company": "NielsenIQ India",
-          "title": "Senior Research Specialist (Night Shift) (Market Research)",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167422156",
-          "city": "Delhi NCR"
+          "company": "Kuku Fm",
+          "title": "AI Video Editor - Tamil",
+          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443643&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
+          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 31,
-      "share_pct": 5.3,
+      "role_count": 33,
+      "share_pct": 5.7,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
-        "Bolna AI",
         "Kuku Fm",
+        "Bolna AI",
         "NielsenIQ India",
         "Sarvam AI",
         "Atlan",
@@ -518,15 +518,27 @@
       ],
       "sample_roles": [
         {
-          "company": "Bolna AI",
-          "title": "AI Deployment Strategist",
-          "url": "https://jobs.ashbyhq.com/bolna/9bb3cd78-9f8d-4fd9-bd83-22bbcf9c3ba6",
+          "company": "Kuku Fm",
+          "title": "AI Video Editor - Tamil",
+          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443643&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
           "city": "Bengaluru"
         },
         {
           "company": "Kuku Fm",
-          "title": "AI Sound Engineer",
-          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443196&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
+          "title": "AI Show Architect & Director",
+          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443647&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
+          "city": "Mumbai"
+        },
+        {
+          "company": "Kuku Fm",
+          "title": "AI Video Editor - Telugu",
+          "url": "https://app.pyjamahr.com/careers?company=Kuku+FM&job_id=443645&company_uuid=8B92017E1E&utm_source=DIRECT&source=DIRECT&isHeaderVisible=undefined",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Bolna AI",
+          "title": "AI Deployment Strategist",
+          "url": "https://jobs.ashbyhq.com/bolna/9bb3cd78-9f8d-4fd9-bd83-22bbcf9c3ba6",
           "city": "Bengaluru"
         },
         {
@@ -540,31 +552,19 @@
           "title": "Senior BI, Data & AI Engineer",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
           "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Data Scientist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376773",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Principal Data Scientist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376719",
-          "city": "Pune"
         }
       ]
     },
     {
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
-      "role_count": 25,
-      "share_pct": 4.3,
+      "role_count": 26,
+      "share_pct": 4.5,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
-        "Zscaler India",
         "NielsenIQ India",
+        "Zscaler India",
         "Bolna AI",
         "Headout",
         "STAGE (Shark Tank S2)"
@@ -575,6 +575,12 @@
           "title": "Senior Data Analyst / Business Analyst (Power BI & Power Platform) for LEADS Activities",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167611390",
           "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "Principal Data Engineer",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167708201",
+          "city": "Chennai"
         },
         {
           "company": "Zscaler India",
@@ -599,12 +605,6 @@
           "title": "Data Scientist",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376773",
           "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Principal Data Scientist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376719",
-          "city": "Pune"
         }
       ]
     },
@@ -638,17 +638,17 @@
     {
       "tier": "Senior / Manager",
       "count": 210,
-      "share_pct": 36.1
+      "share_pct": 36.0
     },
     {
       "tier": "Mid-Level / Core IC",
-      "count": 203,
+      "count": 204,
       "share_pct": 34.9
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 98,
-      "share_pct": 16.9
+      "count": 100,
+      "share_pct": 17.1
     },
     {
       "tier": "Entry / Associate / Intern",
@@ -659,14 +659,14 @@
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 32,
+      "total_roles": 33,
       "top_tracks": [
         {
           "track": "Systems & Infra",
           "count": 7
         },
         {
-          "track": "GTM & Growth",
+          "track": "Design & UX",
           "count": 5
         },
         {
@@ -674,18 +674,18 @@
           "count": 5
         },
         {
-          "track": "Design & UX",
-          "count": 4
+          "track": "GTM & Growth",
+          "count": 5
         }
       ]
     },
     {
       "stage": "Series A / B",
-      "total_roles": 288,
+      "total_roles": 290,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 77
+          "count": 76
         },
         {
           "track": "Generalist / Ops",
@@ -693,11 +693,11 @@
         },
         {
           "track": "Operations & People",
-          "count": 54
+          "count": 55
         },
         {
           "track": "Systems & Infra",
-          "count": 32
+          "count": 33
         }
       ]
     },
@@ -728,12 +728,12 @@
     {
       "city": "Bengaluru",
       "count": 352,
-      "share_pct": 60.6
+      "share_pct": 60.3
     },
     {
       "city": "Delhi NCR",
-      "count": 68,
-      "share_pct": 11.7
+      "count": 69,
+      "share_pct": 11.8
     },
     {
       "city": "India",
@@ -752,13 +752,13 @@
     },
     {
       "city": "Mumbai",
-      "count": 26,
-      "share_pct": 4.5
+      "count": 27,
+      "share_pct": 4.6
     },
     {
       "city": "Hyderabad",
-      "count": 14,
-      "share_pct": 2.4
+      "count": 15,
+      "share_pct": 2.6
     },
     {
       "city": "Unspecified",
@@ -797,8 +797,8 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 556,
-    "Hybrid": 3,
+    "Onsite": 560,
+    "Hybrid": 2,
     "Remote": 22
   }
 }

@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T20:04:43Z",
-  "upstream_hub_generated_at": "2026-12-17T12:14:56Z",
+  "generated_at": "2026-12-18T02:51:10Z",
+  "upstream_hub_generated_at": "2026-12-17T21:44:01Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
     "total_entities_analyzed": 162,
     "total_live_open_roles": 565,
-    "expansion_wave_count": 25,
+    "expansion_wave_count": 17,
     "pre_ats_window_count": 12,
     "pre_ipo_count": 0,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 25,
+      "Expansion Wave": 17,
       "Pre-ATS Cold-Pitch Window": 12,
-      "Steady Selective Hiring": 8,
+      "Steady Selective Hiring": 16,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
       "Quiet / Unconfirmed ATS": 108
@@ -25,7 +25,7 @@
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
       "open_roles": 406,
-      "expansion_count": 15,
+      "expansion_count": 13,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
@@ -87,19 +87,6 @@
       ]
     },
     {
-      "sector": "D2C Fashion Tech",
-      "startups": 1,
-      "open_roles": 35,
-      "expansion_count": 1,
-      "caution_count": 0,
-      "top_roles": [
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Supply Chain & City Ops Lead",
-        "Growth / Lifecycle Lead"
-      ]
-    },
-    {
       "sector": "D2C Nutrition",
       "startups": 1,
       "open_roles": 20,
@@ -113,9 +100,9 @@
       ]
     },
     {
-      "sector": "Regional OTT Tech",
+      "sector": "Warehouse Robotics",
       "startups": 1,
-      "open_roles": 19,
+      "open_roles": 16,
       "expansion_count": 1,
       "caution_count": 0,
       "top_roles": [
@@ -123,6 +110,19 @@
         "Senior Backend / Distributed Systems",
         "Product Manager (Core)",
         "Enterprise AE / Solutions Engineer"
+      ]
+    },
+    {
+      "sector": "WealthTech SaaS",
+      "startups": 1,
+      "open_roles": 8,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
       ]
     }
   ],
@@ -260,12 +260,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (13 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (9 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "13 fresh role(s) added in last 14 days across 4 hub(s)."
+        "9 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 13,
+      "fresh_roles_14d": 9,
       "stale_roles_45d": 9,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -341,8 +341,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 13,
-            "baseline_open": 22,
+            "net_new_30d": 9,
+            "baseline_open": 26,
             "source": "Lever"
           }
         ],
@@ -408,6 +408,13 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
+          "title": "Principal Data Engineer",
+          "track": "Systems & Infra",
+          "city": "Chennai",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167708201",
+          "posted": "2026-12-17"
+        },
+        {
           "title": "Senior Manager, Engineering",
           "track": "Generalist / Ops",
           "city": "Chennai",
@@ -433,13 +440,6 @@
           "track": "Generalist / Ops",
           "city": "Pune",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167198681",
-          "posted": "2026-12-15"
-        },
-        {
-          "title": "Senior Research Executive - RV CS",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167147482",
           "posted": "2026-12-15"
         }
       ],
@@ -493,12 +493,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 4 hub(s)."
+        "7 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 35,
+      "fresh_roles_14d": 7,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -520,6 +520,13 @@
       "career_url": "https://boards.greenhouse.io/rubrik",
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
+        {
+          "title": "Orders & Installed Base Specialist",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525",
+          "posted": "2026-12-17"
+        },
         {
           "title": "Senior Sales Engineer, Mumbai",
           "track": "GTM & Growth",
@@ -547,13 +554,6 @@
           "city": "Bengaluru",
           "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
           "posted": "2026-12-03"
-        },
-        {
-          "title": "Order Fulfilment Specialist",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8410806?gh_jid=8410806",
-          "posted": "2026-11-26"
         }
       ],
       "sources": [
@@ -573,8 +573,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 35,
-            "baseline_open": 0,
+            "net_new_30d": 7,
+            "baseline_open": 28,
             "source": "Greenhouse"
           }
         ],
@@ -610,12 +610,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (17 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (10 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "17 fresh role(s) added in last 14 days across 3 hub(s)."
+        "10 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 17,
+      "fresh_roles_14d": 10,
       "stale_roles_45d": 11,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -691,8 +691,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 17,
-            "baseline_open": 18,
+            "net_new_30d": 10,
+            "baseline_open": 25,
             "source": "Ashby"
           }
         ],
@@ -730,12 +730,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (34 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 5 hub(s)."
+        "34 fresh role(s) added in last 14 days across 5 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 35,
+      "fresh_roles_14d": 34,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -810,8 +810,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 35,
-            "baseline_open": 0,
+            "net_new_30d": 34,
+            "baseline_open": 1,
             "source": "Keka"
           }
         ],
@@ -825,121 +825,6 @@
         "predicted_roles": [],
         "source": "insufficient_data",
         "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Snitch (Shark Tank S2)",
-      "slug": "snitch-shark-tank-s2",
-      "ecosystem": "Shark Tank India",
-      "stage": "Series A",
-      "maturity": "growth",
-      "sectors": [
-        "d2c_commerce"
-      ],
-      "sector": "D2C Fashion Tech",
-      "vc_backers": "All Sharks + SWC Global",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-10-20",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (28 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "28 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 35,
-      "fresh_roles_14d": 28,
-      "stale_roles_45d": 5,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Supply Chain & City Ops Lead",
-        "Growth / Lifecycle Lead"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Senior Backend / Distributed Systems be measured in the first 90 days?",
-        "I noticed 5 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://snitch.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Category Intern – Long Tail",
-          "track": "D2C & Marketplace Ops",
-          "city": "Bengaluru",
-          "url": "https://snitch.keka.com/careers/jobdetails/100904",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "B2B Logistics Operations Intern",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://snitch.keka.com/careers/jobdetails/98406",
-          "posted": "2026-11-30"
-        },
-        {
-          "title": "Associate - Marketplace",
-          "track": "D2C & Marketplace Ops",
-          "city": "Bengaluru",
-          "url": "https://snitch.keka.com/careers/jobdetails/96773",
-          "posted": "2026-11-24"
-        },
-        {
-          "title": "Performance Marketing - Lead",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://snitch.keka.com/careers/jobdetails/96186",
-          "posted": "2026-11-19"
-        },
-        {
-          "title": "Warehouse Inventory Manager",
-          "track": "D2C & Marketplace Ops",
-          "city": "Bengaluru",
-          "url": "https://snitch.keka.com/careers/jobdetails/94306",
-          "posted": "2026-10-31"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Shark Tank India)",
-          "url": "https://snitch.keka.com/careers/",
-          "headline": "35 public openings"
-        }
-      ],
-      "signal": {
-        "company": "snitch-shark-tank-s2",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-10-20",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 28,
-            "baseline_open": 7,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "d2c_commerce::growth::unknown",
-        "peer_count": 8,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Insufficient peer data with active forecasts (n=2, need 8)"
       }
     },
     {
@@ -958,12 +843,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (35 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (9 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "35 fresh role(s) added in last 14 days across 3 hub(s)."
+        "9 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 35,
+      "fresh_roles_14d": 9,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -1038,8 +923,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 35,
-            "baseline_open": 0,
+            "net_new_30d": 9,
+            "baseline_open": 26,
             "source": "Greenhouse"
           }
         ],
@@ -1071,14 +956,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (27 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (26 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "27 fresh role(s) added in last 14 days across 7 hub(s)."
+        "26 fresh role(s) added in last 14 days across 7 hub(s)."
       ],
       "open_roles": 27,
-      "fresh_roles_14d": 27,
+      "fresh_roles_14d": 26,
       "stale_roles_45d": 0,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Senior Backend / Distributed Systems",
@@ -1151,8 +1036,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 27,
-            "baseline_open": 0,
+            "net_new_30d": 26,
+            "baseline_open": 1,
             "source": "Lever"
           }
         ],
@@ -1184,14 +1069,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (25 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "25 fresh role(s) added in last 14 days across 3 hub(s)."
+        "7 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 25,
-      "fresh_roles_14d": 25,
+      "fresh_roles_14d": 7,
       "stale_roles_45d": 0,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Staff Software Engineer",
@@ -1264,8 +1149,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 25,
-            "baseline_open": 0,
+            "net_new_30d": 7,
+            "baseline_open": 18,
             "source": "SmartRecruiters"
           }
         ],
@@ -1308,7 +1193,7 @@
       "open_roles": 22,
       "fresh_roles_14d": 17,
       "stale_roles_45d": 2,
-      "hiring_delta": 4,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1422,14 +1307,14 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (12 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "12 fresh role(s) added in last 14 days across 1 hub(s)."
+        "5 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
       "open_roles": 20,
-      "fresh_roles_14d": 12,
+      "fresh_roles_14d": 5,
       "stale_roles_45d": 3,
-      "hiring_delta": 4,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Technical Product Manager",
         "Senior Backend / Distributed Systems",
@@ -1501,8 +1386,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 12,
-            "baseline_open": 8,
+            "net_new_30d": 5,
+            "baseline_open": 15,
             "source": "Keka"
           }
         ],
@@ -1516,120 +1401,6 @@
         "predicted_roles": [],
         "source": "insufficient_data",
         "note": "Insufficient peer data with active forecasts (n=1, need 8)"
-      }
-    },
-    {
-      "company": "STAGE (Shark Tank S2)",
-      "slug": "stage-shark-tank-s2",
-      "ecosystem": "Shark Tank India",
-      "stage": "Series A/B",
-      "maturity": "growth",
-      "sectors": [
-        "indian_tech"
-      ],
-      "sector": "Regional OTT Tech",
-      "vc_backers": "Peyush / Aman / Namita + Blume",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (19 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "19 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 19,
-      "fresh_roles_14d": 19,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Technical Product Manager",
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR",
-        "India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Technical Product Manager be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://boards.greenhouse.io/stage",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Global Workday / HRIS - Analyst - Human Capital",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=5978617004",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Data Engineer - Vice President",
-          "track": "Systems & Infra",
-          "city": "Delhi NCR",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264873004",
-          "posted": "2026-12-07"
-        },
-        {
-          "title": "Fund Controller - Credit Fund Controllership - Associate",
-          "track": "Operations & People",
-          "city": "Delhi NCR",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6275183004",
-          "posted": "2026-12-02"
-        },
-        {
-          "title": "Data Engineer - Principal",
-          "track": "Systems & Infra",
-          "city": "Delhi NCR",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264863004",
-          "posted": "2026-12-01"
-        },
-        {
-          "title": "Data Engineer - Assistant Vice President",
-          "track": "Systems & Infra",
-          "city": "Delhi NCR",
-          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264868004",
-          "posted": "2026-11-30"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Shark Tank India)",
-          "url": "https://boards.greenhouse.io/stage",
-          "headline": "19 public openings"
-        }
-      ],
-      "signal": {
-        "company": "stage-shark-tank-s2",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 19,
-            "baseline_open": 0,
-            "source": "Greenhouse"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "indian_tech::growth::unknown",
-        "peer_count": 2,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Insufficient peer data (n=2, need 8)"
       }
     },
     {
@@ -1652,12 +1423,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "5 fresh role(s) added in last 14 days across 2 hub(s)."
+        "3 fresh role(s) added in last 14 days across 2 hub(s)."
       ],
       "open_roles": 17,
-      "fresh_roles_14d": 5,
+      "fresh_roles_14d": 3,
       "stale_roles_45d": 9,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -1732,8 +1503,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 5,
-            "baseline_open": 12,
+            "net_new_30d": 3,
+            "baseline_open": 14,
             "source": "Ashby"
           }
         ],
@@ -1771,12 +1542,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (16 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (15 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "16 fresh role(s) added in last 14 days across 1 hub(s)."
+        "15 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
       "open_roles": 16,
-      "fresh_roles_14d": 16,
+      "fresh_roles_14d": 15,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -1849,8 +1620,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 16,
-            "baseline_open": 0,
+            "net_new_30d": 15,
+            "baseline_open": 1,
             "source": "Keka"
           }
         ],
@@ -1893,7 +1664,7 @@
       "open_roles": 11,
       "fresh_roles_14d": 6,
       "stale_roles_45d": 3,
-      "hiring_delta": 3,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -2017,7 +1788,7 @@
       "open_roles": 11,
       "fresh_roles_14d": 6,
       "stale_roles_45d": 4,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -2114,128 +1885,6 @@
       }
     },
     {
-      "company": "Procol",
-      "slug": "procol",
-      "ecosystem": "Zerodha Rainmatter",
-      "stage": "Series B",
-      "maturity": "growth",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "ev_climate",
-        "healthtech"
-      ],
-      "sector": "B2B Procurement SaaS",
-      "vc_backers": "Blume / Sequoia / Rainmatter",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (9 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "9 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 9,
-      "fresh_roles_14d": 9,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Technical Product Manager be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://procol.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Quality Assurance Engineer",
-          "track": "Product & Full-Stack",
-          "city": "Delhi NCR",
-          "url": "https://procol.keka.com/careers/jobdetails/39977",
-          "posted": "2026-03-07"
-        },
-        {
-          "title": "Account Executive",
-          "track": "Operations & People",
-          "city": "Delhi NCR",
-          "url": "https://procol.keka.com/careers/jobdetails/57307",
-          "posted": "2026-02-19"
-        },
-        {
-          "title": "Solution Consultant",
-          "track": "Generalist / Ops",
-          "city": "Delhi NCR",
-          "url": "https://procol.keka.com/careers/jobdetails/25744",
-          "posted": "2025-12-03"
-        },
-        {
-          "title": "Software Engineer",
-          "track": "Product & Full-Stack",
-          "city": "Delhi NCR",
-          "url": "https://procol.keka.com/careers/jobdetails/9568",
-          "posted": "2025-11-04"
-        },
-        {
-          "title": "Associate Director - Sales",
-          "track": "GTM & Growth",
-          "city": "Delhi NCR",
-          "url": "https://procol.keka.com/careers/jobdetails/7458",
-          "posted": "2025-11-04"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Zerodha Rainmatter)",
-          "url": "https://procol.keka.com/careers/",
-          "headline": "9 public openings"
-        }
-      ],
-      "signal": {
-        "company": "procol",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 9,
-            "baseline_open": 0,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "ai_ml::growth::unknown",
-        "peer_count": 49,
-        "peer_matched": 49,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
-      }
-    },
-    {
       "company": "AssetPlus",
       "slug": "assetplus",
       "ecosystem": "Zerodha Rainmatter",
@@ -2256,12 +1905,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (4 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "8 fresh role(s) added in last 14 days across 3 hub(s)."
+        "4 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 8,
-      "fresh_roles_14d": 8,
+      "fresh_roles_14d": 4,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -2336,8 +1985,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 8,
-            "baseline_open": 0,
+            "net_new_30d": 4,
+            "baseline_open": 4,
             "source": "Keka"
           }
         ],
@@ -2360,125 +2009,6 @@
       }
     },
     {
-      "company": "Jupiter Money",
-      "slug": "jupiter-money",
-      "ecosystem": "Scaleup / Fintech",
-      "stage": "Series C",
-      "maturity": "growth",
-      "sectors": [
-        "fintech"
-      ],
-      "sector": "Digital Banking / Fintech",
-      "vc_backers": "Peak XV / Tiger / QED / Rainmatter",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "8 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 8,
-      "fresh_roles_14d": 8,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Staff Software Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jupiter.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Director - Legal & Compliance",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://jupiter.keka.com/careers/jobdetails/148286",
-          "posted": "2026-11-24"
-        },
-        {
-          "title": "Senior Product Designer",
-          "track": "Design & UX",
-          "city": "Bengaluru",
-          "url": "https://jupiter.keka.com/careers/jobdetails/148284",
-          "posted": "2026-11-24"
-        },
-        {
-          "title": "Fraud Analyst",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://jupiter.keka.com/careers/jobdetails/147913",
-          "posted": "2026-11-20"
-        },
-        {
-          "title": "Risk Analyst II",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://jupiter.keka.com/careers/jobdetails/127248",
-          "posted": "2026-10-23"
-        },
-        {
-          "title": "Security Engineer 3",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jupiter.keka.com/careers/jobdetails/145340",
-          "posted": "2026-10-22"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Scaleup / Fintech)",
-          "url": "https://jupiter.keka.com/careers/",
-          "headline": "8 public openings"
-        }
-      ],
-      "signal": {
-        "company": "jupiter-money",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 8,
-            "baseline_open": 0,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "fintech::growth::unknown",
-        "peer_count": 47,
-        "peer_matched": 47,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 47 peers in cohort: fintech::growth::unknown"
-      }
-    },
-    {
       "company": "Headout",
       "slug": "headout",
       "ecosystem": "VC Backed",
@@ -2494,12 +2024,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "7 fresh role(s) added in last 14 days across 1 hub(s)."
+        "3 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
       "open_roles": 7,
-      "fresh_roles_14d": 7,
+      "fresh_roles_14d": 3,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -2573,452 +2103,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 7,
-            "baseline_open": 0,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Atlan",
-      "slug": "atlan",
-      "ecosystem": "VC / AI",
-      "stage": "Series C",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV / Insight / GIC",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "5 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 5,
-      "fresh_roles_14d": 5,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Technical Product Manager",
-        "Staff Software Engineer",
-        "ML / Data Platform Engineer",
-        "Category / Regional Ops Lead"
-      ],
-      "predicted_hubs": [
-        "India",
-        "Remote / Hybrid India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Technical Product Manager be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/atlan",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Senior Executive Assistant - EPD Leadership",
-          "track": "Operations & People",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044",
-          "posted": "2026-12-03"
-        },
-        {
-          "title": "AI Native Builder - Frontend",
-          "track": "AI / ML & Agents",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-          "posted": "2026-11-26"
-        },
-        {
-          "title": "AI Native Builder/Architect",
-          "track": "AI / ML & Agents",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/atlan/c6bb032c-6ac8-4b59-915c-d59b6f3a86f8",
-          "posted": "2026-10-26"
-        },
-        {
-          "title": "Staff Software Engineer - Infrastructure",
-          "track": "Systems & Infra",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
-          "posted": "2026-10-23"
-        },
-        {
-          "title": "Business Development Representative",
-          "track": "GTM & Growth",
-          "city": "India",
-          "url": "https://jobs.ashbyhq.com/atlan/8e3252f6-90fc-4ec5-abb7-6363df2df55a",
-          "posted": "2026-06-04"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC / AI)",
-          "url": "https://jobs.ashbyhq.com/atlan",
-          "headline": "5 public openings"
-        }
-      ],
-      "signal": {
-        "company": "atlan",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 5,
-            "baseline_open": 0,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Jodo",
-      "slug": "jodo",
-      "ecosystem": "Zerodha Rainmatter",
-      "stage": "Series A",
-      "maturity": "growth",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "ev_climate",
-        "healthtech"
-      ],
-      "sector": "EdFin / Fee Payments",
-      "vc_backers": "Tiger Global / Elevation / Rainmatter",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "5 fresh role(s) added in last 14 days across 4 hub(s)."
-      ],
-      "open_roles": 5,
-      "fresh_roles_14d": 5,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Chennai",
-        "Gujarat"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Technical Product Manager be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jodo.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Field Sales Executive",
-          "track": "GTM & Growth",
-          "city": "Gujarat",
-          "url": "https://jodo.keka.com/careers/jobdetails/169965",
-          "posted": "2026-11-12"
-        },
-        {
-          "title": "Flex Collection Specialist - Intern",
-          "track": "Generalist / Ops",
-          "city": "Bengaluru",
-          "url": "https://jodo.keka.com/careers/jobdetails/168902",
-          "posted": "2026-11-03"
-        },
-        {
-          "title": "Jodo Ambassador - East",
-          "track": "Generalist / Ops",
-          "city": "Hyderabad",
-          "url": "https://jodo.keka.com/careers/jobdetails/20792",
-          "posted": "2026-05-20"
-        },
-        {
-          "title": "Customer Support Internship",
-          "track": "GTM & Growth",
-          "city": "Bengaluru",
-          "url": "https://jodo.keka.com/careers/jobdetails/37211",
-          "posted": "2026-02-11"
-        },
-        {
-          "title": "Jodo Ambassador - South",
-          "track": "Generalist / Ops",
-          "city": "Chennai",
-          "url": "https://jodo.keka.com/careers/jobdetails/20496",
-          "posted": "2026-01-06"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Zerodha Rainmatter)",
-          "url": "https://jodo.keka.com/careers/",
-          "headline": "5 public openings"
-        }
-      ],
-      "signal": {
-        "company": "jodo",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 5,
-            "baseline_open": 0,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "ai_ml::growth::unknown",
-        "peer_count": 49,
-        "peer_matched": 49,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
-      }
-    },
-    {
-      "company": "TartanHQ",
-      "slug": "tartanhq",
-      "ecosystem": "VC / Fintech",
-      "stage": "Seed / Pre-Series A",
-      "maturity": "growth",
-      "sectors": [
-        "fintech"
-      ],
-      "sector": "Payroll & Consent APIs",
-      "vc_backers": "500 Global / InfoEdge",
-      "city_hub": "Delhi NCR",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-11-26",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "3 fresh role(s) added in last 14 days across 2 hub(s)."
-      ],
-      "open_roles": 4,
-      "fresh_roles_14d": 3,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Delhi NCR",
-        "Unspecified"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://tartanhq.keka.com/careers/",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Marketing Manager",
-          "track": "GTM & Growth",
-          "city": "Delhi NCR",
-          "url": "https://tartanhq.keka.com/careers/jobdetails/98486",
-          "posted": "2026-11-30"
-        },
-        {
-          "title": "Enterprise Sales Manager",
-          "track": "GTM & Growth",
-          "city": "Delhi NCR",
-          "url": "https://tartanhq.keka.com/careers/jobdetails/98484",
-          "posted": "2026-11-30"
-        },
-        {
-          "title": "Motion Graphic Designer",
-          "track": "Design & UX",
-          "city": "Delhi NCR",
-          "url": "https://tartanhq.keka.com/careers/jobdetails/98108",
-          "posted": "2026-11-26"
-        },
-        {
-          "title": "Account Executive",
-          "track": "Operations & People",
-          "city": "Unspecified",
-          "url": "https://tartanhq.keka.com/careers/jobdetails/89260",
-          "posted": "2026-09-21"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC / Fintech)",
-          "url": "https://tartanhq.keka.com/careers/",
-          "headline": "4 public openings"
-        }
-      ],
-      "signal": {
-        "company": "tartanhq",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-11-26",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
             "net_new_30d": 3,
-            "baseline_open": 1,
-            "source": "Keka"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "fintech::growth::unknown",
-        "peer_count": 47,
-        "peer_matched": 47,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 47 peers in cohort: fintech::growth::unknown"
-      }
-    },
-    {
-      "company": "Smallest.ai",
-      "slug": "smallest-ai",
-      "ecosystem": "Peak XV Surge",
-      "stage": "Seed",
-      "maturity": "early",
-      "sectors": [
-        "ai_ml",
-        "fintech",
-        "b2b_saas"
-      ],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "3One4 / Peak XV Surge",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-10-22",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (1 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "1 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 2,
-      "fresh_roles_14d": 1,
-      "stale_roles_45d": 1,
-      "hiring_delta": 1,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?",
-        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/smallest",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Backend Engineer - Payments",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
-          "posted": "2026-12-17"
-        },
-        {
-          "title": "Software Engineer - Systems and Reliablity",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b",
-          "posted": "2026-10-22"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (Peak XV Surge)",
-          "url": "https://jobs.ashbyhq.com/smallest",
-          "headline": "2 public openings"
-        }
-      ],
-      "signal": {
-        "company": "smallest-ai",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-10-22",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 1,
-            "baseline_open": 1,
+            "baseline_open": 4,
             "source": "Ashby"
           }
         ],
@@ -3027,17 +2113,11 @@
       },
       "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
       "peer_role_prediction": {
-        "peer_key": "fintech::early::unknown",
-        "peer_count": 25,
-        "peer_matched": 21,
-        "predicted_roles": [
-          "Founding Full-Stack Engineer",
-          "Applied AI / ML Builder",
-          "First GTM / Founder's Office",
-          "Product Engineer"
-        ],
-        "source": "peer_group",
-        "note": "Based on 21 peers in cohort: fintech::early::unknown"
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
       }
     },
     {
@@ -3953,6 +3033,235 @@
       }
     },
     {
+      "company": "Snitch (Shark Tank S2)",
+      "slug": "snitch-shark-tank-s2",
+      "ecosystem": "Shark Tank India",
+      "stage": "Series A",
+      "maturity": "growth",
+      "sectors": [
+        "d2c_commerce"
+      ],
+      "sector": "D2C Fashion Tech",
+      "vc_backers": "All Sharks + SWC Global",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-10-20",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (35 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "35 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 35,
+      "fresh_roles_14d": 1,
+      "stale_roles_45d": 5,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)",
+        "Supply Chain & City Ops Lead",
+        "Growth / Lifecycle Lead"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Delhi NCR"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Senior Backend / Distributed Systems be measured in the first 90 days?",
+        "I noticed 5 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://snitch.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Category Intern – Long Tail",
+          "track": "D2C & Marketplace Ops",
+          "city": "Bengaluru",
+          "url": "https://snitch.keka.com/careers/jobdetails/100904",
+          "posted": "2026-12-17"
+        },
+        {
+          "title": "B2B Logistics Operations Intern",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://snitch.keka.com/careers/jobdetails/98406",
+          "posted": "2026-11-30"
+        },
+        {
+          "title": "Associate - Marketplace",
+          "track": "D2C & Marketplace Ops",
+          "city": "Bengaluru",
+          "url": "https://snitch.keka.com/careers/jobdetails/96773",
+          "posted": "2026-11-24"
+        },
+        {
+          "title": "Performance Marketing - Lead",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://snitch.keka.com/careers/jobdetails/96186",
+          "posted": "2026-11-19"
+        },
+        {
+          "title": "Warehouse Inventory Manager",
+          "track": "D2C & Marketplace Ops",
+          "city": "Bengaluru",
+          "url": "https://snitch.keka.com/careers/jobdetails/94306",
+          "posted": "2026-10-31"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Shark Tank India)",
+          "url": "https://snitch.keka.com/careers/",
+          "headline": "35 public openings"
+        }
+      ],
+      "signal": {
+        "company": "snitch-shark-tank-s2",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-10-20",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 1,
+            "baseline_open": 34,
+            "source": "Keka"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "d2c_commerce::growth::unknown",
+        "peer_count": 8,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Insufficient peer data with active forecasts (n=2, need 8)"
+      }
+    },
+    {
+      "company": "STAGE (Shark Tank S2)",
+      "slug": "stage-shark-tank-s2",
+      "ecosystem": "Shark Tank India",
+      "stage": "Series A/B",
+      "maturity": "growth",
+      "sectors": [
+        "indian_tech"
+      ],
+      "sector": "Regional OTT Tech",
+      "vc_backers": "Peyush / Aman / Namita + Blume",
+      "city_hub": "Delhi NCR",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (19 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "19 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 19,
+      "fresh_roles_14d": 2,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Technical Product Manager",
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)",
+        "Enterprise AE / Solutions Engineer"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR",
+        "India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://boards.greenhouse.io/stage",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Global Workday / HRIS - Analyst - Human Capital",
+          "track": "Generalist / Ops",
+          "city": "Delhi NCR",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=5978617004",
+          "posted": "2026-12-08"
+        },
+        {
+          "title": "Data Engineer - Vice President",
+          "track": "Systems & Infra",
+          "city": "Delhi NCR",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264873004",
+          "posted": "2026-12-07"
+        },
+        {
+          "title": "Fund Controller - Credit Fund Controllership - Associate",
+          "track": "Operations & People",
+          "city": "Delhi NCR",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6275183004",
+          "posted": "2026-12-02"
+        },
+        {
+          "title": "Data Engineer - Principal",
+          "track": "Systems & Infra",
+          "city": "Delhi NCR",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264863004",
+          "posted": "2026-12-01"
+        },
+        {
+          "title": "Data Engineer - Assistant Vice President",
+          "track": "Systems & Infra",
+          "city": "Delhi NCR",
+          "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6264868004",
+          "posted": "2026-11-30"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Shark Tank India)",
+          "url": "https://boards.greenhouse.io/stage",
+          "headline": "19 public openings"
+        }
+      ],
+      "signal": {
+        "company": "stage-shark-tank-s2",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 2,
+            "baseline_open": 17,
+            "source": "Greenhouse"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "indian_tech::growth::unknown",
+        "peer_count": 2,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Insufficient peer data (n=2, need 8)"
+      }
+    },
+    {
       "company": "SigNoz",
       "slug": "signoz",
       "ecosystem": "YC India",
@@ -4445,6 +3754,483 @@
       }
     },
     {
+      "company": "Procol",
+      "slug": "procol",
+      "ecosystem": "Zerodha Rainmatter",
+      "stage": "Series B",
+      "maturity": "growth",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "ev_climate",
+        "healthtech"
+      ],
+      "sector": "B2B Procurement SaaS",
+      "vc_backers": "Blume / Sequoia / Rainmatter",
+      "city_hub": "Delhi NCR",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (9 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "9 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 9,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://procol.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Quality Assurance Engineer",
+          "track": "Product & Full-Stack",
+          "city": "Delhi NCR",
+          "url": "https://procol.keka.com/careers/jobdetails/39977",
+          "posted": "2026-03-07"
+        },
+        {
+          "title": "Account Executive",
+          "track": "Operations & People",
+          "city": "Delhi NCR",
+          "url": "https://procol.keka.com/careers/jobdetails/57307",
+          "posted": "2026-02-19"
+        },
+        {
+          "title": "Solution Consultant",
+          "track": "Generalist / Ops",
+          "city": "Delhi NCR",
+          "url": "https://procol.keka.com/careers/jobdetails/25744",
+          "posted": "2025-12-03"
+        },
+        {
+          "title": "Software Engineer",
+          "track": "Product & Full-Stack",
+          "city": "Delhi NCR",
+          "url": "https://procol.keka.com/careers/jobdetails/9568",
+          "posted": "2025-11-04"
+        },
+        {
+          "title": "Associate Director - Sales",
+          "track": "GTM & Growth",
+          "city": "Delhi NCR",
+          "url": "https://procol.keka.com/careers/jobdetails/7458",
+          "posted": "2025-11-04"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Zerodha Rainmatter)",
+          "url": "https://procol.keka.com/careers/",
+          "headline": "9 public openings"
+        }
+      ],
+      "signal": {
+        "company": "procol",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 9,
+            "source": "Keka"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "ai_ml::growth::unknown",
+        "peer_count": 49,
+        "peer_matched": 49,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
+      }
+    },
+    {
+      "company": "Jupiter Money",
+      "slug": "jupiter-money",
+      "ecosystem": "Scaleup / Fintech",
+      "stage": "Series C",
+      "maturity": "growth",
+      "sectors": [
+        "fintech"
+      ],
+      "sector": "Digital Banking / Fintech",
+      "vc_backers": "Peak XV / Tiger / QED / Rainmatter",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (8 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "8 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 8,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Staff Software Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jupiter.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Director - Legal & Compliance",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jupiter.keka.com/careers/jobdetails/148286",
+          "posted": "2026-11-24"
+        },
+        {
+          "title": "Senior Product Designer",
+          "track": "Design & UX",
+          "city": "Bengaluru",
+          "url": "https://jupiter.keka.com/careers/jobdetails/148284",
+          "posted": "2026-11-24"
+        },
+        {
+          "title": "Fraud Analyst",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jupiter.keka.com/careers/jobdetails/147913",
+          "posted": "2026-11-20"
+        },
+        {
+          "title": "Risk Analyst II",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jupiter.keka.com/careers/jobdetails/127248",
+          "posted": "2026-10-23"
+        },
+        {
+          "title": "Security Engineer 3",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jupiter.keka.com/careers/jobdetails/145340",
+          "posted": "2026-10-22"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Scaleup / Fintech)",
+          "url": "https://jupiter.keka.com/careers/",
+          "headline": "8 public openings"
+        }
+      ],
+      "signal": {
+        "company": "jupiter-money",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 8,
+            "source": "Keka"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::growth::unknown",
+        "peer_count": 47,
+        "peer_matched": 47,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 47 peers in cohort: fintech::growth::unknown"
+      }
+    },
+    {
+      "company": "Atlan",
+      "slug": "atlan",
+      "ecosystem": "VC / AI",
+      "stage": "Series C",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Peak XV / Insight / GIC",
+      "city_hub": "Delhi NCR",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (5 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "5 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 5,
+      "fresh_roles_14d": 1,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Technical Product Manager",
+        "Staff Software Engineer",
+        "ML / Data Platform Engineer",
+        "Category / Regional Ops Lead"
+      ],
+      "predicted_hubs": [
+        "India",
+        "Remote / Hybrid India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/atlan",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Senior Executive Assistant - EPD Leadership",
+          "track": "Operations & People",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044",
+          "posted": "2026-12-03"
+        },
+        {
+          "title": "AI Native Builder - Frontend",
+          "track": "AI / ML & Agents",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
+          "posted": "2026-11-26"
+        },
+        {
+          "title": "AI Native Builder/Architect",
+          "track": "AI / ML & Agents",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/atlan/c6bb032c-6ac8-4b59-915c-d59b6f3a86f8",
+          "posted": "2026-10-26"
+        },
+        {
+          "title": "Staff Software Engineer - Infrastructure",
+          "track": "Systems & Infra",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
+          "posted": "2026-10-23"
+        },
+        {
+          "title": "Business Development Representative",
+          "track": "GTM & Growth",
+          "city": "India",
+          "url": "https://jobs.ashbyhq.com/atlan/8e3252f6-90fc-4ec5-abb7-6363df2df55a",
+          "posted": "2026-06-04"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC / AI)",
+          "url": "https://jobs.ashbyhq.com/atlan",
+          "headline": "5 public openings"
+        }
+      ],
+      "signal": {
+        "company": "atlan",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 1,
+            "baseline_open": 4,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Jodo",
+      "slug": "jodo",
+      "ecosystem": "Zerodha Rainmatter",
+      "stage": "Series A",
+      "maturity": "growth",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "ev_climate",
+        "healthtech"
+      ],
+      "sector": "EdFin / Fee Payments",
+      "vc_backers": "Tiger Global / Elevation / Rainmatter",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (5 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "5 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 5,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Chennai",
+        "Gujarat"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Technical Product Manager be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jodo.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Field Sales Executive",
+          "track": "GTM & Growth",
+          "city": "Gujarat",
+          "url": "https://jodo.keka.com/careers/jobdetails/169965",
+          "posted": "2026-11-12"
+        },
+        {
+          "title": "Flex Collection Specialist - Intern",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jodo.keka.com/careers/jobdetails/168902",
+          "posted": "2026-11-03"
+        },
+        {
+          "title": "Jodo Ambassador - East",
+          "track": "Generalist / Ops",
+          "city": "Hyderabad",
+          "url": "https://jodo.keka.com/careers/jobdetails/20792",
+          "posted": "2026-05-20"
+        },
+        {
+          "title": "Customer Support Internship",
+          "track": "GTM & Growth",
+          "city": "Bengaluru",
+          "url": "https://jodo.keka.com/careers/jobdetails/37211",
+          "posted": "2026-02-11"
+        },
+        {
+          "title": "Jodo Ambassador - South",
+          "track": "Generalist / Ops",
+          "city": "Chennai",
+          "url": "https://jodo.keka.com/careers/jobdetails/20496",
+          "posted": "2026-01-06"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Zerodha Rainmatter)",
+          "url": "https://jodo.keka.com/careers/",
+          "headline": "5 public openings"
+        }
+      ],
+      "signal": {
+        "company": "jodo",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 5,
+            "source": "Keka"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "ai_ml::growth::unknown",
+        "peer_count": 49,
+        "peer_matched": 49,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
+      }
+    },
+    {
       "company": "Composio",
       "slug": "composio",
       "ecosystem": "VC / AI",
@@ -4471,7 +4257,7 @@
       "open_roles": 4,
       "fresh_roles_14d": 1,
       "stale_roles_45d": 3,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -4585,7 +4371,7 @@
         "4 active ATS posting(s) sustained cleanly."
       ],
       "open_roles": 4,
-      "fresh_roles_14d": 1,
+      "fresh_roles_14d": 0,
       "stale_roles_45d": 2,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -4652,8 +4438,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 1,
-            "baseline_open": 3,
+            "net_new_30d": 0,
+            "baseline_open": 4,
             "source": "Greenhouse"
           }
         ],
@@ -4669,6 +4455,119 @@
         "predicted_roles": [],
         "source": "insufficient_data",
         "note": "Insufficient peer data (n=0, need 8)"
+      }
+    },
+    {
+      "company": "TartanHQ",
+      "slug": "tartanhq",
+      "ecosystem": "VC / Fintech",
+      "stage": "Seed / Pre-Series A",
+      "maturity": "growth",
+      "sectors": [
+        "fintech"
+      ],
+      "sector": "Payroll & Consent APIs",
+      "vc_backers": "500 Global / InfoEdge",
+      "city_hub": "Delhi NCR",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-11-26",
+      "confidence": "Low",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (4 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "4 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 4,
+      "fresh_roles_14d": 0,
+      "stale_roles_45d": 0,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Delhi NCR",
+        "Unspecified"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding Full-Stack Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://tartanhq.keka.com/careers/",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Marketing Manager",
+          "track": "GTM & Growth",
+          "city": "Delhi NCR",
+          "url": "https://tartanhq.keka.com/careers/jobdetails/98486",
+          "posted": "2026-11-30"
+        },
+        {
+          "title": "Enterprise Sales Manager",
+          "track": "GTM & Growth",
+          "city": "Delhi NCR",
+          "url": "https://tartanhq.keka.com/careers/jobdetails/98484",
+          "posted": "2026-11-30"
+        },
+        {
+          "title": "Motion Graphic Designer",
+          "track": "Design & UX",
+          "city": "Delhi NCR",
+          "url": "https://tartanhq.keka.com/careers/jobdetails/98108",
+          "posted": "2026-11-26"
+        },
+        {
+          "title": "Account Executive",
+          "track": "Operations & People",
+          "city": "Unspecified",
+          "url": "https://tartanhq.keka.com/careers/jobdetails/89260",
+          "posted": "2026-09-21"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC / Fintech)",
+          "url": "https://tartanhq.keka.com/careers/",
+          "headline": "4 public openings"
+        }
+      ],
+      "signal": {
+        "company": "tartanhq",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-11-26",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 0,
+            "baseline_open": 4,
+            "source": "Keka"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::growth::unknown",
+        "peer_count": 47,
+        "peer_matched": 47,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 47 peers in cohort: fintech::growth::unknown"
       }
     },
     {
@@ -4696,7 +4595,7 @@
         "2 active ATS posting(s) sustained cleanly."
       ],
       "open_roles": 2,
-      "fresh_roles_14d": 2,
+      "fresh_roles_14d": 1,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -4749,8 +4648,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 2,
-            "baseline_open": 0,
+            "net_new_30d": 1,
+            "baseline_open": 1,
             "source": "Greenhouse"
           }
         ],
@@ -4770,6 +4669,107 @@
         ],
         "source": "peer_group",
         "note": "Based on 49 peers in cohort: ai_ml::growth::unknown"
+      }
+    },
+    {
+      "company": "Smallest.ai",
+      "slug": "smallest-ai",
+      "ecosystem": "Peak XV Surge",
+      "stage": "Seed",
+      "maturity": "early",
+      "sectors": [
+        "ai_ml",
+        "fintech",
+        "b2b_saas"
+      ],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "3One4 / Peak XV Surge",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-10-22",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (2 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "2 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 2,
+      "fresh_roles_14d": 1,
+      "stale_roles_45d": 1,
+      "hiring_delta": 0,
+      "predicted_next_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ],
+      "predicted_hubs": [
+        "Bengaluru"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?",
+        "I noticed 1 opening(s) listed for 45+ days—is the team actively interviewing right now?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/smallest",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Backend Engineer - Payments",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+          "posted": "2026-12-17"
+        },
+        {
+          "title": "Software Engineer - Systems and Reliablity",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b",
+          "posted": "2026-10-22"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (Peak XV Surge)",
+          "url": "https://jobs.ashbyhq.com/smallest",
+          "headline": "2 public openings"
+        }
+      ],
+      "signal": {
+        "company": "smallest-ai",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-10-22",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 1,
+            "baseline_open": 1,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "medium",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "fintech::early::unknown",
+        "peer_count": 25,
+        "peer_matched": 21,
+        "predicted_roles": [
+          "Founding Full-Stack Engineer",
+          "Applied AI / ML Builder",
+          "First GTM / Founder's Office",
+          "Product Engineer"
+        ],
+        "source": "peer_group",
+        "note": "Based on 21 peers in cohort: fintech::early::unknown"
       }
     },
     {
@@ -4799,7 +4799,7 @@
       "open_roles": 2,
       "fresh_roles_14d": 0,
       "stale_roles_45d": 0,
-      "hiring_delta": -2,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -13566,68 +13566,16 @@
   "news_digest": [
     {
       "source": "YourStory",
-      "title": "India-EU FTA opens $3.5B clean-tech trade opportunity, reshapes auto, manufacturing landscape",
-      "link": "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
-      "published": "Thu, 17 Dec 2026 11:13:33",
-      "summary": "The automotive industry is among the sectors expected to see significant changes under the agreement, with opportunities emerging across vehicle imports, component exports, manufacturing partnerships and technology collaboration.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "$3.5B",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Strings, screens, startups: how this festival in Goa is a platform for creativity",
-      "link": "https://yourstory.com/2026/12/serendipity-arts-festival-creativity-goa-photography",
-      "published": "Thu, 17 Dec 2026 06:57:09",
-      "summary": "In this photo essay series, we feature highlights and curatorial insights from the 11th edition of the Serendipity Arts Festival in Goa.",
+      "title": "5 Best Christmas gift ideas to make this season special",
+      "link": "https://yourstory.com/2026/12/christmas-gift-ideas",
+      "published": "Thu, 17 Dec 2026 13:38:21",
+      "summary": "Explore five thoughtful Christmas gift ideas, from personalised keepsakes and self-care hampers to books, gadgets and memorable experiences.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
-      "link": "https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue",
-      "published": "Thu, 17 Dec 2026 14:13:38",
-      "summary": "With just Rs 40–50 lakh left in the bank, the Mumbai-based commuter bus startup cut operations to two buses and ditched its discount-led growth strategy.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 40",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
-      "link": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
-      "published": "Thu, 17 Dec 2026 02:15:00",
-      "summary": "Building customer loyalty is essential for long-term business viability. Loyalty should be viewed as an economic advantage rather than merely a measure of customer satisfaction.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
-      "link": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
-      "published": "Wed, 16 Dec 2026 15:33:42",
-      "summary": "MapmyIndia has launched Mappls World, an AI-powered 3D world platform with city environments, real-time navigation and developer APIs, now open through an invite-only beta.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
@@ -13644,55 +13592,16 @@
     },
     {
       "source": "YourStory",
-      "title": "Amazon Pay India CEO Vikas Bansal steps down",
-      "link": "https://yourstory.com/2026/12/amazon-pay-ceo-vikas-bansal-steps-down",
-      "published": "Thu, 17 Dec 2026 12:04:17",
-      "summary": "Amazon Pay did not name a successor, but said Mahendra Nerurkar, VP, Payments IES, will remain closely involved with the Amazon Pay team to ensure continuity.",
+      "title": "India-EU FTA opens $3.5B clean-tech trade opportunity, reshapes auto, manufacturing landscape",
+      "link": "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
+      "published": "Thu, 17 Dec 2026 11:13:33",
+      "summary": "The automotive industry is among the sectors expected to see significant changes under the agreement, with opportunities emerging across vehicle imports, component exports, manufacturing partnerships and technology collaboration.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Dream11 to relaunch as AI-powered sports platform in January",
-      "link": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
-      "published": "Thu, 17 Dec 2026 15:01:50",
-      "summary": "More than a year after India’s real-money gaming ban, Dream11 faces a fresh challenge: retaining its massive user base without cash contests.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "More than a diagnosis: The many dimensions of Vinayana Khurana",
-      "link": "https://yourstory.com/2026/12/more-than-a-diagnosis-the-many-dimensions-of-vinayana-khurana",
-      "published": "Thu, 17 Dec 2026 03:30:00",
-      "summary": "An educator, writer, influencer, researcher, and disability activist, Vinayana Khurana believes people with disabilities deserve to be seen in all their complexity",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
+      "amount_label": "$3.5B",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
-      "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
-      "published": "Thu, 17 Dec 2026 03:55:38",
-      "summary": "The deal values the DSG Consumer Partners-backed ice cream startup at Rs 600 crore on a pre-money basis. Go Zero expects its turnover to more than double to up to Rs 220 crore in FY27.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 430 Cr",
-      "round_stage": "",
-      "event_type": "Expansion / M&A",
-      "sector": "D2C & Quick Commerce"
     },
     {
       "source": "YourStory",
@@ -13722,28 +13631,54 @@
     },
     {
       "source": "YourStory",
-      "title": "5 Best Christmas gift ideas to make this season special",
-      "link": "https://yourstory.com/2026/12/christmas-gift-ideas",
-      "published": "Thu, 17 Dec 2026 13:38:21",
-      "summary": "Explore five thoughtful Christmas gift ideas, from personalised keepsakes and self-care hampers to books, gadgets and memorable experiences.",
+      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
+      "link": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
+      "published": "Wed, 16 Dec 2026 15:33:42",
+      "summary": "MapmyIndia has launched Mappls World, an AI-powered 3D world platform with city environments, real-time navigation and developer APIs, now open through an invite-only beta.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "More than a diagnosis: The many dimensions of Vinayana Khurana",
+      "link": "https://yourstory.com/2026/12/more-than-a-diagnosis-the-many-dimensions-of-vinayana-khurana",
+      "published": "Thu, 17 Dec 2026 03:30:00",
+      "summary": "An educator, writer, influencer, researcher, and disability activist, Vinayana Khurana believes people with disabilities deserve to be seen in all their complexity",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "Indian Tech Startup"
+      "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
-      "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
-      "link": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
-      "published": "Thu, 17 Dec 2026 10:24:02",
-      "summary": "Fund II will allocate 60% of its corpus to deeptech, spacetech, and applied AI. The remaining 40% will be invested in fintech infrastructure and premium consumption.",
+      "title": "Dream11 to relaunch as AI-powered sports platform in January",
+      "link": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+      "published": "Thu, 17 Dec 2026 15:01:50",
+      "summary": "More than a year after India’s real-money gaming ban, Dream11 faces a fresh challenge: retaining its massive user base without cash contests.",
       "categories": [],
-      "company_hint": "Artha Venture Fund",
-      "amount_label": "Rs 619 Cr",
+      "company_hint": "",
+      "amount_label": "",
       "round_stage": "",
-      "event_type": "Funding Round",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
+      "link": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
+      "published": "Thu, 17 Dec 2026 02:15:00",
+      "summary": "Building customer loyalty is essential for long-term business viability. Loyalty should be viewed as an economic advantage rather than merely a measure of customer satisfaction.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13774,6 +13709,32 @@
     },
     {
       "source": "YourStory",
+      "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
+      "link": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
+      "published": "Thu, 17 Dec 2026 10:24:02",
+      "summary": "Fund II will allocate 60% of its corpus to deeptech, spacetech, and applied AI. The remaining 40% will be invested in fintech infrastructure and premium consumption.",
+      "categories": [],
+      "company_hint": "Artha Venture Fund",
+      "amount_label": "Rs 619 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "link": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
+      "published": "Thu, 17 Dec 2026 03:55:38",
+      "summary": "The deal values the DSG Consumer Partners-backed ice cream startup at Rs 600 crore on a pre-money basis. Go Zero expects its turnover to more than double to up to Rs 220 crore in FY27.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 430 Cr",
+      "round_stage": "",
+      "event_type": "Expansion / M&A",
+      "sector": "D2C & Quick Commerce"
+    },
+    {
+      "source": "YourStory",
       "title": "5 digital astrology platforms competing with JioAstro",
       "link": "https://yourstory.com/2026/12/astrotalk-astrosage-jioastro-five-astrology-platforms",
       "published": "Thu, 17 Dec 2026 07:09:14",
@@ -13781,6 +13742,58 @@
       "categories": [],
       "company_hint": "",
       "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Strings, screens, startups: how this festival in Goa is a platform for creativity",
+      "link": "https://yourstory.com/2026/12/serendipity-arts-festival-creativity-goa-photography",
+      "published": "Thu, 17 Dec 2026 06:57:09",
+      "summary": "In this photo essay series, we feature highlights and curatorial insights from the 11th edition of the Serendipity Arts Festival in Goa.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "published": "Thu, 17 Dec 2026 02:00:00",
+      "summary": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
+      "categories": [],
+      "company_hint": "Ex-Peak XV trio",
+      "amount_label": "$335M",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Amazon Pay India CEO Vikas Bansal steps down",
+      "link": "https://yourstory.com/2026/12/amazon-pay-ceo-vikas-bansal-steps-down",
+      "published": "Thu, 17 Dec 2026 12:04:17",
+      "summary": "Amazon Pay did not name a successor, but said Mahendra Nerurkar, VP, Payments IES, will remain closely involved with the Amazon Pay team to ensure continuity.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
+      "link": "https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue",
+      "published": "Thu, 17 Dec 2026 14:13:38",
+      "summary": "With just Rs 40–50 lakh left in the bank, the Mumbai-based commuter bus startup cut operations to two buses and ditched its discount-led growth strategy.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 40",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
@@ -13807,19 +13820,6 @@
       "categories": [],
       "company_hint": "FincFriends",
       "amount_label": "Rs 393 Cr",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
-      "link": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
-      "published": "Thu, 17 Dec 2026 02:00:00",
-      "summary": "Mettle Capital’s founders bring experience from their time at Sequoia Capital India and Peak XV Partners, where they worked with companies including Groww, Razorpay, Honasa, Moglix, Scapia, GoKwik and Atlan Data.",
-      "categories": [],
-      "company_hint": "Ex-Peak XV trio",
-      "amount_label": "$335M",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"

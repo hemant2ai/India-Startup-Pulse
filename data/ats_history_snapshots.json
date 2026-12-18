@@ -10593,15 +10593,15 @@
     "summary": {
       "total_entities_analyzed": 162,
       "total_live_open_roles": 565,
-      "expansion_wave_count": 25,
+      "expansion_wave_count": 17,
       "pre_ats_window_count": 12,
       "pre_ipo_count": 0,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 25,
+        "Expansion Wave": 17,
         "Pre-ATS Cold-Pitch Window": 12,
-        "Steady Selective Hiring": 8,
+        "Steady Selective Hiring": 16,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
         "Quiet / Unconfirmed ATS": 108
@@ -10638,11 +10638,6 @@
         "open_roles": 35,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Snitch (Shark Tank S2)": {
-        "status": "Expansion Wave",
-        "open_roles": 35,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Zscaler India": {
         "status": "Expansion Wave",
         "open_roles": 35,
@@ -10668,11 +10663,6 @@
         "open_roles": 20,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "STAGE (Shark Tank S2)": {
-        "status": "Expansion Wave",
-        "open_roles": 19,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Bureau": {
         "status": "Expansion Wave",
         "open_roles": 17,
@@ -10693,17 +10683,7 @@
         "open_roles": 11,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Procol": {
-        "status": "Expansion Wave",
-        "open_roles": 9,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "AssetPlus": {
-        "status": "Expansion Wave",
-        "open_roles": 8,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Jupiter Money": {
         "status": "Expansion Wave",
         "open_roles": 8,
         "risk": "No cited caution news found (coverage is limited)"
@@ -10711,26 +10691,6 @@
       "Headout": {
         "status": "Expansion Wave",
         "open_roles": 7,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Atlan": {
-        "status": "Expansion Wave",
-        "open_roles": 5,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Jodo": {
-        "status": "Expansion Wave",
-        "open_roles": 5,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "TartanHQ": {
-        "status": "Expansion Wave",
-        "open_roles": 4,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Smallest.ai": {
-        "status": "Expansion Wave",
-        "open_roles": 2,
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Aktoria Robotics": {
@@ -10793,6 +10753,16 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Snitch (Shark Tank S2)": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 35,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "STAGE (Shark Tank S2)": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 19,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "SigNoz": {
         "status": "Steady Selective Hiring",
         "open_roles": 16,
@@ -10813,6 +10783,26 @@
         "open_roles": 9,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "Procol": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 9,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Jupiter Money": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 8,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Atlan": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Jodo": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "Composio": {
         "status": "Steady Selective Hiring",
         "open_roles": 4,
@@ -10823,7 +10813,17 @@
         "open_roles": 4,
         "risk": "No cited caution news found (coverage is limited)"
       },
+      "TartanHQ": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 4,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
       "DevRev": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 2,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Smallest.ai": {
         "status": "Steady Selective Hiring",
         "open_roles": 2,
         "risk": "No cited caution news found (coverage is limited)"
