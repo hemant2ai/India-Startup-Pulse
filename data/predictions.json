@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T14:28:14Z",
-  "upstream_hub_generated_at": "2026-12-18T11:53:20Z",
+  "generated_at": "2026-12-18T20:11:25Z",
+  "upstream_hub_generated_at": "2026-12-18T17:16:46Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 160,
+    "total_entities_analyzed": 159,
     "total_live_open_roles": 562,
     "expansion_wave_count": 18,
-    "pre_ats_window_count": 9,
+    "pre_ats_window_count": 8,
     "pre_ipo_count": 0,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
       "Expansion Wave": 18,
-      "Pre-ATS Cold-Pitch Window": 9,
+      "Pre-ATS Cold-Pitch Window": 8,
       "Steady Selective Hiring": 15,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
@@ -62,9 +62,9 @@
     },
     {
       "sector": "AI / SaaS",
-      "startups": 3,
+      "startups": 2,
       "open_roles": 0,
-      "expansion_count": 3,
+      "expansion_count": 2,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
@@ -408,6 +408,13 @@
       "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
       "sample_open_jobs": [
         {
+          "title": "MLOps Engineer",
+          "track": "AI / ML & Agents",
+          "city": "Pune",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167900476",
+          "posted": "2026-12-18"
+        },
+        {
           "title": "Senior Expert, Communication & Engagement",
           "track": "Generalist / Ops",
           "city": "Bengaluru",
@@ -419,13 +426,6 @@
           "track": "Generalist / Ops",
           "city": "Chennai",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167861688",
-          "posted": "2026-12-18"
-        },
-        {
-          "title": "Software Engineer",
-          "track": "Product & Full-Stack",
-          "city": "Chennai",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167821139",
           "posted": "2026-12-18"
         },
         {
@@ -493,12 +493,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "7 fresh role(s) added in last 14 days across 4 hub(s)."
+        "8 fresh role(s) added in last 14 days across 4 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 7,
+      "fresh_roles_14d": 8,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -573,8 +573,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 7,
-            "baseline_open": 28,
+            "net_new_30d": 8,
+            "baseline_open": 27,
             "source": "Greenhouse"
           }
         ],
@@ -1430,7 +1430,7 @@
       "open_roles": 19,
       "fresh_roles_14d": 5,
       "stale_roles_45d": 9,
-      "hiring_delta": 2,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1549,7 +1549,7 @@
       "open_roles": 17,
       "fresh_roles_14d": 16,
       "stale_roles_45d": 0,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Technical Product Manager",
         "Senior Backend / Distributed Systems",
@@ -1664,7 +1664,7 @@
       "open_roles": 12,
       "fresh_roles_14d": 7,
       "stale_roles_45d": 3,
-      "hiring_delta": 1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -1788,7 +1788,7 @@
       "open_roles": 10,
       "fresh_roles_14d": 5,
       "stale_roles_45d": 4,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -2030,7 +2030,7 @@
       "open_roles": 6,
       "fresh_roles_14d": 3,
       "stale_roles_45d": 0,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Senior Backend / Distributed Systems",
@@ -2193,82 +2193,6 @@
             "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
             "published_at": "Fri, 18 Dec 2026 14:01",
             "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Artha Venture Fund",
-      "slug": "artha-venture-fund",
-      "ecosystem": "News Radar (YourStory)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / SaaS",
-      "vc_backers": "Rs619Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "YourStory (Thu, 17 Dec 2026 10:24)",
-          "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
-          "headline": "Artha Venture Fund closes Fund II at Rs 619 Cr"
-        }
-      ],
-      "signal": {
-        "company": "artha-venture-fund",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore",
-            "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
-            "published_at": "Thu, 17 Dec 2026 10:24",
-            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -4253,7 +4177,7 @@
       "open_roles": 3,
       "fresh_roles_14d": 0,
       "stale_roles_45d": 1,
-      "hiring_delta": -1,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding AI Engineer",
         "Founding Full-Stack Engineer",
@@ -7518,7 +7442,7 @@
       "open_roles": 0,
       "fresh_roles_14d": 0,
       "stale_roles_45d": 0,
-      "hiring_delta": -4,
+      "hiring_delta": 0,
       "predicted_next_roles": [
         "Founding Full-Stack Engineer",
         "Applied AI / ML Builder",
@@ -7550,14 +7474,7 @@
         "first_seen": "2026-12-18",
         "rule_id": "quiet_v2",
         "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 0,
-            "baseline_open": 0,
-            "source": "Ashby"
-          }
-        ],
+        "evidence": [],
         "confidence": "low",
         "caveats": []
       },
@@ -13424,28 +13341,15 @@
     },
     {
       "source": "YourStory",
-      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
-      "link": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu",
-      "published": "Fri, 18 Dec 2026 10:08:11",
-      "summary": "Users can also dictate text in those five languages, as well as in Bengali, Gujarati, Punjabi, Malayalam and Assamese, the company said in a statement. ​ The new languages are in beta, or test phase, and are available on all plans.",
+      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+      "published": "Fri, 18 Dec 2026 15:44:24",
+      "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "",
+      "amount_label": "$368 million",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (December 18, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
-      "published": "Fri, 18 Dec 2026 11:46:25",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Friday, December 18, 2026.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
+      "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13463,19 +13367,6 @@
     },
     {
       "source": "YourStory",
-      "title": "7 Techniques to understand difficult books without giving up",
-      "link": "https://yourstory.com/2026/12/7-techniques-to-understand-difficult-books-without-giving-up",
-      "published": "Fri, 18 Dec 2026 12:30:00",
-      "summary": "Discover seven practical techniques to understand difficult books, grasp complex ideas and improve your reading experience without giving up.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
       "title": "6 Free Indian websites to learn new skills online",
       "link": "https://yourstory.com/2026/12/6-free-indian-websites-to-learn-new-skills-online",
       "published": "Fri, 18 Dec 2026 11:50:00",
@@ -13489,16 +13380,42 @@
     },
     {
       "source": "YourStory",
-      "title": "5 Best Christmas gift ideas to make this season special",
-      "link": "https://yourstory.com/2026/12/christmas-gift-ideas",
-      "published": "Thu, 17 Dec 2026 13:38:21",
-      "summary": "Explore five thoughtful Christmas gift ideas, from personalised keepsakes and self-care hampers to books, gadgets and memorable experiences.",
+      "title": "7 Techniques to understand difficult books without giving up",
+      "link": "https://yourstory.com/2026/12/7-techniques-to-understand-difficult-books-without-giving-up",
+      "published": "Fri, 18 Dec 2026 12:30:00",
+      "summary": "Discover seven practical techniques to understand difficult books, grasp complex ideas and improve your reading experience without giving up.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
+      "sector": "EV, Climate & Deeptech"
+    },
+    {
+      "source": "YourStory",
+      "title": "Atomberg shares close 40% higher after strong market debut",
+      "link": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
+      "published": "Fri, 18 Dec 2026 12:59:03",
+      "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE.",
+      "categories": [],
+      "company_hint": "Atomberg shares",
+      "amount_label": "Rs 164.90",
+      "round_stage": "",
+      "event_type": "Funding Round",
       "sector": "Indian Tech Startup"
+    },
+    {
+      "source": "YourStory",
+      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
+      "link": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
+      "published": "Fri, 18 Dec 2026 10:51:39",
+      "summary": "The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 159 Cr",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
@@ -13506,6 +13423,32 @@
       "link": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
       "published": "Fri, 18 Dec 2026 11:54:37",
       "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP",
+      "link": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp",
+      "published": "Fri, 18 Dec 2026 09:13:38",
+      "summary": "The growth capital firm sees RCB as a digital media asset rather than only a cricket team, one that combines sport, content and audience engagement.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 100 Cr",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Healthtech & Bio"
+    },
+    {
+      "source": "YourStory",
+      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
+      "link": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu",
+      "published": "Fri, 18 Dec 2026 10:08:11",
+      "summary": "Users can also dictate text in those five languages, as well as in Bengali, Gujarati, Punjabi, Malayalam and Assamese, the company said in a statement. ​ The new languages are in beta, or test phase, and are available on all plans.",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -13528,32 +13471,6 @@
     },
     {
       "source": "YourStory",
-      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
-      "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
-      "published": "Fri, 18 Dec 2026 03:00:00",
-      "summary": "Recent experiments with OpenAI’s latest flagship model, GPT-6.3 Astra, suggest it may be capable of both, raising fresh privacy concerns.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Layoff / Caution",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
-      "link": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
-      "published": "Fri, 18 Dec 2026 10:51:39",
-      "summary": "The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 159 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
       "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
       "link": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
       "published": "Fri, 18 Dec 2026 12:29:47",
@@ -13567,45 +13484,6 @@
     },
     {
       "source": "YourStory",
-      "title": "Atomberg shares close 40% higher after strong market debut",
-      "link": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
-      "published": "Fri, 18 Dec 2026 12:59:03",
-      "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE.",
-      "categories": [],
-      "company_hint": "Atomberg shares",
-      "amount_label": "Rs 164.90",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP",
-      "link": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp",
-      "published": "Fri, 18 Dec 2026 09:13:38",
-      "summary": "The growth capital firm sees RCB as a digital media asset rather than only a cricket team, one that combines sport, content and audience engagement.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 100 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "Healthtech & Bio"
-    },
-    {
-      "source": "YourStory",
-      "title": "Dream11 to relaunch as AI-powered sports platform in January",
-      "link": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
-      "published": "Thu, 17 Dec 2026 15:01:50",
-      "summary": "More than a year after India’s real-money gaming ban, Dream11 faces a fresh challenge: retaining its massive user base without cash contests.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
       "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
       "link": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
       "published": "Fri, 18 Dec 2026 04:30:30",
@@ -13615,6 +13493,19 @@
       "amount_label": "$17M",
       "round_stage": "",
       "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Startup news and updates: daily roundup (December 18, 2026)",
+      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
+      "published": "Fri, 18 Dec 2026 11:46:25",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Friday, December 18, 2026.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13632,13 +13523,39 @@
     },
     {
       "source": "YourStory",
-      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
-      "link": "https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue",
-      "published": "Thu, 17 Dec 2026 14:13:38",
-      "summary": "With just Rs 40–50 lakh left in the bank, the Mumbai-based commuter bus startup cut operations to two buses and ditched its discount-led growth strategy.",
+      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+      "link": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+      "published": "Fri, 18 Dec 2026 10:05:48",
+      "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 40",
+      "amount_label": "Rs 330 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+      "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+      "published": "Fri, 18 Dec 2026 03:00:00",
+      "summary": "Recent experiments with OpenAI’s latest flagship model, GPT-6.3 Astra, suggest it may be capable of both, raising fresh privacy concerns.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Layoff / Caution",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Dream11 to relaunch as AI-powered sports platform in January",
+      "link": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+      "published": "Thu, 17 Dec 2026 15:01:50",
+      "summary": "More than a year after India’s real-money gaming ban, Dream11 faces a fresh challenge: retaining its massive user base without cash contests.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
@@ -13658,15 +13575,15 @@
     },
     {
       "source": "YourStory",
-      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
-      "link": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
-      "published": "Fri, 18 Dec 2026 10:05:48",
-      "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
+      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
+      "link": "https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue",
+      "published": "Thu, 17 Dec 2026 14:13:38",
+      "summary": "With just Rs 40–50 lakh left in the bank, the Mumbai-based commuter bus startup cut operations to two buses and ditched its discount-led growth strategy.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 330 Cr",
+      "amount_label": "Rs 40",
       "round_stage": "",
-      "event_type": "Funding Round",
+      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {

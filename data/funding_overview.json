@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T14:28:14Z",
+  "generated_at": "2026-12-18T20:11:25Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "master_overview": {
-    "total_startups": 160,
+    "total_startups": 159,
     "total_open_roles": 562,
     "by_maturity": [
       {
@@ -22,7 +22,7 @@
       },
       {
         "maturity": "seed",
-        "startups": 10,
+        "startups": 9,
         "open_roles": 0
       },
       {
@@ -39,7 +39,7 @@
     "by_city": [
       {
         "city": "Bengaluru",
-        "startups": 74,
+        "startups": 73,
         "open_roles": 455
       },
       {
@@ -120,11 +120,6 @@
         "open_roles": 0
       },
       {
-        "sector": "AI / SaaS",
-        "startups": 3,
-        "open_roles": 0
-      },
-      {
         "sector": "Education",
         "startups": 3,
         "open_roles": 0
@@ -132,6 +127,11 @@
       {
         "sector": "Healthcare, Consumer Health and Wellness",
         "startups": 3,
+        "open_roles": 0
+      },
+      {
+        "sector": "AI / SaaS",
+        "startups": 2,
         "open_roles": 0
       },
       {
@@ -488,7 +488,7 @@
         "Founding Product / Growth Lead",
         "Founder's Office (Generalist)"
       ],
-      "tracked_startups": 101,
+      "tracked_startups": 100,
       "live_open_roles": 20,
       "avg_open_roles": 0.2
     },
@@ -546,6 +546,26 @@
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
+      "amount_label": "$368 million",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 18 Dec 2026 15:44:24",
+      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+      "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI / LLM Engineer",
+        "MLOps / Inference Engineer",
+        "Staff Software / Data Platform Engineer",
+        "VP / Head of Sales & Revenue"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Funding Round",
+      "round_stage": "Growth / Unspecified",
       "amount_label": "",
       "sector": "AI / Agents & Infra",
       "source": "YourStory",
@@ -578,25 +598,6 @@
         "Manufacturing & Supply Ops Lead",
         "Staff Software / Data Platform Engineer",
         "VP / Head of Sales & Revenue"
-      ],
-      "tracked_in_ats": false,
-      "career_url": ""
-    },
-    {
-      "company": "Ecosystem / Multi-Startup",
-      "event_type": "Layoff / Caution",
-      "round_stage": "Growth / Unspecified",
-      "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 18 Dec 2026 03:00:00",
-      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
-      "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
-      "hiring_window": "Verify Team Scope / Freeze Watch",
-      "predicted_roles": [
-        "Revenue-Critical AE / Retention Lead",
-        "Core Systems Generalist (Verify Budget)",
-        "Finance / Restructuring Ops"
       ],
       "tracked_in_ats": false,
       "career_url": ""
@@ -662,26 +663,6 @@
       "career_url": ""
     },
     {
-      "company": "Truecaller to",
-      "event_type": "Expansion / M&A",
-      "round_stage": "Reported in News",
-      "amount_label": "",
-      "sector": "AI / Agents & Infra",
-      "source": "YourStory",
-      "published": "Fri, 18 Dec 2026 12:22:19",
-      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
-      "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
-      "predicted_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "tracked_in_ats": true,
-      "career_url": ""
-    },
-    {
       "company": "Ecosystem / Multi-Startup",
       "event_type": "Funding Round",
       "round_stage": "Growth / Unspecified",
@@ -699,6 +680,45 @@
         "VP / Head of Sales & Revenue"
       ],
       "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Ecosystem / Multi-Startup",
+      "event_type": "Layoff / Caution",
+      "round_stage": "Growth / Unspecified",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 18 Dec 2026 03:00:00",
+      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+      "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+      "hiring_window": "Verify Team Scope / Freeze Watch",
+      "predicted_roles": [
+        "Revenue-Critical AE / Retention Lead",
+        "Core Systems Generalist (Verify Budget)",
+        "Finance / Restructuring Ops"
+      ],
+      "tracked_in_ats": false,
+      "career_url": ""
+    },
+    {
+      "company": "Truecaller to",
+      "event_type": "Expansion / M&A",
+      "round_stage": "Reported in News",
+      "amount_label": "",
+      "sector": "AI / Agents & Infra",
+      "source": "YourStory",
+      "published": "Fri, 18 Dec 2026 12:22:19",
+      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+      "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+      "hiring_window": "Pre-ATS Window (Est. 2–6 weeks post-announcement)",
+      "predicted_roles": [
+        "Founding AI Engineer",
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office"
+      ],
+      "tracked_in_ats": true,
       "career_url": ""
     },
     {

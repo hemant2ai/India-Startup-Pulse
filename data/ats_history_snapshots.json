@@ -11213,16 +11213,16 @@
   {
     "date": "2026-12-18",
     "summary": {
-      "total_entities_analyzed": 160,
+      "total_entities_analyzed": 159,
       "total_live_open_roles": 562,
       "expansion_wave_count": 18,
-      "pre_ats_window_count": 9,
+      "pre_ats_window_count": 8,
       "pre_ipo_count": 0,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
         "Expansion Wave": 18,
-        "Pre-ATS Cold-Pitch Window": 9,
+        "Pre-ATS Cold-Pitch Window": 8,
         "Steady Selective Hiring": 15,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
@@ -11317,11 +11317,6 @@
       },
       "Truecaller to": {
         "status": "Expansion Wave",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Artha Venture Fund": {
-        "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
@@ -11826,6 +11821,11 @@
         "risk": "Insufficient data"
       },
       "Neysa AI": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "NullPointer": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T14:28:14Z",
+  "generated_at": "2026-12-18T20:11:25Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 578,
-  "history_events_tracked": 1528,
+  "total_live_jobs": 579,
+  "history_events_tracked": 1534,
   "monthly_history": [
     {
       "month": "2024-08",
@@ -71,27 +71,27 @@
     },
     {
       "month": "2026-12",
-      "new_jobs": 1308,
-      "mom_pct": 906.2
+      "new_jobs": 1314,
+      "mom_pct": 910.8
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
-      "count": 145,
-      "share_pct": 25.1,
+      "count": 147,
+      "share_pct": 25.4,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
+        "The Eplane Company",
         "AEREO",
-        "Razorpay",
-        "Rubrik India"
+        "Razorpay"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 111,
-      "share_pct": 19.2,
+      "count": 110,
+      "share_pct": 19.0,
       "sample_companies": [
         "CRED",
         "AEREO",
@@ -102,44 +102,44 @@
     },
     {
       "role_track": "Operations & People",
-      "count": 97,
-      "share_pct": 16.8,
+      "count": 98,
+      "share_pct": 16.9,
       "sample_companies": [
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
         "AEREO",
-        "e6data"
+        "Cognition Technologies"
       ]
     },
     {
       "role_track": "Systems & Infra",
-      "count": 78,
-      "share_pct": 13.5,
+      "count": 76,
+      "share_pct": 13.1,
       "sample_companies": [
         "Bureau",
         "Bosch India",
         "AEREO",
-        "OPOWER",
-        "Smallest.ai"
+        "Smallest.ai",
+        "Zscaler India"
       ]
     },
     {
       "role_track": "Product & Full-Stack",
-      "count": 68,
-      "share_pct": 11.8,
+      "count": 67,
+      "share_pct": 11.6,
       "sample_companies": [
         "Bosch India",
-        "NielsenIQ India",
         "AEREO",
-        "Ayr Energy",
-        "Razorpay"
+        "Razorpay",
+        "Unbox Robotics",
+        "Plane"
       ]
     },
     {
       "role_track": "Product Management",
       "count": 35,
-      "share_pct": 6.1,
+      "share_pct": 6.0,
       "sample_companies": [
         "NielsenIQ India",
         "AEREO",
@@ -150,14 +150,14 @@
     },
     {
       "role_track": "AI / ML & Agents",
-      "count": 24,
-      "share_pct": 4.2,
+      "count": 26,
+      "share_pct": 4.5,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
+        "immunitoAI",
         "Bolna AI",
-        "Sarvam AI",
-        "Atlan"
+        "Sarvam AI"
       ]
     },
     {
@@ -187,16 +187,16 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 253,
-      "share_pct": 43.8,
+      "role_count": 256,
+      "share_pct": 44.2,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rubrik India",
         "Bosch India",
         "NielsenIQ India",
         "Unbox Robotics",
-        "AEREO",
-        "e6data"
+        "The Eplane Company",
+        "AEREO"
       ],
       "sample_roles": [
         {
@@ -240,8 +240,8 @@
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 118,
-      "share_pct": 20.4,
+      "role_count": 117,
+      "share_pct": 20.2,
       "dominant_stage": "Series A / B",
       "companies": [
         "CRED",
@@ -293,15 +293,15 @@
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 100,
-      "share_pct": 17.3,
+      "role_count": 101,
+      "share_pct": 17.4,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
         "AEREO",
-        "e6data",
+        "Cognition Technologies",
         "Sarvam AI"
       ],
       "sample_roles": [
@@ -346,16 +346,16 @@
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 92,
-      "share_pct": 15.9,
+      "role_count": 90,
+      "share_pct": 15.5,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
         "Bosch India",
         "AEREO",
-        "OPOWER",
         "Smallest.ai",
-        "Zscaler India"
+        "Zscaler India",
+        "Dozee"
       ],
       "sample_roles": [
         {
@@ -399,16 +399,16 @@
     {
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
-      "role_count": 74,
-      "share_pct": 12.8,
+      "role_count": 73,
+      "share_pct": 12.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
         "Bosch India",
-        "NielsenIQ India",
         "AEREO",
-        "Ayr Energy",
-        "Razorpay"
+        "Razorpay",
+        "Unbox Robotics",
+        "Plane"
       ],
       "sample_roles": [
         {
@@ -430,12 +430,6 @@
           "city": "Chennai"
         },
         {
-          "company": "NielsenIQ India",
-          "title": "Software Engineer",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167821139",
-          "city": "Chennai"
-        },
-        {
           "company": "AEREO",
           "title": "GIS Developer (QC09016)",
           "url": "https://hire.aereonauts.aereo.io/company_career/Qq92eYFE_uTkB9HNfBWVNPV0uCtEhD7hftTDNtBzM7Y=",
@@ -446,14 +440,20 @@
           "title": "Senior EMC Design Engineer (MS/ENX)",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560",
           "city": "Coimbatore"
+        },
+        {
+          "company": "Bosch India",
+          "title": "Senior EMC Design Engineer",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167604590",
+          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
-      "role_count": 65,
-      "share_pct": 11.2,
+      "role_count": 66,
+      "share_pct": 11.4,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
@@ -505,22 +505,34 @@
     {
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
-      "role_count": 30,
-      "share_pct": 5.2,
+      "role_count": 32,
+      "share_pct": 5.5,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
-        "Bolna AI",
         "NielsenIQ India",
+        "immunitoAI",
+        "Bolna AI",
         "Sarvam AI",
-        "Atlan",
-        "Razorpay"
+        "Atlan"
       ],
       "sample_roles": [
         {
           "company": "Bosch India",
           "title": "ServiceNow AI Developer",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808616",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "NielsenIQ India",
+          "title": "MLOps Engineer",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167900476",
+          "city": "Pune"
+        },
+        {
+          "company": "immunitoAI",
+          "title": "Applied ML Internship",
+          "url": "https://www.immunitoai.com/job-openings#applied-ml-internship-004a4fb4",
           "city": "Bengaluru"
         },
         {
@@ -540,18 +552,6 @@
           "title": "Senior BI, Data & AI Engineer",
           "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167128400",
           "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Data Scientist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376773",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Principal Data Scientist",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376719",
-          "city": "Pune"
         }
       ]
     },
@@ -638,43 +638,43 @@
     {
       "tier": "Senior / Manager",
       "count": 212,
-      "share_pct": 36.7
+      "share_pct": 36.6
     },
     {
       "tier": "Mid-Level / Core IC",
-      "count": 204,
-      "share_pct": 35.3
+      "count": 201,
+      "share_pct": 34.7
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 94,
-      "share_pct": 16.3
+      "count": 96,
+      "share_pct": 16.6
     },
     {
       "tier": "Entry / Associate / Intern",
-      "count": 68,
-      "share_pct": 11.8
+      "count": 70,
+      "share_pct": 12.1
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 25,
+      "total_roles": 26,
       "top_tracks": [
         {
           "track": "Systems & Infra",
-          "count": 6
+          "count": 5
         },
         {
           "track": "GTM & Growth",
           "count": 5
         },
         {
-          "track": "AI / ML & Agents",
-          "count": 3
+          "track": "Operations & People",
+          "count": 4
         },
         {
-          "track": "Design & UX",
+          "track": "AI / ML & Agents",
           "count": 3
         }
       ]
@@ -689,11 +689,11 @@
         },
         {
           "track": "Generalist / Ops",
-          "count": 65
+          "count": 66
         },
         {
           "track": "Operations & People",
-          "count": 56
+          "count": 55
         },
         {
           "track": "Systems & Infra",
@@ -707,7 +707,7 @@
       "top_tracks": [
         {
           "track": "Generalist / Ops",
-          "count": 77
+          "count": 78
         },
         {
           "track": "Operations & People",
@@ -715,7 +715,7 @@
         },
         {
           "track": "Systems & Infra",
-          "count": 37
+          "count": 36
         },
         {
           "track": "Product & Full-Stack",
@@ -728,7 +728,7 @@
     {
       "city": "Bengaluru",
       "count": 348,
-      "share_pct": 60.2
+      "share_pct": 60.1
     },
     {
       "city": "Delhi NCR",
@@ -742,8 +742,8 @@
     },
     {
       "city": "Pune",
-      "count": 33,
-      "share_pct": 5.7
+      "count": 34,
+      "share_pct": 5.9
     },
     {
       "city": "Chennai",
@@ -752,13 +752,13 @@
     },
     {
       "city": "Mumbai",
-      "count": 23,
-      "share_pct": 4.0
+      "count": 24,
+      "share_pct": 4.1
     },
     {
       "city": "Hyderabad",
-      "count": 15,
-      "share_pct": 2.6
+      "count": 14,
+      "share_pct": 2.4
     },
     {
       "city": "Unspecified",
@@ -798,7 +798,7 @@
   ],
   "work_mode_mix": {
     "Onsite": 556,
-    "Remote": 21,
-    "Hybrid": 1
+    "Hybrid": 2,
+    "Remote": 21
   }
 }
