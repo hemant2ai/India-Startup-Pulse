@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T02:47:44Z",
+  "generated_at": "2026-12-19T13:39:34Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 576,
-  "history_events_tracked": 1534,
+  "total_live_jobs": 570,
+  "history_events_tracked": 1552,
   "monthly_history": [
     {
       "month": "2024-08",
@@ -51,13 +51,13 @@
     },
     {
       "month": "2026-08",
-      "new_jobs": 13,
-      "mom_pct": 116.7
+      "new_jobs": 11,
+      "mom_pct": 83.3
     },
     {
       "month": "2026-09",
       "new_jobs": 8,
-      "mom_pct": -38.5
+      "mom_pct": -27.3
     },
     {
       "month": "2026-10",
@@ -71,30 +71,30 @@
     },
     {
       "month": "2026-12",
-      "new_jobs": 1314,
-      "mom_pct": 910.8
+      "new_jobs": 1334,
+      "mom_pct": 926.2
     }
   ],
   "role_demand": [
     {
       "role_track": "Generalist / Ops",
-      "count": 147,
-      "share_pct": 25.5,
+      "count": 143,
+      "share_pct": 25.1,
       "sample_companies": [
-        "Bosch India",
-        "NielsenIQ India",
-        "The Eplane Company",
+        "Scimplify",
         "AEREO",
-        "Razorpay"
+        "Meragi",
+        "Bosch India",
+        "NielsenIQ India"
       ]
     },
     {
       "role_track": "GTM & Growth",
-      "count": 110,
-      "share_pct": 19.1,
+      "count": 112,
+      "share_pct": 19.6,
       "sample_companies": [
-        "CRED",
         "AEREO",
+        "Meragi",
         "Bolna AI",
         "SigNoz",
         "Freshworks"
@@ -102,24 +102,24 @@
     },
     {
       "role_track": "Operations & People",
-      "count": 96,
-      "share_pct": 16.7,
+      "count": 94,
+      "share_pct": 16.5,
       "sample_companies": [
+        "AEREO",
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
-        "AEREO",
         "Sarvam AI"
       ]
     },
     {
       "role_track": "Systems & Infra",
-      "count": 76,
+      "count": 75,
       "share_pct": 13.2,
       "sample_companies": [
+        "AEREO",
         "Bureau",
         "Bosch India",
-        "AEREO",
         "Smallest.ai",
         "Zscaler India"
       ]
@@ -127,10 +127,10 @@
     {
       "role_track": "Product & Full-Stack",
       "count": 67,
-      "share_pct": 11.6,
+      "share_pct": 11.8,
       "sample_companies": [
-        "Bosch India",
         "AEREO",
+        "Bosch India",
         "Razorpay",
         "Unbox Robotics",
         "Plane"
@@ -139,10 +139,10 @@
     {
       "role_track": "Product Management",
       "count": 34,
-      "share_pct": 5.9,
+      "share_pct": 6.0,
       "sample_companies": [
-        "NielsenIQ India",
         "AEREO",
+        "NielsenIQ India",
         "Razorpay",
         "Scimplify",
         "Meesho"
@@ -151,7 +151,7 @@
     {
       "role_track": "AI / ML & Agents",
       "count": 26,
-      "share_pct": 4.5,
+      "share_pct": 4.6,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
@@ -162,14 +162,14 @@
     },
     {
       "role_track": "Design & UX",
-      "count": 11,
-      "share_pct": 1.9,
+      "count": 10,
+      "share_pct": 1.8,
       "sample_companies": [
         "Meesho",
         "TartanHQ",
         "Jupiter Money",
-        "CRED",
-        "Headout"
+        "Headout",
+        "Slurrp Farm"
       ]
     },
     {
@@ -187,65 +187,65 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 254,
-      "share_pct": 44.1,
+      "role_count": 248,
+      "share_pct": 43.5,
       "dominant_stage": "Series A / B",
       "companies": [
+        "Scimplify",
+        "AEREO",
+        "Meragi",
         "Rubrik India",
         "Bosch India",
-        "NielsenIQ India",
-        "Unbox Robotics",
-        "The Eplane Company",
-        "AEREO"
+        "NielsenIQ India"
       ],
       "sample_roles": [
         {
-          "company": "Rubrik India",
-          "title": "Senior Payroll Specialist - EMEA",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8500174?gh_jid=8500174",
+          "company": "Scimplify",
+          "title": "Research Chemist (Hydrometallurgy)",
+          "url": "https://scimplify.keka.com/careers/jobdetails/101159",
+          "city": "Unspecified"
+        },
+        {
+          "company": "AEREO",
+          "title": "Assistant Manager-Finance (QC08851)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/v_2oNvkmx7Uv4EdKsF84Z4916BROS9ylXUJ6cAxbquA=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "ServiceNow Developer – IT Operations Management (ITOM)",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807859",
+          "company": "AEREO",
+          "title": "Intern-Flight Operations Support (QC09044)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/tLgmQ8XSfqeSbOcRcHihAQ3DikR6dY_vLuVSi3afRPQ=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "IN_RBIN_Assistant Manager / Deputy Manager – Mechanical Design - Special Purpose Machines and Assembly Automation",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802249",
+          "company": "AEREO",
+          "title": "Drone Pilots (QC08912)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/2Wscilv5PO5tP-9kQgLHo5UVXuTZCpQ_ZQmTYHykBks=",
+          "city": "India"
+        },
+        {
+          "company": "AEREO",
+          "title": "Product Trainer (QC09065)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/uIJ5_JZTnTWpIYVBYfOj2lIO9P2t-aD7xKgRJsFMNDQ=",
           "city": "Bengaluru"
         },
         {
-          "company": "NielsenIQ India",
-          "title": "Senior Expert, Communication & Engagement",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167863299",
+          "company": "AEREO",
+          "title": "Lead - Flight Operations (QC09077)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/jRhaSLJeZb6tg1e8qR940FyOzKtUtwRhs0XypFH_2D8=",
           "city": "Bengaluru"
-        },
-        {
-          "company": "NielsenIQ India",
-          "title": "Senior Manager, Engineering",
-          "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167861688",
-          "city": "Chennai"
-        },
-        {
-          "company": "Unbox Robotics",
-          "title": "Sr Engineer- Procurement (R&D)",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148721",
-          "city": "Pune"
         }
       ]
     },
     {
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
-      "role_count": 117,
-      "share_pct": 20.3,
+      "role_count": 119,
+      "share_pct": 20.9,
       "dominant_stage": "Series A / B",
       "companies": [
-        "CRED",
         "AEREO",
+        "Meragi",
         "Bolna AI",
         "SigNoz",
         "Freshworks",
@@ -253,58 +253,82 @@
       ],
       "sample_roles": [
         {
-          "company": "CRED",
-          "title": "influencer marketing",
-          "url": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
-          "city": "Bengaluru"
-        },
-        {
           "company": "AEREO",
           "title": "Intern- Sales Development (QC08308)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/imMliftksEx1zTP417qY-GS7Vcef3btj2BY9fdNBhZ4=",
+          "url": "https://hire.aereonauts.aereo.io/company_career/LIKWZEJfNY9kNEdL5CBbFJ-XJVKgg3CjJDYyVBAWrLI=",
           "city": "Bengaluru"
         },
         {
-          "company": "Bolna AI",
-          "title": "AI Deployment Strategist",
-          "url": "https://jobs.ashbyhq.com/bolna/9bb3cd78-9f8d-4fd9-bd83-22bbcf9c3ba6",
+          "company": "Meragi",
+          "title": "Strategy & Growth Manager",
+          "url": "https://meragi.keka.com/careers/jobdetails/174765",
           "city": "Bengaluru"
         },
         {
-          "company": "SigNoz",
-          "title": "Content Marketer",
-          "url": "https://jobs.ashbyhq.com/SigNoz/8ea1418c-4ece-47b8-aa6f-855c9539e2b1",
-          "city": "India"
-        },
-        {
-          "company": "Freshworks",
-          "title": "Manager - Inside Sales (North America)",
-          "url": "https://jobs.smartrecruiters.com/Freshworks/744000167436040",
+          "company": "Meragi",
+          "title": "Event Sales Manager - Destination Weddings",
+          "url": "https://meragi.keka.com/careers/jobdetails/174768",
           "city": "Bengaluru"
         },
         {
-          "company": "Bosch India",
-          "title": "Business Partner - Finance (Sales-Independent Aftermarket) - Assistant Manager",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167357019",
-          "city": "Mumbai"
+          "company": "Meragi",
+          "title": "Performance Marketing Manager",
+          "url": "https://meragi.keka.com/careers/jobdetails/174757",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Meragi",
+          "title": "Analyst (Marketing)",
+          "url": "https://meragi.keka.com/careers/jobdetails/174759",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "Meragi",
+          "title": "Brand Manager",
+          "url": "https://meragi.keka.com/careers/jobdetails/174762",
+          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 99,
-      "share_pct": 17.2,
+      "role_count": 97,
+      "share_pct": 17.0,
       "dominant_stage": "Series A / B",
       "companies": [
+        "AEREO",
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
-        "AEREO",
         "Sarvam AI",
         "Groww"
       ],
       "sample_roles": [
+        {
+          "company": "AEREO",
+          "title": "Assistant Manager-Finance (QC08851)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/v_2oNvkmx7Uv4EdKsF84Z4916BROS9ylXUJ6cAxbquA=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern-Flight Operations Support (QC09044)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/tLgmQ8XSfqeSbOcRcHihAQ3DikR6dY_vLuVSi3afRPQ=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Lead - Flight Operations (QC09077)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/jRhaSLJeZb6tg1e8qR940FyOzKtUtwRhs0XypFH_2D8=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern- Talent Acquisition (QC09099)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/CoGQ-ivNMLY25WP2bd2TpCW1QMFCF3R9-MUPqamjzyw=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Rubrik India",
           "title": "Senior Payroll Specialist - EMEA",
@@ -316,48 +340,42 @@
           "title": "ServiceNow Developer – IT Operations Management (ITOM)",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807859",
           "city": "Bengaluru"
-        },
-        {
-          "company": "Unbox Robotics",
-          "title": "Sr Engineer- Procurement (R&D)",
-          "url": "https://unboxrobotics.keka.com/careers/jobdetails/148721",
-          "city": "Pune"
-        },
-        {
-          "company": "AEREO",
-          "title": "Assistant Manager-Finance (QC08851)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/9KpMre1r7s1TdpbWh8B7D4vJMcq6jfIK5a0NkMaxbqc=",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Intern- Talent Acquisition (QC09099)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/PcQiGXvz0lMQXXBNCzMTitYQ2T6ZJnyCPicvLRs-oo4=",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Intern-Flight Operations Support (QC09044)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/ZJ3apLeyixlapy3NOVZEvaCHhXi_A3-b8KMy3Ei1xI0=",
-          "city": "Bengaluru"
         }
       ]
     },
     {
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
-      "role_count": 90,
+      "role_count": 89,
       "share_pct": 15.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "AEREO",
         "Bureau",
         "Bosch India",
-        "AEREO",
         "Smallest.ai",
         "Zscaler India",
         "Dozee"
       ],
       "sample_roles": [
+        {
+          "company": "AEREO",
+          "title": "Intern- UAV Systems Engineer (QC08268)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/8hf5uqmxatDpVLVcCEM63zguCCJ5dmj7RYUyw60FYUE=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Intern- Software Development (Backend) (QC08849)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/hvX-avkfp6THOb8IT8Vj68iY_pBUiV598xxUMU8l2h8=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Lead Engineer - Flight Controls & Firmware (QC09139)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/NgbglXHHRjQQWVn6OnulinBGd32wnTI6ZqbeyMOqHKs=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Bureau",
           "title": "Security Research Engineer – Android RASP",
@@ -375,24 +393,6 @@
           "title": "Senior Technical lead for microcontroller/SoC hardware application development",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167864638",
           "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "IN_RBIN_ Senior Engineer Quality Management System",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167821570",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "ServiceNow Developer – Hardware Asset Management (HAM)",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807799",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Intern- UAV Systems Engineer (QC08268)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/2wkIKYrqtajYQwSADzg5iFzig48x1-TgGIc-LR_n4Ec=",
-          "city": "Bengaluru"
         }
       ]
     },
@@ -400,17 +400,23 @@
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
       "role_count": 73,
-      "share_pct": 12.7,
+      "share_pct": 12.8,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "AEREO",
         "Bureau",
         "Bosch India",
-        "AEREO",
         "Razorpay",
         "Unbox Robotics",
         "Plane"
       ],
       "sample_roles": [
+        {
+          "company": "AEREO",
+          "title": "GIS Developer (QC09016)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/VehnbNdv1q3CsCtzH4-pPP4R3_pH1TlLV-pNAgfpx1g=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Bureau",
           "title": "Security Research Engineer – Android RASP",
@@ -430,12 +436,6 @@
           "city": "Chennai"
         },
         {
-          "company": "AEREO",
-          "title": "GIS Developer (QC09016)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/Qq92eYFE_uTkB9HNfBWVNPV0uCtEhD7hftTDNtBzM7Y=",
-          "city": "Bengaluru"
-        },
-        {
           "company": "Bosch India",
           "title": "Senior EMC Design Engineer (MS/ENX)",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560",
@@ -453,17 +453,35 @@
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
       "role_count": 66,
-      "share_pct": 11.5,
+      "share_pct": 11.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
+        "Scimplify",
+        "AEREO",
         "Bureau",
         "Bosch India",
-        "AEREO",
         "Slurrp Farm",
-        "Razorpay",
-        "NielsenIQ India"
+        "Razorpay"
       ],
       "sample_roles": [
+        {
+          "company": "Scimplify",
+          "title": "Research Chemist (Hydrometallurgy)",
+          "url": "https://scimplify.keka.com/careers/jobdetails/101159",
+          "city": "Unspecified"
+        },
+        {
+          "company": "AEREO",
+          "title": "Senior Product Manager (QC09100)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/OTSRCUcqWnC1KSz3JgBvwldd57ymZzHlg73g-5XFZBk=",
+          "city": "Bengaluru"
+        },
+        {
+          "company": "AEREO",
+          "title": "Motion Graphics Designer (QC09085)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/C6cQbEMQDUzBbTlVfdrIxdHvuI_OhQfK2XA3DrGraVg=",
+          "city": "Bengaluru"
+        },
         {
           "company": "Bureau",
           "title": "Security Research Engineer – Android RASP",
@@ -481,24 +499,6 @@
           "title": "IN_RBIN_Assistant Manager / Deputy Manager – Mechanical Design - Special Purpose Machines and Assembly Automation",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802249",
           "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Senior Product Manager (QC09100)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/y12ZGzNwnvfKtlKS8-VrFElgwTo6pK5CBy0O5f0XaVg=",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "AEREO",
-          "title": "Motion Graphics Designer (QC09085)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/iSm_eXq9p0cJD_ux5LwgY8VppX5FK8FTFaWLYduAtEc=",
-          "city": "Bengaluru"
-        },
-        {
-          "company": "Bosch India",
-          "title": "Senior EMC Design Engineer (MS/ENX)",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560",
-          "city": "Coimbatore"
         }
       ]
     },
@@ -558,8 +558,8 @@
     {
       "skill": "Model Evals & Data Engineering",
       "short_tag": "Data / Evals",
-      "role_count": 25,
-      "share_pct": 4.3,
+      "role_count": 24,
+      "share_pct": 4.2,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
@@ -612,7 +612,7 @@
       "skill": "Voice AI & Speech Systems",
       "short_tag": "Voice AI",
       "role_count": 2,
-      "share_pct": 0.3,
+      "share_pct": 0.4,
       "dominant_stage": "Seed / Early Stage",
       "companies": [
         "Bolna AI",
@@ -637,23 +637,23 @@
   "seniority_mix": [
     {
       "tier": "Senior / Manager",
-      "count": 212,
-      "share_pct": 36.8
+      "count": 211,
+      "share_pct": 37.0
     },
     {
       "tier": "Mid-Level / Core IC",
-      "count": 200,
-      "share_pct": 34.7
+      "count": 197,
+      "share_pct": 34.6
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 94,
+      "count": 93,
       "share_pct": 16.3
     },
     {
       "tier": "Entry / Associate / Intern",
-      "count": 70,
-      "share_pct": 12.2
+      "count": 69,
+      "share_pct": 12.1
     }
   ],
   "stage_patterns": [
@@ -681,15 +681,15 @@
     },
     {
       "stage": "Series A / B",
-      "total_roles": 292,
+      "total_roles": 298,
       "top_tracks": [
         {
           "track": "GTM & Growth",
-          "count": 75
+          "count": 80
         },
         {
           "track": "Generalist / Ops",
-          "count": 66
+          "count": 67
         },
         {
           "track": "Operations & People",
@@ -703,23 +703,23 @@
     },
     {
       "stage": "Growth / Scaleup / Late",
-      "total_roles": 260,
+      "total_roles": 248,
       "top_tracks": [
         {
           "track": "Generalist / Ops",
-          "count": 78
+          "count": 73
         },
         {
           "track": "Operations & People",
-          "count": 39
-        },
-        {
-          "track": "Systems & Infra",
-          "count": 36
+          "count": 37
         },
         {
           "track": "Product & Full-Stack",
           "count": 36
+        },
+        {
+          "track": "Systems & Infra",
+          "count": 35
         }
       ]
     }
@@ -727,23 +727,23 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 345,
-      "share_pct": 59.9
+      "count": 344,
+      "share_pct": 60.4
     },
     {
       "city": "Delhi NCR",
-      "count": 67,
+      "count": 66,
       "share_pct": 11.6
     },
     {
       "city": "India",
       "count": 37,
-      "share_pct": 6.4
+      "share_pct": 6.5
     },
     {
       "city": "Pune",
       "count": 34,
-      "share_pct": 5.9
+      "share_pct": 6.0
     },
     {
       "city": "Chennai",
@@ -752,33 +752,33 @@
     },
     {
       "city": "Mumbai",
-      "count": 24,
-      "share_pct": 4.2
+      "count": 23,
+      "share_pct": 4.0
     },
     {
       "city": "Hyderabad",
-      "count": 14,
-      "share_pct": 2.4
+      "count": 11,
+      "share_pct": 1.9
     },
     {
       "city": "Unspecified",
       "count": 10,
-      "share_pct": 1.7
+      "share_pct": 1.8
     },
     {
       "city": "Coimbatore",
       "count": 6,
-      "share_pct": 1.0
+      "share_pct": 1.1
     },
     {
       "city": "Kolkata",
       "count": 2,
-      "share_pct": 0.3
+      "share_pct": 0.4
     },
     {
       "city": "Gujarat",
       "count": 2,
-      "share_pct": 0.3
+      "share_pct": 0.4
     },
     {
       "city": "Remote India",
@@ -797,7 +797,7 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 554,
+    "Onsite": 548,
     "Hybrid": 2,
     "Remote": 20
   }

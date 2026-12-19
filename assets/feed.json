@@ -60,7 +60,7 @@
       "id": "rubrik-india:expansion-wave:2026-12-02",
       "url": "https://boards.greenhouse.io/rubrik",
       "title": "[Expansion Wave] Rubrik India — 35 open roles",
-      "content_text": "Actively expanding (8 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Software Engineer, ML / Data Platform Engineer, Category / Regional Ops Lead. Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Software Engineer, ML / Data Platform Engineer, Category / Regional Ops Lead. Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -94,7 +94,7 @@
       "id": "scimplify:expansion-wave:2026-12-02",
       "url": "https://scimplify.keka.com/careers/",
       "title": "[Expansion Wave] Scimplify — 35 open roles",
-      "content_text": "Actively expanding (33 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Senior Backend / Distributed Systems, Product Manager (Core), Enterprise AE / Solutions Engineer. Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (18 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Senior Backend / Distributed Systems, Product Manager (Core), Enterprise AE / Solutions Engineer. Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "Specialty Chemicals B2B",
@@ -128,7 +128,7 @@
       "id": "dozee:expansion-wave:2026-12-02",
       "url": "https://jobs.lever.co/dozee",
       "title": "[Expansion Wave] Dozee — 27 open roles",
-      "content_text": "Actively expanding (26 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (5 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "AI / Fintech / SaaS",
@@ -213,7 +213,7 @@
       "id": "unbox-robotics:expansion-wave:2026-12-02",
       "url": "https://unboxrobotics.keka.com/careers/",
       "title": "[Expansion Wave] Unbox Robotics — 17 open roles",
-      "content_text": "Actively expanding (16 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
+      "content_text": "Actively expanding (4 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Technical Product Manager, Senior Backend / Distributed Systems, Product Manager (Core). Open-source heuristic signal — verify independently.",
       "date_published": "2026-12-02T00:00:00Z",
       "tags": [
         "Warehouse Robotics",
@@ -223,23 +223,6 @@
         {
           "url": "https://unboxrobotics.keka.com/careers/",
           "title": "Careers (3one4 Portfolio)"
-        }
-      ]
-    },
-    {
-      "id": "cred:expansion-wave:2026-08-21",
-      "url": "https://jobs.lever.co/cred",
-      "title": "[Expansion Wave] CRED — 12 open roles",
-      "content_text": "Actively expanding (7 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-08-21T00:00:00Z",
-      "tags": [
-        "AI / Fintech / SaaS",
-        "Expansion Wave"
-      ],
-      "_evidence": [
-        {
-          "url": "https://jobs.lever.co/cred",
-          "title": "Careers (Scaleup / Fintech)"
         }
       ]
     },
@@ -278,11 +261,62 @@
       ]
     },
     {
-      "id": "atomberg-shares:pre-ats-cold-pitch-window:2026-12-18",
+      "id": "physicswallah:expansion-wave:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Expansion Wave] Physicswallah — 0 open roles",
+      "content_text": "Actively expanding (0 recent roles). Good window to apply or pitch directly.. Status: Expansion Wave. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "EV, Climate & Deeptech",
+        "Expansion Wave"
+      ],
+      "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya",
+          "title": "YourStory (Sat, 19 Dec 2026 12:57:51)"
+        }
+      ]
+    },
+    {
+      "id": "battery-smart-files-drhp-to:pre-ipo-liquidity-track:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-IPO / Liquidity Track] Battery Smart files DRHP to — 0 open roles",
+      "content_text": "Preparing toward public markets; tends to bring mature systems/compliance roles and clearer equity value.. Status: Pre-IPO / Liquidity Track. Caution note: No cited caution news found (coverage is limited). Predicted roles: Staff Platform / SRE Engineer, Financial Controller / FP&A, InfoSec & SOC2 Compliance. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "Aero / EV / Hardware",
+        "Pre-IPO / Liquidity Track"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+          "title": "Entrackr (Sat, 19 Dec 2026 12:37)"
+        }
+      ]
+    },
+    {
+      "id": "artha-venture-fund-ii:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Artha Venture Fund II — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "Indian Tech Startup",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
+          "title": "Entrackr (Thu, 17 Dec 2026 11:53)"
+        }
+      ]
+    },
+    {
+      "id": "atomberg-shares:pre-ats-cold-pitch-window:2026-12-19",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Atomberg shares — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-18T00:00:00Z",
+      "date_published": "2026-12-19T00:00:00Z",
       "tags": [
         "Indian Tech Startup",
         "Pre-ATS Cold-Pitch Window"
@@ -295,11 +329,11 @@
       ]
     },
     {
-      "id": "blume-ventures:pre-ats-cold-pitch-window:2026-12-18",
+      "id": "blume-ventures:pre-ats-cold-pitch-window:2026-12-19",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Blume Ventures — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-18T00:00:00Z",
+      "date_published": "2026-12-19T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
@@ -308,44 +342,137 @@
         {
           "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
           "title": "YourStory (Fri, 18 Dec 2026 11:00:28)"
+        },
+        {
+          "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+          "title": "Entrackr (Fri, 18 Dec 2026 11:18)"
         }
       ]
     },
     {
-      "id": "sugar-fit:pre-ats-cold-pitch-window:2026-12-18",
+      "id": "incore-semiconductors:pre-ats-cold-pitch-window:2026-12-19",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
-      "title": "[Pre-ATS Cold-Pitch Window] Sugar.fit — 0 open roles",
+      "title": "[Pre-ATS Cold-Pitch Window] InCore Semiconductors — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "Indian Tech Startup",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+          "title": "Entrackr (Thu, 17 Dec 2026 11:41)"
+        }
+      ]
+    },
+    {
+      "id": "plutas-ai:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Plutas.ai — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-18T00:00:00Z",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "AI / SaaS",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+          "title": "Entrackr (Thu, 17 Dec 2026 16:49)"
+        }
+      ]
+    },
+    {
+      "id": "rio-innobev-set-to:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Rio Innobev set to — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "Indian Tech Startup",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+          "title": "Entrackr (Thu, 17 Dec 2026 13:49)"
+        }
+      ]
+    },
+    {
+      "id": "saas-firm-savitar:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] SaaS firm Savitar — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
         {
-          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
-          "title": "YourStory (Fri, 18 Dec 2026 04:30:30)"
+          "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+          "title": "YourStory (Sat, 19 Dec 2026 06:12:06)"
         }
       ]
     },
     {
-      "id": "truecaller-to:pre-ats-cold-pitch-window:2026-12-18",
+      "id": "sugar-fit:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] Sugar.fit — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding Full-Stack Engineer, Applied AI / ML Builder, First GTM / Founder's Office. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "HealthTech / MedTech",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+          "title": "Entrackr (Fri, 18 Dec 2026 10:38)"
+        }
+      ]
+    },
+    {
+      "id": "truecaller-to:pre-ats-cold-pitch-window:2026-12-19",
       "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
       "title": "[Pre-ATS Cold-Pitch Window] Truecaller to — 0 open roles",
       "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
-      "date_published": "2026-12-18T00:00:00Z",
+      "date_published": "2026-12-19T00:00:00Z",
       "tags": [
         "AI / Agents & Infra",
         "Pre-ATS Cold-Pitch Window"
       ],
       "_evidence": [
+        {
+          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+          "title": "YourStory (Fri, 18 Dec 2026 12:22:19)"
+        },
         {
           "url": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
           "title": "YourStory (Sat, 19 Dec 2026 02:00:00)"
         },
         {
-          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-          "title": "YourStory (Fri, 18 Dec 2026 12:22:19)"
+          "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+          "title": "Entrackr (Fri, 18 Dec 2026 14:01)"
+        }
+      ]
+    },
+    {
+      "id": "wealthq:pre-ats-cold-pitch-window:2026-12-19",
+      "url": "https://hemant2ai.github.io/India-Startup-Pulse/",
+      "title": "[Pre-ATS Cold-Pitch Window] WealthQ — 0 open roles",
+      "content_text": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.. Status: Pre-ATS Cold-Pitch Window. Caution note: No cited caution news found (coverage is limited). Predicted roles: Founding AI Engineer, Founding Full-Stack Engineer, Applied AI / ML Builder. Open-source heuristic signal — verify independently.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "AI / SaaS",
+        "Pre-ATS Cold-Pitch Window"
+      ],
+      "_evidence": [
+        {
+          "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+          "title": "Entrackr (Fri, 18 Dec 2026 14:53)"
         }
       ]
     }
