@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T20:11:25Z",
-  "upstream_hub_generated_at": "2026-12-18T17:16:46Z",
+  "generated_at": "2026-12-19T02:47:44Z",
+  "upstream_hub_generated_at": "2026-12-18T21:30:49Z",
   "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
   "summary": {
-    "total_entities_analyzed": 159,
-    "total_live_open_roles": 562,
-    "expansion_wave_count": 18,
-    "pre_ats_window_count": 8,
+    "total_entities_analyzed": 154,
+    "total_live_open_roles": 561,
+    "expansion_wave_count": 16,
+    "pre_ats_window_count": 4,
     "pre_ipo_count": 0,
     "caution_watchlist_count": 0,
     "unverified_link_count": 8,
     "status_counts": {
-      "Expansion Wave": 18,
-      "Pre-ATS Cold-Pitch Window": 8,
-      "Steady Selective Hiring": 15,
+      "Expansion Wave": 16,
+      "Pre-ATS Cold-Pitch Window": 4,
+      "Steady Selective Hiring": 16,
       "Steady / Evergreen Reqs": 1,
       "ATS Link Unverified": 8,
       "Quiet / Unconfirmed ATS": 109
@@ -24,8 +24,8 @@
     {
       "sector": "AI / Fintech / SaaS",
       "startups": 28,
-      "open_roles": 402,
-      "expansion_count": 13,
+      "open_roles": 401,
+      "expansion_count": 12,
       "caution_count": 0,
       "top_roles": [
         "Technical Product Manager",
@@ -35,36 +35,10 @@
       ]
     },
     {
-      "sector": "Indian Tech Startup",
-      "startups": 4,
-      "open_roles": 0,
-      "expansion_count": 4,
-      "caution_count": 0,
-      "top_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ]
-    },
-    {
       "sector": "AI / Agents & Infra",
       "startups": 3,
       "open_roles": 0,
       "expansion_count": 3,
-      "caution_count": 0,
-      "top_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ]
-    },
-    {
-      "sector": "AI / SaaS",
-      "startups": 2,
-      "open_roles": 0,
-      "expansion_count": 2,
       "caution_count": 0,
       "top_roles": [
         "Founding AI Engineer",
@@ -123,6 +97,32 @@
         "Applied AI / ML Builder",
         "First GTM / Founder's Office",
         "Product Engineer"
+      ]
+    },
+    {
+      "sector": "Indian Tech Startup",
+      "startups": 1,
+      "open_roles": 0,
+      "expansion_count": 1,
+      "caution_count": 0,
+      "top_roles": [
+        "Founding Full-Stack Engineer",
+        "Applied AI / ML Builder",
+        "First GTM / Founder's Office",
+        "Product Engineer"
+      ]
+    },
+    {
+      "sector": "D2C Fashion Tech",
+      "startups": 1,
+      "open_roles": 35,
+      "expansion_count": 0,
+      "caution_count": 0,
+      "top_roles": [
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)",
+        "Supply Chain & City Ops Lead",
+        "Growth / Lifecycle Lead"
       ]
     }
   ],
@@ -610,12 +610,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (11 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (6 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "11 fresh role(s) added in last 14 days across 3 hub(s)."
+        "6 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 11,
+      "fresh_roles_14d": 6,
       "stale_roles_45d": 12,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -691,8 +691,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 11,
-            "baseline_open": 24,
+            "net_new_30d": 6,
+            "baseline_open": 29,
             "source": "Ashby"
           }
         ],
@@ -730,12 +730,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (34 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (33 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "34 fresh role(s) added in last 14 days across 5 hub(s)."
+        "33 fresh role(s) added in last 14 days across 5 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 34,
+      "fresh_roles_14d": 33,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -810,8 +810,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 34,
-            "baseline_open": 1,
+            "net_new_30d": 33,
+            "baseline_open": 2,
             "source": "Keka"
           }
         ],
@@ -843,12 +843,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (9 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (8 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "9 fresh role(s) added in last 14 days across 3 hub(s)."
+        "8 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 35,
-      "fresh_roles_14d": 9,
+      "fresh_roles_14d": 8,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -923,8 +923,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 9,
-            "baseline_open": 26,
+            "net_new_30d": 8,
+            "baseline_open": 27,
             "source": "Greenhouse"
           }
         ],
@@ -1069,12 +1069,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (7 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "7 fresh role(s) added in last 14 days across 3 hub(s)."
+        "5 fresh role(s) added in last 14 days across 3 hub(s)."
       ],
       "open_roles": 25,
-      "fresh_roles_14d": 7,
+      "fresh_roles_14d": 5,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -1149,8 +1149,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 7,
-            "baseline_open": 18,
+            "net_new_30d": 5,
+            "baseline_open": 20,
             "source": "SmartRecruiters"
           }
         ],
@@ -1781,12 +1781,12 @@
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (5 recent roles). Good window to apply or pitch directly.",
+      "layman_summary": "Actively expanding (4 recent roles). Good window to apply or pitch directly.",
       "reasons": [
-        "5 fresh role(s) added in last 14 days across 1 hub(s)."
+        "4 fresh role(s) added in last 14 days across 1 hub(s)."
       ],
       "open_roles": 10,
-      "fresh_roles_14d": 5,
+      "fresh_roles_14d": 4,
       "stale_roles_45d": 4,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -1860,8 +1860,8 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 5,
-            "baseline_open": 5,
+            "net_new_30d": 4,
+            "baseline_open": 6,
             "source": "Greenhouse"
           }
         ],
@@ -2008,282 +2008,6 @@
       }
     },
     {
-      "company": "Headout",
-      "slug": "headout",
-      "ecosystem": "VC Backed",
-      "stage": "Series B",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Fintech / SaaS",
-      "vc_backers": "Peak XV / Version One / Glade Brook",
-      "city_hub": "Bengaluru",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-02",
-      "confidence": "Medium",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (3 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "3 fresh role(s) added in last 14 days across 1 hub(s)."
-      ],
-      "open_roles": 6,
-      "fresh_roles_14d": 3,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Senior Backend / Distributed Systems",
-        "Product Manager (Core)",
-        "Enterprise AE / Solutions Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru",
-        "Remote / Hybrid India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": true,
-      "career_url": "https://jobs.ashbyhq.com/headout",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [
-        {
-          "title": "Product Analyst",
-          "track": "Product Management",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/12182874-e512-405c-8851-13931a5b4c69",
-          "posted": "2026-12-14"
-        },
-        {
-          "title": "Lead Data Analyst, Product",
-          "track": "Systems & Infra",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Software Engineer in Test",
-          "track": "Product & Full-Stack",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/575a9f45-486b-4368-a69c-aab596733817",
-          "posted": "2026-12-08"
-        },
-        {
-          "title": "Legal & Compliance Manager",
-          "track": "Operations & People",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/84c31b1a-1b1c-4449-9382-0a452f191ba7",
-          "posted": "2026-12-04"
-        },
-        {
-          "title": "Lead Video Editor",
-          "track": "Design & UX",
-          "city": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/headout/ea98e8ef-d4ad-4c9a-ab50-b6b1a152295f",
-          "posted": "2026-10-19"
-        }
-      ],
-      "sources": [
-        {
-          "label": "Careers (VC Backed)",
-          "url": "https://jobs.ashbyhq.com/headout",
-          "headline": "6 public openings"
-        }
-      ],
-      "signal": {
-        "company": "headout",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-02",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "ats_diff",
-            "net_new_30d": 3,
-            "baseline_open": 3,
-            "source": "Ashby"
-          }
-        ],
-        "confidence": "medium",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Truecaller to",
-      "slug": "truecaller-to",
-      "ecosystem": "News Radar (YourStory)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / Agents & Infra",
-      "vc_backers": "Reported Signal",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Expansion Wave",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Actively expanding (0 recent roles). Good window to apply or pitch directly.",
-      "reasons": [
-        "Backed by recent capital inflow or market expansion coverage."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "How will success for a Founding AI Engineer be measured in the first 90 days?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "YourStory (Fri, 18 Dec 2026 12:22:19)",
-          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-          "headline": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin"
-        },
-        {
-          "label": "Entrackr (Fri, 18 Dec 2026 14:01)",
-          "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
-          "headline": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin"
-        }
-      ],
-      "signal": {
-        "company": "truecaller-to",
-        "type": "expansion_wave",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "expansion_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-            "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
-            "published_at": "Fri, 18 Dec 2026 12:22:19",
-            "outlet": "YourStory"
-          },
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
-            "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
-            "published_at": "Fri, 18 Dec 2026 14:01",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Artha Venture Fund II",
-      "slug": "artha-venture-fund-ii",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Rs619Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Thu, 17 Dec 2026 11:53)",
-          "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
-          "headline": "Artha Venture Fund II closes at Rs 619 Cr"
-        }
-      ],
-      "signal": {
-        "company": "artha-venture-fund-ii",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
-            "title": "Artha Venture Fund II closes at Rs 619 Cr",
-            "published_at": "Thu, 17 Dec 2026 11:53",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
       "company": "Atomberg shares",
       "slug": "atomberg-shares",
       "ecosystem": "News Radar (YourStory)",
@@ -2405,11 +2129,6 @@
           "label": "YourStory (Fri, 18 Dec 2026 11:00:28)",
           "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
           "headline": "Blume Ventures closes Fund V at Rs 2,400 Cr"
-        },
-        {
-          "label": "Entrackr (Fri, 18 Dec 2026 11:18)",
-          "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
-          "headline": "Blume Ventures closes fifth fund at $260 Mn"
         }
       ],
       "signal": {
@@ -2426,241 +2145,6 @@
             "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
             "published_at": "Fri, 18 Dec 2026 11:00:28",
             "outlet": "YourStory"
-          },
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
-            "title": "Blume Ventures closes fifth fund at $260 Mn",
-            "published_at": "Fri, 18 Dec 2026 11:18",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "InCore Semiconductors",
-      "slug": "incore-semiconductors",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Series A",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Reported Signal",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Thu, 17 Dec 2026 11:41)",
-          "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
-          "headline": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV"
-        }
-      ],
-      "signal": {
-        "company": "incore-semiconductors",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
-            "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
-            "published_at": "Thu, 17 Dec 2026 11:41",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Plutas.ai",
-      "slug": "plutas-ai",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Seed",
-      "maturity": "",
-      "sectors": [],
-      "sector": "AI / SaaS",
-      "vc_backers": "Rs12.5Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding AI Engineer",
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Thu, 17 Dec 2026 16:49)",
-          "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
-          "headline": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures"
-        }
-      ],
-      "signal": {
-        "company": "plutas-ai",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
-            "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
-            "published_at": "Thu, 17 Dec 2026 16:49",
-            "outlet": "Entrackr"
-          }
-        ],
-        "confidence": "low",
-        "caveats": []
-      },
-      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-      "peer_role_prediction": {
-        "peer_key": "",
-        "peer_count": 0,
-        "predicted_roles": [],
-        "source": "insufficient_data",
-        "note": "Company not found in registry"
-      }
-    },
-    {
-      "company": "Rio Innobev set to",
-      "slug": "rio-innobev-set-to",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Reported in News",
-      "maturity": "",
-      "sectors": [],
-      "sector": "Indian Tech Startup",
-      "vc_backers": "Rs41Cr",
-      "city_hub": "Bengaluru / Pan-India",
-      "signal_status": "Pre-ATS Cold-Pitch Window",
-      "first_seen": "2026-12-18",
-      "confidence": "Low",
-      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
-      "founder_verified": false,
-      "right_of_reply_url": "",
-      "layman_summary": "Just in the news for capital/growth, careers page not populated yet—reach founders directly this week.",
-      "reasons": [
-        "Recent funding/announcement without live ATS job reqs yet (ideal 2–6 week direct founder pitch window)."
-      ],
-      "open_roles": 0,
-      "fresh_roles_14d": 0,
-      "stale_roles_45d": 0,
-      "hiring_delta": 0,
-      "predicted_next_roles": [
-        "Founding Full-Stack Engineer",
-        "Applied AI / ML Builder",
-        "First GTM / Founder's Office",
-        "Product Engineer"
-      ],
-      "predicted_hubs": [
-        "Bengaluru / Pan-India"
-      ],
-      "due_diligence_questions": [
-        "What is your current cash runway in months and target path to break-even?",
-        "Given the recent funding announcement, which 1–2 hires unlock your next 6-month milestone fastest?"
-      ],
-      "direct_jobs_available": false,
-      "career_url": "",
-      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
-      "sample_open_jobs": [],
-      "sources": [
-        {
-          "label": "Entrackr (Thu, 17 Dec 2026 13:49)",
-          "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
-          "headline": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump"
-        }
-      ],
-      "signal": {
-        "company": "rio-innobev-set-to",
-        "type": "pre_ats_window",
-        "state": "active",
-        "first_seen": "2026-12-18",
-        "rule_id": "pre_ats_v2",
-        "rules_version": "2.1",
-        "evidence": [
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
-            "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
-            "published_at": "Thu, 17 Dec 2026 13:49",
-            "outlet": "Entrackr"
           }
         ],
         "confidence": "low",
@@ -2721,11 +2205,6 @@
           "label": "YourStory (Fri, 18 Dec 2026 04:30:30)",
           "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
           "headline": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments"
-        },
-        {
-          "label": "Entrackr (Fri, 18 Dec 2026 10:38)",
-          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
-          "headline": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India"
         }
       ],
       "signal": {
@@ -2742,13 +2221,6 @@
             "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
             "published_at": "Fri, 18 Dec 2026 04:30:30",
             "outlet": "YourStory"
-          },
-          {
-            "kind": "news",
-            "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
-            "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
-            "published_at": "Fri, 18 Dec 2026 10:38",
-            "outlet": "Entrackr"
           }
         ],
         "confidence": "low",
@@ -2764,14 +2236,14 @@
       }
     },
     {
-      "company": "WealthQ",
-      "slug": "wealthq",
-      "ecosystem": "News Radar (Entrackr)",
-      "stage": "Seed",
+      "company": "Truecaller to",
+      "slug": "truecaller-to",
+      "ecosystem": "News Radar (YourStory)",
+      "stage": "Reported in News",
       "maturity": "",
       "sectors": [],
-      "sector": "AI / SaaS",
-      "vc_backers": "Rs22Cr",
+      "sector": "AI / Agents & Infra",
+      "vc_backers": "Rs 2",
       "city_hub": "Bengaluru / Pan-India",
       "signal_status": "Pre-ATS Cold-Pitch Window",
       "first_seen": "2026-12-18",
@@ -2806,13 +2278,18 @@
       "sample_open_jobs": [],
       "sources": [
         {
-          "label": "Entrackr (Fri, 18 Dec 2026 14:53)",
-          "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-          "headline": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures"
+          "label": "YourStory (Sat, 19 Dec 2026 02:00:00)",
+          "url": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
+          "headline": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr"
+        },
+        {
+          "label": "YourStory (Fri, 18 Dec 2026 12:22:19)",
+          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+          "headline": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin"
         }
       ],
       "signal": {
-        "company": "wealthq",
+        "company": "truecaller-to",
         "type": "pre_ats_window",
         "state": "active",
         "first_seen": "2026-12-18",
@@ -2821,10 +2298,17 @@
         "evidence": [
           {
             "kind": "news",
-            "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-            "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
-            "published_at": "Fri, 18 Dec 2026 14:53",
-            "outlet": "Entrackr"
+            "url": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
+            "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
+            "published_at": "Sat, 19 Dec 2026 02:00:00",
+            "outlet": "YourStory"
+          },
+          {
+            "kind": "news",
+            "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+            "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+            "published_at": "Fri, 18 Dec 2026 12:22:19",
+            "outlet": "YourStory"
           }
         ],
         "confidence": "low",
@@ -3813,7 +3297,7 @@
       "city_hub": "Delhi NCR",
       "signal_status": "Steady Selective Hiring",
       "first_seen": "2026-12-02",
-      "confidence": "Medium",
+      "confidence": "Low",
       "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
       "founder_verified": false,
       "right_of_reply_url": "",
@@ -3822,7 +3306,7 @@
         "5 active ATS posting(s) sustained cleanly."
       ],
       "open_roles": 5,
-      "fresh_roles_14d": 1,
+      "fresh_roles_14d": 0,
       "stale_roles_45d": 0,
       "hiring_delta": 0,
       "predicted_next_roles": [
@@ -3896,8 +3380,120 @@
         "evidence": [
           {
             "kind": "ats_diff",
-            "net_new_30d": 1,
-            "baseline_open": 4,
+            "net_new_30d": 0,
+            "baseline_open": 5,
+            "source": "Ashby"
+          }
+        ],
+        "confidence": "low",
+        "caveats": []
+      },
+      "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
+      "peer_role_prediction": {
+        "peer_key": "",
+        "peer_count": 0,
+        "predicted_roles": [],
+        "source": "insufficient_data",
+        "note": "Company not found in registry"
+      }
+    },
+    {
+      "company": "Headout",
+      "slug": "headout",
+      "ecosystem": "VC Backed",
+      "stage": "Series B",
+      "maturity": "",
+      "sectors": [],
+      "sector": "AI / Fintech / SaaS",
+      "vc_backers": "Peak XV / Version One / Glade Brook",
+      "city_hub": "Bengaluru",
+      "signal_status": "Steady Selective Hiring",
+      "first_seen": "2026-12-02",
+      "confidence": "Medium",
+      "layoff_freeze_risk": "No cited caution news found (coverage is limited)",
+      "founder_verified": false,
+      "right_of_reply_url": "",
+      "layman_summary": "Healthy steady hiring (5 open roles); no restructuring flags spotted in open data.",
+      "reasons": [
+        "5 active ATS posting(s) sustained cleanly."
+      ],
+      "open_roles": 5,
+      "fresh_roles_14d": 2,
+      "stale_roles_45d": 0,
+      "hiring_delta": -1,
+      "predicted_next_roles": [
+        "Founding AI Engineer",
+        "Technical Product Manager",
+        "Senior Backend / Distributed Systems",
+        "Product Manager (Core)"
+      ],
+      "predicted_hubs": [
+        "Bengaluru",
+        "Remote / Hybrid India"
+      ],
+      "due_diligence_questions": [
+        "What is your current cash runway in months and target path to break-even?",
+        "How will success for a Founding AI Engineer be measured in the first 90 days?"
+      ],
+      "direct_jobs_available": true,
+      "career_url": "https://jobs.ashbyhq.com/headout",
+      "jobs_portal_url": "https://hemant2ai.github.io/India-Startups-Hiring/",
+      "sample_open_jobs": [
+        {
+          "title": "Lead Data Analyst, Product",
+          "track": "Systems & Infra",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e",
+          "posted": "2026-12-08"
+        },
+        {
+          "title": "Software Engineer in Test",
+          "track": "Product & Full-Stack",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/575a9f45-486b-4368-a69c-aab596733817",
+          "posted": "2026-12-08"
+        },
+        {
+          "title": "Legal & Compliance Manager",
+          "track": "Operations & People",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/84c31b1a-1b1c-4449-9382-0a452f191ba7",
+          "posted": "2026-12-04"
+        },
+        {
+          "title": "Lead Video Editor",
+          "track": "Design & UX",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/ea98e8ef-d4ad-4c9a-ab50-b6b1a152295f",
+          "posted": "2026-10-19"
+        },
+        {
+          "title": "Engineering Manager",
+          "track": "Generalist / Ops",
+          "city": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/headout/5a03150b-3557-4a55-8ab5-d56a60b6d221",
+          "posted": "2023-01-12"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Careers (VC Backed)",
+          "url": "https://jobs.ashbyhq.com/headout",
+          "headline": "5 public openings"
+        }
+      ],
+      "signal": {
+        "company": "headout",
+        "type": "steady",
+        "state": "active",
+        "first_seen": "2026-12-02",
+        "rule_id": "steady_v2",
+        "rules_version": "2.1",
+        "evidence": [
+          {
+            "kind": "ats_diff",
+            "net_new_30d": 2,
+            "baseline_open": 3,
             "source": "Ashby"
           }
         ],
@@ -13341,6 +12937,19 @@
     },
     {
       "source": "YourStory",
+      "title": "EV market sees record sales driven by legacy brands, but speed bumps persist",
+      "link": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
+      "published": "Fri, 18 Dec 2026 10:55:06",
+      "summary": "India sold a record number of EVs between January and November 2026, with large established brands TVS, Bajaj, Hero, Tata and Mahindra taking a chunk of the share. As the market matures, automakers will face heightened pressure to secure supply chains, meet lo",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
       "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
       "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
       "published": "Fri, 18 Dec 2026 15:44:24",
@@ -13348,19 +12957,6 @@
       "categories": [],
       "company_hint": "",
       "amount_label": "$368 million",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "EV market sees record sales in 2026 driven by legacy brands, but speed bumps persist",
-      "link": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
-      "published": "Fri, 18 Dec 2026 10:55:06",
-      "summary": "India sold a record number of EVs between January and November 2026, with large established brands TVS, Bajaj, Hero, Tata and Mahindra taking a chunk of the share. As the market matures, automakers will face heightened pressure to secure supply chains, meet lo",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
       "round_stage": "",
       "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
@@ -13393,55 +12989,42 @@
     },
     {
       "source": "YourStory",
-      "title": "Atomberg shares close 40% higher after strong market debut",
-      "link": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
-      "published": "Fri, 18 Dec 2026 12:59:03",
-      "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE.",
+      "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "link": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
+      "published": "Sat, 19 Dec 2026 02:00:00",
+      "summary": "Caller ID and spam-blocking app Truecaller has agreed to buy TaskGenie, the Bengaluru-based company behind AI call agent hiRobin. In other news, Blume Ventures, an early-stage venture capital firm, eyes bets across deeptech, AI infrastructure, consumer & SMB, ",
       "categories": [],
-      "company_hint": "Atomberg shares",
-      "amount_label": "Rs 164.90",
+      "company_hint": "Truecaller to",
+      "amount_label": "Rs 2",
       "round_stage": "",
       "event_type": "Funding Round",
-      "sector": "Indian Tech Startup"
-    },
-    {
-      "source": "YourStory",
-      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
-      "link": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
-      "published": "Fri, 18 Dec 2026 10:51:39",
-      "summary": "The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25.",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 159 Cr",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
-      "sector": "EV, Climate & Deeptech"
-    },
-    {
-      "source": "YourStory",
-      "title": "Aditya Birla Group-led consortium completes acquisition of RCB; Aryaman Birla named chairman",
-      "link": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
-      "published": "Fri, 18 Dec 2026 11:54:37",
-      "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
-      "categories": [],
-      "company_hint": "",
-      "amount_label": "",
-      "round_stage": "",
-      "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
       "source": "YourStory",
-      "title": "Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP",
-      "link": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp",
-      "published": "Fri, 18 Dec 2026 09:13:38",
-      "summary": "The growth capital firm sees RCB as a digital media asset rather than only a cricket team, one that combines sport, content and audience engagement.",
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "link": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+      "published": "Fri, 18 Dec 2026 04:30:30",
+      "summary": "The fresh capital will be deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and accelerating its geographical expansion a",
+      "categories": [],
+      "company_hint": "Sugar.fit",
+      "amount_label": "$17M",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
+      "link": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
+      "published": "Fri, 18 Dec 2026 12:29:47",
+      "summary": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 100 Cr",
+      "amount_label": "Rs 25",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
-      "sector": "Healthtech & Bio"
+      "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
@@ -13471,36 +13054,23 @@
     },
     {
       "source": "YourStory",
-      "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
-      "link": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
-      "published": "Fri, 18 Dec 2026 12:29:47",
-      "summary": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore.",
+      "title": "Atomberg shares close 40% higher after strong market debut",
+      "link": "https://yourstory.com/2026/12/atomberg-technologies-shares-close-40-higher-after-strong-market-debut",
+      "published": "Fri, 18 Dec 2026 12:59:03",
+      "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE.",
       "categories": [],
-      "company_hint": "",
-      "amount_label": "Rs 25",
+      "company_hint": "Atomberg shares",
+      "amount_label": "Rs 164.90",
       "round_stage": "",
-      "event_type": "Ecosystem Signal",
+      "event_type": "Funding Round",
       "sector": "Indian Tech Startup"
     },
     {
       "source": "YourStory",
-      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
-      "link": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
-      "published": "Fri, 18 Dec 2026 04:30:30",
-      "summary": "The fresh capital will be deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and accelerating its geographical expansion a",
-      "categories": [],
-      "company_hint": "Sugar.fit",
-      "amount_label": "$17M",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "Startup news and updates: daily roundup (December 18, 2026)",
-      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
-      "published": "Fri, 18 Dec 2026 11:46:25",
-      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Friday, December 18, 2026.",
+      "title": "Aditya Birla Group-led consortium completes acquisition of RCB; Aryaman Birla named chairman",
+      "link": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
+      "published": "Fri, 18 Dec 2026 11:54:37",
+      "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
       "categories": [],
       "company_hint": "",
       "amount_label": "",
@@ -13510,29 +13080,16 @@
     },
     {
       "source": "YourStory",
-      "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
-      "link": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
-      "published": "Fri, 18 Dec 2026 11:00:28",
-      "summary": "Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V.",
-      "categories": [],
-      "company_hint": "Blume Ventures",
-      "amount_label": "Rs 2",
-      "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
-    },
-    {
-      "source": "YourStory",
-      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
-      "link": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
-      "published": "Fri, 18 Dec 2026 10:05:48",
-      "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
+      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
+      "link": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
+      "published": "Fri, 18 Dec 2026 10:51:39",
+      "summary": "The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 330 Cr",
+      "amount_label": "Rs 159 Cr",
       "round_stage": "",
-      "event_type": "Funding Round",
-      "sector": "AI / Agents & Infra"
+      "event_type": "Ecosystem Signal",
+      "sector": "EV, Climate & Deeptech"
     },
     {
       "source": "YourStory",
@@ -13545,6 +13102,32 @@
       "amount_label": "",
       "round_stage": "",
       "event_type": "Layoff / Caution",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
+      "title": "Playbook Partners to invest over Rs 100 Cr in RCB through Times Cricket LLP",
+      "link": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp",
+      "published": "Fri, 18 Dec 2026 09:13:38",
+      "summary": "The growth capital firm sees RCB as a digital media asset rather than only a cricket team, one that combines sport, content and audience engagement.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 100 Cr",
+      "round_stage": "",
+      "event_type": "Ecosystem Signal",
+      "sector": "Healthtech & Bio"
+    },
+    {
+      "source": "YourStory",
+      "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "link": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+      "published": "Fri, 18 Dec 2026 11:00:28",
+      "summary": "Blume Ventures will invest in startups across the sectors of deeptech, AI, consumer and fintech from Fund V.",
+      "categories": [],
+      "company_hint": "Blume Ventures",
+      "amount_label": "Rs 2",
+      "round_stage": "",
+      "event_type": "Funding Round",
       "sector": "AI / Agents & Infra"
     },
     {
@@ -13562,6 +13145,19 @@
     },
     {
       "source": "YourStory",
+      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+      "link": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+      "published": "Fri, 18 Dec 2026 10:05:48",
+      "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
+      "categories": [],
+      "company_hint": "",
+      "amount_label": "Rs 330 Cr",
+      "round_stage": "",
+      "event_type": "Funding Round",
+      "sector": "AI / Agents & Infra"
+    },
+    {
+      "source": "YourStory",
       "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
       "link": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
       "published": "Fri, 18 Dec 2026 12:22:19",
@@ -13575,246 +13171,68 @@
     },
     {
       "source": "YourStory",
-      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
-      "link": "https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue",
-      "published": "Thu, 17 Dec 2026 14:13:38",
-      "summary": "With just Rs 40–50 lakh left in the bank, the Mumbai-based commuter bus startup cut operations to two buses and ditched its discount-led growth strategy.",
+      "title": "Startup news and updates: daily roundup (December 18, 2026)",
+      "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
+      "published": "Fri, 18 Dec 2026 11:46:25",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Friday, December 18, 2026.",
       "categories": [],
       "company_hint": "",
-      "amount_label": "Rs 40",
+      "amount_label": "",
       "round_stage": "",
       "event_type": "Ecosystem Signal",
       "sector": "AI / Agents & Infra"
     },
     {
-      "source": "Entrackr",
-      "company_hint": "WealthQ",
-      "amount_label": "Rs22Cr",
-      "round_stage": "Seed",
-      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
-      "summary": "AI-powered wealthtech platform WealthQ has raised Rs 22 crore (approximately $2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.  \n  The board of WealthQ AI Pvt Ltd,",
-      "link": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-      "published": "Fri, 18 Dec 2026 14:53",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "AI / SaaS",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
+      "source": "Inc42",
       "company_hint": "",
-      "amount_label": "Rs2",
-      "round_stage": "",
-      "title": "CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
-      "summary": "Fintech unicorn CRED reported operating revenue of Rs 2,846 crore in FY26, registering 4% year-on-year growth. The company also reduced its operating losses by 46% to Rs 159 crore during the fiscal year, according to a p",
-      "link": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
-      "published": "Fri, 18 Dec 2026 14:06",
+      "amount_label": "",
+      "round_stage": "IPO",
+      "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+      "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022. …",
+      "link": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+      "published": "Fri, 18 Dec 2026 14:35",
       "ats_status": "Market Signal",
-      "event_type": "Revenue / Update",
-      "risk_signal": "Company Update",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
       "sector": "Fintech / Lending",
       "predicted_roles": [
-        "Backend Payments / Core",
-        "Credit Risk & Data",
-        "Collections Tech",
-        "RBI Compliance"
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
       ],
-      "prep_focus": "Prepare Account Aggregator, UPI/NPCI rails, underwriting data models & RBI compliance basics.",
-      "hiring_window": "Early Fintech Round"
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
     },
     {
-      "source": "Entrackr",
-      "company_hint": "Truecaller to",
+      "source": "Inc42",
+      "company_hint": "",
       "amount_label": "",
       "round_stage": "",
-      "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
-      "summary": "Truecaller has entered into an agreement to acquire 100% of the shares in TaskGenie, an India-based AI startup that develops the AI-powered call assistant application hiRobin. The proposed acquisition will expand Truecal",
-      "link": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
-      "published": "Fri, 18 Dec 2026 14:01",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Acquisition",
-      "risk_signal": "M&A Integration",
-      "sector": "AI / SaaS",
+      "title": "How Will Indian Fintechs Make Money In 2027?",
+      "summary": "For much of the past decade, India’s fintech industry was preoccupied with scale. The race was to acquire more customers,…",
+      "link": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+      "published": "Fri, 18 Dec 2026 13:55",
+      "ats_status": "Market Signal",
+      "event_type": "Ecosystem News",
+      "risk_signal": "News Update (Unverified)",
+      "sector": "Fintech / Lending",
       "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
+        "Check Direct Careers",
+        "Verify Company Updates"
       ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Truecaller to.",
-      "hiring_window": "Series A / Growth Round"
+      "prep_focus": "Read the primary source article for context before reaching out.",
+      "hiring_window": "General Ecosystem News"
     },
     {
-      "source": "Entrackr",
+      "source": "Inc42",
       "company_hint": "",
-      "amount_label": "rs3",
+      "amount_label": "₹704Cr",
       "round_stage": "",
-      "title": "Jungle Ventures' Atomberg bet delivers 3.34X return; partner Arpit Beri explains the bet",
-      "summary": "Jungle Ventures has secured a 3.34X return on its investment in Atomberg, as the consumer appliances company entered the public markets. The Singapore-based venture capital firm invested around $30 million in the company",
-      "link": "https://entrackr.com/interview/jungle-ventures-atomberg-bet-delivers-334x-return-partner-arpit-beri-explains-the-bet-12920657",
-      "published": "Fri, 18 Dec 2026 11:38",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Blume Ventures",
-      "amount_label": "$260Mn",
-      "round_stage": "",
-      "title": "Blume Ventures closes fifth fund at $260 Mn",
-      "summary": "Early-stage venture capital firm Blume Ventures has closed its fifth flagship fund at Rs 2,400 crore ($260 million), taking its total assets under management to around $900 million.  \n  The new fund will invest in 30-35 ",
-      "link": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
-      "published": "Fri, 18 Dec 2026 11:18",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Blume Ventures.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs 13.50",
-      "round_stage": "IPO",
-      "title": "OYO parent PRISM shares list at 3.85% premium to IPO price",
-      "summary": "PRISM, the parent company of OYO, made a positive debut on the stock exchanges on Friday. Its shares are listed at a 3.85% premium over the IPO price.  \n  The shares opened at Rs 13.50 per share on both the National Stoc",
-      "link": "https://entrackr.com/news/oyo-parent-prism-shares-list-at-385-premium-to-ipo-price-12920550",
-      "published": "Fri, 18 Dec 2026 11:05",
-      "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs 166",
-      "round_stage": "IPO",
-      "title": "Atomberg shares list at 31% premium to IPO price",
-      "summary": "Consumer appliance maker Atomberg Technologies made a strong debut on the stock exchanges on Friday, with its shares listing at a premium of around 31% over the IPO issue price.  \n  The shares opened at Rs 166 on the Nat",
-      "link": "https://entrackr.com/news/atomberg-shares-list-at-31-premium-to-ipo-price-12920543",
-      "published": "Fri, 18 Dec 2026 11:03",
-      "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
-      ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs330Cr",
-      "round_stage": "Series C",
-      "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
-      "summary": "Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore ($35.8 million) in its Series C funding round led by global consumer-focused investment firm L Catterton. Oister Global also participated in",
-      "link": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
-      "published": "Fri, 18 Dec 2026 10:58",
-      "ats_status": "Market Signal",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "D2C / Retail",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Sugar.fit",
-      "amount_label": "$17Mn",
-      "round_stage": "Series B",
-      "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
-      "summary": "Bengaluru-based metabolic healthcare startup Sugar.fit has raised $17 million in its Series B funding round led by Bertelsmann India Investments (BII).  \n  Existing investors, including Tanglin Venture Partners and B Cap",
-      "link": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
-      "published": "Fri, 18 Dec 2026 10:38",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "HealthTech / MedTech",
-      "predicted_roles": [
-        "Senior Backend / Infra",
-        "AI / Data Engineer",
-        "Product Manager",
-        "Growth / GTM Lead"
-      ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Sugar.fit.",
-      "hiring_window": "Series A / Growth Round"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "Plutas.ai",
-      "amount_label": "Rs12.5Cr",
-      "round_stage": "Seed",
-      "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
-      "summary": "Hyderabad-based climate-risk intelligence and insurance technology startup Plutas.ai has raised Rs 12.5 crore in a seed funding round led by Next Bharat Ventures (NBV).  \n  The company will use the fresh capital to devel",
-      "link": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
-      "published": "Thu, 17 Dec 2026 16:49",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "AI / SaaS",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "",
-      "amount_label": "Rs10Cr",
-      "round_stage": "",
-      "title": "YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
-      "summary": "Bengaluru-based deeptech startup Hylan Power One has raised Rs 10 crore in a funding round led by YourNest Venture Capital, with participation from Theia Ventures. The investment marks the second deal from YourNest’s rec",
-      "link": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
-      "published": "Thu, 17 Dec 2026 14:11",
+      "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+      "summary": "Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court on a GST demand…",
+      "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/",
+      "published": "Fri, 18 Dec 2026 12:31",
       "ats_status": "Market Signal",
       "event_type": "Funding Round",
       "risk_signal": "Positive / Capital",
@@ -13829,59 +13247,101 @@
       "hiring_window": "Series A / Growth Round"
     },
     {
-      "source": "Entrackr",
-      "company_hint": "Rio Innobev set to",
-      "amount_label": "Rs41Cr",
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "$8Mn",
       "round_stage": "",
-      "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
-      "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years.      In April 2025, the company raised    Rs 10 c",
-      "link": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
-      "published": "Thu, 17 Dec 2026 13:49",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+      "summary": "D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a…",
+      "link": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/",
+      "published": "Fri, 18 Dec 2026 11:46",
+      "ats_status": "Market Signal",
       "event_type": "Funding Round",
       "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
+      "sector": "D2C / Retail",
       "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
       ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to D2C / Retail.",
+      "hiring_window": "Series A / Growth Round"
     },
     {
-      "source": "Entrackr",
-      "company_hint": "Artha Venture Fund II",
-      "amount_label": "Rs619Cr",
-      "round_stage": "",
-      "title": "Artha Venture Fund II closes at Rs 619 Cr",
-      "summary": "Artha Group has announced the final close of its second early-stage micro venture capital fund, Artha Venture Fund II (AVF II), at Rs 619 crore, exceeding its initial target of Rs 500 crore by 24%.   \n  The fund also had",
-      "link": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
-      "published": "Thu, 17 Dec 2026 11:53",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
-      "event_type": "Funding Round",
-      "risk_signal": "Positive / Capital",
-      "sector": "Indian Tech Startup",
-      "predicted_roles": [
-        "Founding Engineer",
-        "Full-Stack Builder",
-        "Founder's Office",
-        "First GTM Hire"
-      ],
-      "prep_focus": "Early-stage leverage: ship a quick product critique or PoC Loom/GitHub PR straight to the founders.",
-      "hiring_window": "Early / Seed Round (Check Direct Careers)"
-    },
-    {
-      "source": "Entrackr",
-      "company_hint": "InCore Semiconductors",
+      "source": "Inc42",
+      "company_hint": "",
       "amount_label": "",
-      "round_stage": "Series A",
-      "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
-      "summary": "Semiconductor processor design startup InCore Semiconductors has raised funding in its Series A round, with ENRISSION INDIA CAPITAL joining the round as a new investor. Existing investor Peak XV Partners also participate",
-      "link": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
-      "published": "Thu, 17 Dec 2026 11:41",
-      "ats_status": "Pre-ATS Cold-Pitch Window",
+      "round_stage": "IPO",
+      "title": "[Update] Atomberg Shares Skyrocket Over 40% Above IPO Price On Listing Day",
+      "summary": "Update  | December 18, 17:00 IST Shares of Atomberg continued to surge further after making a bumper listing earlier today.…",
+      "link": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+      "published": "Fri, 18 Dec 2026 11:32",
+      "ats_status": "Market Signal",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "IPO",
+      "title": "[Update] PRISM Ends Debut Session 13.2% Above IPO Price On BSE",
+      "summary": "Update |  Dec 18, 16:53 IST Shares of Oravel Stays Ltd, the parent company of PRISM, gained further during intraday…",
+      "link": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+      "published": "Fri, 18 Dec 2026 11:23",
+      "ats_status": "Market Signal",
+      "event_type": "IPO / Public Track",
+      "risk_signal": "Liquidity Signal",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Finance Controller",
+        "Compliance / Legal",
+        "Security / SOC2",
+        "Staff Platform Infra"
+      ],
+      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
+      "hiring_window": "Pre-IPO Governance Track"
+    },
+    {
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
+      "summary": "Truecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company…",
+      "link": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+      "published": "Fri, 18 Dec 2026 09:32",
+      "ats_status": "Market Signal",
+      "event_type": "Ecosystem News",
+      "risk_signal": "News Update (Unverified)",
+      "sector": "AI / SaaS",
+      "predicted_roles": [
+        "Check Direct Careers",
+        "Verify Company Updates"
+      ],
+      "prep_focus": "Read the primary source article for context before reaching out.",
+      "hiring_window": "General Ecosystem News"
+    },
+    {
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "₹330Cr",
+      "round_stage": "Series C",
+      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+      "summary": "Supply chain startup Prozo has raised ₹330 Cr (about $36 Mn) in a Series C funding round led by global…",
+      "link": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+      "published": "Fri, 18 Dec 2026 07:28",
+      "ats_status": "Market Signal",
       "event_type": "Funding Round",
       "risk_signal": "Positive / Capital",
       "sector": "Indian Tech Startup",
@@ -13891,30 +13351,94 @@
         "Product Manager",
         "Growth / GTM Lead"
       ],
-      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to InCore Semiconductors.",
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to Indian Tech Startup.",
       "hiring_window": "Series A / Growth Round"
     },
     {
-      "source": "Entrackr",
+      "source": "Inc42",
       "company_hint": "",
-      "amount_label": "Rs 177.95",
-      "round_stage": "IPO",
-      "title": "Fibe shares list at discount to IPO price on NSE and BSE",
-      "summary": "Digital lending platform Fibe made a muted debut on the stock exchanges on Thursday, with its shares listing at a discount to the IPO issue price on both NSE and BSE.  \n  The shares opened at Rs 177.95 on the NSE, agains",
-      "link": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
-      "published": "Thu, 17 Dec 2026 11:07",
+      "amount_label": "₹2",
+      "round_stage": "",
+      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+      "summary": "VC firm Blume Ventures is set to close its fifth flagship fund, Fund V, at ₹2,400 Cr (about $260 Mn)…",
+      "link": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+      "published": "Fri, 18 Dec 2026 06:31",
       "ats_status": "Market Signal",
-      "event_type": "IPO / Public Track",
-      "risk_signal": "Liquidity Signal",
-      "sector": "Fintech / Lending",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "AI / SaaS",
       "predicted_roles": [
-        "Finance Controller",
-        "Compliance / Legal",
-        "Security / SOC2",
-        "Staff Platform Infra"
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
       ],
-      "prep_focus": "Expect mature engineering bars, compliance audits & possible near-term ESOP liquidity windows.",
-      "hiring_window": "Pre-IPO Governance Track"
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to AI / SaaS.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "$17Mn",
+      "round_stage": "Series B",
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
+      "link": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+      "published": "Fri, 18 Dec 2026 04:59",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "HealthTech / MedTech",
+      "predicted_roles": [
+        "Senior Backend / Infra",
+        "AI / Data Engineer",
+        "Product Manager",
+        "Growth / GTM Lead"
+      ],
+      "prep_focus": "Prepare scalable system architecture & measurable 0-to-1 growth outcomes tailored to HealthTech / MedTech.",
+      "hiring_window": "Series A / Growth Round"
+    },
+    {
+      "source": "Inc42",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "Indian Gaming In 2027, ixigo Checks Into Yatra & More",
+      "summary": "The Great Indian Gaming Respawn It was a painful 2026 for the Indian gaming ecosystem. RMG died, funding tanked to…",
+      "link": "https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/",
+      "published": "Fri, 18 Dec 2026 02:30",
+      "ats_status": "Market Signal",
+      "event_type": "Ecosystem News",
+      "risk_signal": "News Update (Unverified)",
+      "sector": "Indian Tech Startup",
+      "predicted_roles": [
+        "Check Direct Careers",
+        "Verify Company Updates"
+      ],
+      "prep_focus": "Read the primary source article for context before reaching out.",
+      "hiring_window": "General Ecosystem News"
+    },
+    {
+      "source": "YourStory",
+      "company_hint": "",
+      "amount_label": "",
+      "round_stage": "",
+      "title": "EV market sees record sales in 2026 driven by legacy brands, but speed bumps persist",
+      "summary": "India sold a record number of EVs between January and November 2026, with large established brands TVS, Bajaj, Hero, Tata and Mahindra taking a chunk of the share. As the market matures, automakers will face heightened p",
+      "link": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
+      "published": "Fri, 18 Dec 2026 10:55",
+      "ats_status": "Market Signal",
+      "event_type": "Funding Round",
+      "risk_signal": "Positive / Capital",
+      "sector": "Aero / EV / Hardware",
+      "predicted_roles": [
+        "Embedded / Firmware",
+        "Controls / Robotics",
+        "Mechanical / CAD",
+        "Test Systems Eng"
+      ],
+      "prep_focus": "Showcase hardware/firmware telemetry projects, simulation benchmarks & real-world testing proof.",
+      "hiring_window": "Hardware / DeepTech Round"
     }
   ],
   "warnings": [

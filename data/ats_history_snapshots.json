@@ -11213,17 +11213,17 @@
   {
     "date": "2026-12-18",
     "summary": {
-      "total_entities_analyzed": 159,
-      "total_live_open_roles": 562,
-      "expansion_wave_count": 18,
-      "pre_ats_window_count": 8,
+      "total_entities_analyzed": 154,
+      "total_live_open_roles": 561,
+      "expansion_wave_count": 16,
+      "pre_ats_window_count": 4,
       "pre_ipo_count": 0,
       "caution_watchlist_count": 0,
       "unverified_link_count": 8,
       "status_counts": {
-        "Expansion Wave": 18,
-        "Pre-ATS Cold-Pitch Window": 8,
-        "Steady Selective Hiring": 15,
+        "Expansion Wave": 16,
+        "Pre-ATS Cold-Pitch Window": 4,
+        "Steady Selective Hiring": 16,
         "Steady / Evergreen Reqs": 1,
         "ATS Link Unverified": 8,
         "Quiet / Unconfirmed ATS": 109
@@ -11310,21 +11310,6 @@
         "open_roles": 8,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "Headout": {
-        "status": "Expansion Wave",
-        "open_roles": 6,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Truecaller to": {
-        "status": "Expansion Wave",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Artha Venture Fund II": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Atomberg shares": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
@@ -11335,27 +11320,12 @@
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "InCore Semiconductors": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Plutas.ai": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
-      "Rio Innobev set to": {
-        "status": "Pre-ATS Cold-Pitch Window",
-        "open_roles": 0,
-        "risk": "No cited caution news found (coverage is limited)"
-      },
       "Sugar.fit": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
       },
-      "WealthQ": {
+      "Truecaller to": {
         "status": "Pre-ATS Cold-Pitch Window",
         "open_roles": 0,
         "risk": "No cited caution news found (coverage is limited)"
@@ -11401,6 +11371,11 @@
         "risk": "No cited caution news found (coverage is limited)"
       },
       "Atlan": {
+        "status": "Steady Selective Hiring",
+        "open_roles": 5,
+        "risk": "No cited caution news found (coverage is limited)"
+      },
+      "Headout": {
         "status": "Steady Selective Hiring",
         "open_roles": 5,
         "risk": "No cited caution news found (coverage is limited)"
@@ -11826,6 +11801,31 @@
         "risk": "Insufficient data"
       },
       "NullPointer": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "OneAssure": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "OneFin": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Optifye.ai": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "PensionBox": {
+        "status": "Quiet / Unconfirmed ATS",
+        "open_roles": 0,
+        "risk": "Insufficient data"
+      },
+      "Perfora (Shark Tank S2)": {
         "status": "Quiet / Unconfirmed ATS",
         "open_roles": 0,
         "risk": "Insufficient data"

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T20:11:25Z",
+  "generated_at": "2026-12-19T02:47:44Z",
   "disclaimer": "Open-Source Heuristic Signal Estimate Only — Not Financial, Investment, Legal, or Career Advice. Derived solely from public news RSS feeds and public career pages. Verify independently before making career or investment decisions.",
-  "total_live_jobs": 579,
+  "total_live_jobs": 576,
   "history_events_tracked": 1534,
   "monthly_history": [
     {
@@ -79,7 +79,7 @@
     {
       "role_track": "Generalist / Ops",
       "count": 147,
-      "share_pct": 25.4,
+      "share_pct": 25.5,
       "sample_companies": [
         "Bosch India",
         "NielsenIQ India",
@@ -91,7 +91,7 @@
     {
       "role_track": "GTM & Growth",
       "count": 110,
-      "share_pct": 19.0,
+      "share_pct": 19.1,
       "sample_companies": [
         "CRED",
         "AEREO",
@@ -102,20 +102,20 @@
     },
     {
       "role_track": "Operations & People",
-      "count": 98,
-      "share_pct": 16.9,
+      "count": 96,
+      "share_pct": 16.7,
       "sample_companies": [
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
         "AEREO",
-        "Cognition Technologies"
+        "Sarvam AI"
       ]
     },
     {
       "role_track": "Systems & Infra",
       "count": 76,
-      "share_pct": 13.1,
+      "share_pct": 13.2,
       "sample_companies": [
         "Bureau",
         "Bosch India",
@@ -138,14 +138,14 @@
     },
     {
       "role_track": "Product Management",
-      "count": 35,
-      "share_pct": 6.0,
+      "count": 34,
+      "share_pct": 5.9,
       "sample_companies": [
         "NielsenIQ India",
         "AEREO",
         "Razorpay",
         "Scimplify",
-        "Headout"
+        "Meesho"
       ]
     },
     {
@@ -187,8 +187,8 @@
     {
       "skill": "Supply Chain, Logistics & City Ops",
       "short_tag": "Ops / D2C",
-      "role_count": 256,
-      "share_pct": 44.2,
+      "role_count": 254,
+      "share_pct": 44.1,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rubrik India",
@@ -241,7 +241,7 @@
       "skill": "Enterprise GTM, Growth & Sales",
       "short_tag": "GTM / Sales",
       "role_count": 117,
-      "share_pct": 20.2,
+      "share_pct": 20.3,
       "dominant_stage": "Series A / B",
       "companies": [
         "CRED",
@@ -293,16 +293,16 @@
     {
       "skill": "Finance, Legal, People & Hiring",
       "short_tag": "G&A / Legal",
-      "role_count": 101,
-      "share_pct": 17.4,
+      "role_count": 99,
+      "share_pct": 17.2,
       "dominant_stage": "Series A / B",
       "companies": [
         "Rubrik India",
         "Bosch India",
         "Unbox Robotics",
         "AEREO",
-        "Cognition Technologies",
-        "Sarvam AI"
+        "Sarvam AI",
+        "Groww"
       ],
       "sample_roles": [
         {
@@ -337,8 +337,8 @@
         },
         {
           "company": "AEREO",
-          "title": "Lead - Flight Operations (QC09077)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/XJpGt2H8nAjB2ViMx0EDuKV90MB4QDU2QuVKP4x58xw=",
+          "title": "Intern-Flight Operations Support (QC09044)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/ZJ3apLeyixlapy3NOVZEvaCHhXi_A3-b8KMy3Ei1xI0=",
           "city": "Bengaluru"
         }
       ]
@@ -347,7 +347,7 @@
       "skill": "Backend, Systems, Cloud & Security",
       "short_tag": "Systems / Infra",
       "role_count": 90,
-      "share_pct": 15.5,
+      "share_pct": 15.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
@@ -400,7 +400,7 @@
       "skill": "Full-Stack, Frontend & Mobile",
       "short_tag": "Product Eng",
       "role_count": 73,
-      "share_pct": 12.6,
+      "share_pct": 12.7,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
@@ -453,7 +453,7 @@
       "skill": "Product Management & UI/UX Design",
       "short_tag": "Product / UX",
       "role_count": 66,
-      "share_pct": 11.4,
+      "share_pct": 11.5,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bureau",
@@ -484,14 +484,14 @@
         },
         {
           "company": "AEREO",
-          "title": "Motion Graphics Designer (QC09085)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/iSm_eXq9p0cJD_ux5LwgY8VppX5FK8FTFaWLYduAtEc=",
+          "title": "Senior Product Manager (QC09100)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/y12ZGzNwnvfKtlKS8-VrFElgwTo6pK5CBy0O5f0XaVg=",
           "city": "Bengaluru"
         },
         {
           "company": "AEREO",
-          "title": "Senior Product Manager (QC09100)",
-          "url": "https://hire.aereonauts.aereo.io/company_career/y12ZGzNwnvfKtlKS8-VrFElgwTo6pK5CBy0O5f0XaVg=",
+          "title": "Motion Graphics Designer (QC09085)",
+          "url": "https://hire.aereonauts.aereo.io/company_career/iSm_eXq9p0cJD_ux5LwgY8VppX5FK8FTFaWLYduAtEc=",
           "city": "Bengaluru"
         },
         {
@@ -506,7 +506,7 @@
       "skill": "AI Agents, RAG & Applied ML",
       "short_tag": "AI / ML",
       "role_count": 32,
-      "share_pct": 5.5,
+      "share_pct": 5.6,
       "dominant_stage": "Growth / Scaleup / Late",
       "companies": [
         "Bosch India",
@@ -638,28 +638,28 @@
     {
       "tier": "Senior / Manager",
       "count": 212,
-      "share_pct": 36.6
+      "share_pct": 36.8
     },
     {
       "tier": "Mid-Level / Core IC",
-      "count": 201,
+      "count": 200,
       "share_pct": 34.7
     },
     {
       "tier": "Founding / Staff / Lead",
-      "count": 96,
-      "share_pct": 16.6
+      "count": 94,
+      "share_pct": 16.3
     },
     {
       "tier": "Entry / Associate / Intern",
       "count": 70,
-      "share_pct": 12.1
+      "share_pct": 12.2
     }
   ],
   "stage_patterns": [
     {
       "stage": "Seed / Early Stage",
-      "total_roles": 26,
+      "total_roles": 24,
       "top_tracks": [
         {
           "track": "Systems & Infra",
@@ -670,18 +670,18 @@
           "count": 5
         },
         {
-          "track": "Operations & People",
-          "count": 4
+          "track": "AI / ML & Agents",
+          "count": 3
         },
         {
-          "track": "AI / ML & Agents",
+          "track": "Design & UX",
           "count": 3
         }
       ]
     },
     {
       "stage": "Series A / B",
-      "total_roles": 293,
+      "total_roles": 292,
       "top_tracks": [
         {
           "track": "GTM & Growth",
@@ -727,8 +727,8 @@
   "city_mix": [
     {
       "city": "Bengaluru",
-      "count": 348,
-      "share_pct": 60.1
+      "count": 345,
+      "share_pct": 59.9
     },
     {
       "city": "Delhi NCR",
@@ -748,12 +748,12 @@
     {
       "city": "Chennai",
       "count": 32,
-      "share_pct": 5.5
+      "share_pct": 5.6
     },
     {
       "city": "Mumbai",
       "count": 24,
-      "share_pct": 4.1
+      "share_pct": 4.2
     },
     {
       "city": "Hyderabad",
@@ -797,8 +797,8 @@
     }
   ],
   "work_mode_mix": {
-    "Onsite": 556,
+    "Onsite": 554,
     "Hybrid": 2,
-    "Remote": 21
+    "Remote": 20
   }
 }
